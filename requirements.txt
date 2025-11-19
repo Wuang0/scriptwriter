@@ -1,0 +1,32 @@
+# Web框架
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+
+# 数据库和ODM
+motor>=3.3.2
+beanie>=1.25.0
+pymongo>=4.6.0
+
+# AI和LangChain生态
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+langgraph>=0.0.20
+
+# AI模型提供商
+zhipuai>=1.0.7
+
+# HTTP和异步支持
+httpx>=0.25.2
+aiofiles>=23.2.1
+
+# 数据验证和序列化
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 开发工具
+pytest>=7.4.3
+pytest-asyncio>=0.21.1

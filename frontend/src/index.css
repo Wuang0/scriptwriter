@@ -1,0 +1,111 @@
+/* src/index.css */
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "黑红";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+
+  /* 背景层级 */
+  --color-base-100: #1A1A1A;   /* 主背景 */
+  --color-base-200: #232323;   /* 卡片背景 */
+  --color-base-300: #2E2E2E;   /* 边框（更亮一点，区分度更好） */
+  --color-base-content: #FFFFFF;
+
+  /* 红色主色 */
+  --color-primary: #E53935;
+  --color-primary-content: #FFFFFF;
+
+  /* 辅助 */
+  --color-secondary: #BDBDBD;
+  --color-secondary-content: #1A1A1A;
+
+  /* 强调色 */
+  --color-accent: #FF4A48;
+  --color-accent-content: #FFFFFF;
+
+  /* 中性 */
+  --color-neutral: #3A3A3A;
+  --color-neutral-content: #FFFFFF;
+
+  /* 信息色（避免太暗） */
+  --color-info: #4FC3F7;
+  --color-info-content: #0A0A0A;
+
+  --color-success: #4CAF50;
+  --color-success-content: #0A0A0A;
+
+  --color-warning: #FFC107;
+  --color-warning-content: #0A0A0A;
+
+  --color-error: #FF5252;
+  --color-error-content: #FFFFFF;
+
+  /* 圆角 */
+  --radius-selector: 0.5rem;
+  --radius-field: 1rem;
+  --radius-box: 0.5rem;
+
+  /* 尺寸 */
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+@plugin "daisyui/theme" {
+  name: "深苔红";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+
+  /* 基础色 - 来自色板 */
+  --color-base-100: #000000;      /* 主背景 (黑) */
+  --color-base-200: #1A1A1A;      /* 卡片背景 (微亮) */
+  --color-base-300: #2A2A2A;      /* 边框 (更亮) */
+  --color-base-content: #F2F5EA; /* 内容文字 (象牙) */
+
+  /* 主色 - 来自色板 */
+  --color-primary: #D00000;        /* 主色 (砖红) */
+  --color-primary-content: #FFFFFF; /* 主色文字 (白) */
+
+  /* 辅色 - 来自色板 */
+  --color-secondary: #2A4849;      /* 辅色 (深苔灰) */
+  --color-secondary-content: #F2F5EA; /* 辅色文字 (象牙) */
+
+  /* 强调色 - 借鉴示例中的提亮逻辑 */
+  --color-accent: #E53935;         /* 强调色 (比主色更亮的红) */
+  --color-accent-content: #FFFFFF;  /* 强调色文字 (白) */
+
+  /* 中性色 */
+  --color-neutral: #3D3D3D;         /* 中性色 (深灰) */
+  --color-neutral-content: #F2F5EA;  /* 中性色文字 (象牙) */
+
+  /* 状态色 - 沿用示例中的清晰色值 */
+  --color-info: #4FC3F7;
+  --color-info-content: #0A0A0A;
+
+  --color-success: #4CAF50;
+  --color-success-content: #0A0A0A;
+
+  --color-warning: #FFC107;
+  --color-warning-content: #0A0A0A;
+
+  --color-error: #FF5252;
+  --color-error-content: #FFFFFF;
+
+  /* 样式 - 沿用示例中的配置 */
+  --radius-selector: 0.5rem;
+  --radius-field: 1rem;
+  --radius-box: 0.5rem;
+
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}

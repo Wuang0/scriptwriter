@@ -1,0 +1,336 @@
+// src/pages/DashboardPage.jsx
+
+import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import toast from 'react-hot-toast';
+import useProjectStore from '@/stores/projectStore';
+import WorldviewStage from '@/components/WorldviewStage';
+import CharacterStage from '@/components/CharacterStage';
+import TrickStage from '@/components/TrickStage';
+import ClueStage from '@/components/ClueStage';
+import ScriptStage from '@/components/ScriptStage';
+import ReviewStage from '@/components/ReviewStage';
+
+const DashboardPage = () => {
+  const [projectName, setProjectName] = useState('');
+  const [initialPrompt, setInitialPrompt] = useState('');
+  const [activeTab, setActiveTab] = useState('worldview');
+
+  const {
+    currentProject,
+    isLoading,
+    error,
+    projects,
+    fetchProjects,
+    createProject,
+    submitFeedback,
+    setCurrentProject,
+    clearError
+  } = useProjectStore();
+
+  const handleCreateProject = async () => {
+    if (!projectName.trim()) {
+      toast.error('请输入项目名称');
+      return;
+    }
+
+    if (!initialPrompt.trim()) {
+      toast.error('请输入创作灵感');
+      return;
+    }
+
+    try {
+      clearError();
+      const project = await createProject({
+        name: projectName.trim(),
+        initial_prompt: initialPrompt.trim()
+      });
+
+      toast.success('项目创建成功！正在生成世界观...');
+      console.log('创建的项目:', project);
+    } catch (error) {
+      toast.error(error.message);
+    }
+  };
+
+  const handleFeedbackSubmit = async (stage, feedbackData) => {
+    if (!currentProject) return;
+
+    try {
+      clearError();
+      const updatedProject = await submitFeedback(
+        currentProject.project_id,
+        feedbackData
+      );
+
+      toast.success(`${stage}反馈提交成功！`);
+
+      // 自动切换到下一个阶段
+      const stageOrder = {
+        'worldview': 'characters',
+        'characters': 'trick',
+        'trick': 'clues',
+        'clues': 'script',
+        'script': 'review',
+        'review': null
+      };
+
+      if (stageOrder[stage]) {
+        setActiveTab(stageOrder[stage]);
+      }
+    } catch (error) {
+      toast.error(error.message);
+    }
+  };
+
+  // 页面初始化：获取项目列表
+  useEffect(() => {
+    const initializePage = async () => {
+      try {
+        await fetchProjects();
+        // 如果有项目，自动选择第一个作为当前项目
+        const storedProjects = await fetchProjects();
+        if (storedProjects && storedProjects.length > 0) {
+          // 可以在这里添加项目选择逻辑，比如选择最新的项目
+          console.log('发现已有项目:', storedProjects.length, '个');
+        }
+      } catch (error) {
+        console.log('初始化项目列表失败:', error);
+        // 不显示错误，因为可能只是没有项目
+      }
+    };
+
+    initializePage();
+  }, []);
+
+  return (
+    <div className="container mx-auto p-4">
+      {/* 错误提示 */}
+      {error && (
+        <div className="alert alert-error mb-4">
+          <span>{error}</span>
+        </div>
+      )}
+
+      {!currentProject ? (
+        /* 项目创建阶段 */
+        <div className="max-w-4xl mx-auto">
+          {/* 现有项目列表 */}
+          {projects && projects.length > 0 && (
+            <div className="mb-8">
+              <h3 className="text-xl font-semibold mb-4">已有项目</h3>
+              <div className="grid gap-4">
+                {projects.map((project) => (
+                  <div key={project.project_id} className="card bg-base-100 shadow-md">
+                    <div className="card-body p-4">
+                      <div className="flex justify-between items-center">
+                        <div>
+                          <h4 className="font-semibold">{project.name}</h4>
+                          <div className="badge badge-outline">
+                            {project.status}
+                          </div>
+                        </div>
+                        <button
+                          className="btn btn-primary btn-sm"
+                          onClick={() => {
+                            // 设置当前项目并切换到创作阶段
+                            setCurrentProject(project);
+                            // 根据状态设置对应的标签页
+                            if (project.status === 'reviewing_characters') {
+                              setActiveTab('characters');
+                            } else {
+                              setActiveTab('worldview');
+                            }
+                          }}
+                        >
+                          继续创作
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* 创建新项目表单 */}
+          <div className="card bg-base-200 shadow-xl">
+            <div className="card-body">
+              <h2 className="card-title text-2xl mb-6">创建新的剧本杀项目</h2>
+
+              <div className="form-control">
+                <label className="label">
+                  <span className="label-text font-medium">项目名称</span>
+                </label>
+                <input
+                  type="text"
+                  className="input input-bordered w-full"
+                  value={projectName}
+                  onChange={(e) => setProjectName(e.target.value)}
+                  placeholder="给你的剧本杀起个名字"
+                  disabled={isLoading}
+                />
+              </div>
+
+              <div className="form-control">
+                <label className="label">
+                  <span className="label-text font-medium">创作灵感</span>
+                </label>
+                <textarea
+                  className="textarea textarea-bordered h-32 resize-none"
+                  value={initialPrompt}
+                  onChange={(e) => setInitialPrompt(e.target.value)}
+                  placeholder="描述你的创意想法，比如：赛博朋克背景下的推理故事、民国时期的家族秘案..."
+                  disabled={isLoading}
+                />
+              </div>
+
+              <div className="card-actions justify-end mt-6">
+                <button
+                  className="btn btn-primary"
+                  onClick={handleCreateProject}
+                  disabled={isLoading}
+                >
+                  {isLoading ? (
+                    <>
+                      <span className="loading loading-spinner"></span>
+                      创建中...
+                    </>
+                  ) : (
+                    '开始创作'
+                  )}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      ) : (
+        /* 创作阶段 */
+        <div>
+          {/* 项目头部信息 */}
+          <div className="mb-6">
+            <div className="bg-base-200 rounded-lg p-4">
+              <h1 className="text-2xl font-bold">{currentProject.name}</h1>
+              <div className="badge badge-primary mt-2">
+                状态: {currentProject.status}
+              </div>
+            </div>
+          </div>
+
+          {/* 创作阶段标签页 */}
+          <div className="tabs tabs-lift">
+            <input
+              type="radio"
+              name="creation_tabs"
+              className="tab"
+              aria-label="世界观与概念的共创"
+              checked={activeTab === 'worldview'}
+              onChange={() => setActiveTab('worldview')}
+            />
+            <div className={`tab-content bg-base-100 border-base-300 p-6 rounded-b-lg ${
+              activeTab === 'worldview' ? 'block' : 'hidden'
+            }`}>
+              <WorldviewStage
+                project={currentProject}
+                onSubmitFeedback={(feedback) => handleFeedbackSubmit('worldview', feedback)}
+                isLoading={isLoading}
+              />
+            </div>
+
+            <input
+              type="radio"
+              name="creation_tabs"
+              className="tab"
+              aria-label="角色的塑造与关系编织"
+              checked={activeTab === 'characters'}
+              onChange={() => setActiveTab('characters')}
+            />
+            <div className={`tab-content bg-base-100 border-base-300 p-6 rounded-b-lg ${
+              activeTab === 'characters' ? 'block' : 'hidden'
+            }`}>
+              <CharacterStage
+                project={currentProject}
+                onSubmitFeedback={(feedback) => handleFeedbackSubmit('characters', feedback)}
+                isLoading={isLoading}
+              />
+            </div>
+
+            <input
+              type="radio"
+              name="creation_tabs"
+              className="tab"
+              aria-label="核心诡计与案件设计"
+              checked={activeTab === 'trick'}
+              onChange={() => setActiveTab('trick')}
+            />
+            <div className={`tab-content bg-base-100 border-base-300 p-6 rounded-b-lg ${
+              activeTab === 'trick' ? 'block' : 'hidden'
+            }`}>
+              <TrickStage
+                project={currentProject}
+                onSubmitFeedback={(feedback) => handleFeedbackSubmit('trick', feedback)}
+                isLoading={isLoading}
+              />
+            </div>
+
+            <input
+              type="radio"
+              name="creation_tabs"
+              className="tab"
+              aria-label="线索的编织与分发"
+              checked={activeTab === 'clues'}
+              onChange={() => setActiveTab('clues')}
+            />
+            <div className={`tab-content bg-base-100 border-base-300 p-6 rounded-b-lg ${
+              activeTab === 'clues' ? 'block' : 'hidden'
+            }`}>
+              <ClueStage
+                project={currentProject}
+                onSubmitFeedback={(feedback) => handleFeedbackSubmit('clues', feedback)}
+                isLoading={isLoading}
+              />
+            </div>
+
+            <input
+              type="radio"
+              name="creation_tabs"
+              className="tab"
+              aria-label="剧本生成"
+              checked={activeTab === 'script'}
+              onChange={() => setActiveTab('script')}
+            />
+            <div className={`tab-content bg-base-100 border-base-300 p-6 rounded-b-lg ${
+              activeTab === 'script' ? 'block' : 'hidden'
+            }`}>
+              <ScriptStage
+                project={currentProject}
+                onSubmitFeedback={(feedback) => handleFeedbackSubmit('script', feedback)}
+                isLoading={isLoading}
+              />
+            </div>
+
+            <input
+              type="radio"
+              name="creation_tabs"
+              className="tab"
+              aria-label="最终审查"
+              checked={activeTab === 'review'}
+              onChange={() => setActiveTab('review')}
+            />
+            <div className={`tab-content bg-base-100 border-base-300 p-6 rounded-b-lg ${
+              activeTab === 'review' ? 'block' : 'hidden'
+            }`}>
+              <ReviewStage
+                project={currentProject}
+                onSubmitFeedback={(feedback) => handleFeedbackSubmit('review', feedback)}
+                isLoading={isLoading}
+              />
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default DashboardPage;
