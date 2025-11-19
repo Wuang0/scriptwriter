@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { BookOpen, Download, FileText, RefreshCw, Play, Save, Eye, AlertCircle, Settings } from 'lucide-react';
 import toast from 'react-hot-toast';
 import MarkdownEditor, { MarkdownDisplay } from './MarkdownEditor';
+import { projectAPI } from '../services/api';
 
 const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
   const [scriptData, setScriptData] = useState({
@@ -23,14 +24,102 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
   useEffect(() => {
     // 加载项目的剧本数据
     const scriptState = project?.graph_state?.script || {};
-    if (scriptState.draft) {
-      setScriptData(scriptState.draft);
+    if (scriptState.draft && typeof scriptState.draft === 'object') {
+      const rawData = scriptState.draft;
+
+      // 将后端数据格式转换为前端期望的格式
+      const convertedData = {
+        introduction: rawData.story_background?.main_story || '',
+        acts: rawData.script_structure || [],
+        character_scripts: rawData.character_scripts || {},
+        evidence_list: [], // 将从角色剧本中提取线索
+        timeline: rawData.complete_timeline || []
+      };
+
+      // 补充角色剧本中的acts字段（如果缺失）
+      Object.keys(convertedData.character_scripts).forEach(characterName => {
+        const character = convertedData.character_scripts[characterName];
+        if (!character.acts) {
+          // 为每个角色生成对应的幕任务
+          character.acts = convertedData.acts.map((act, index) => ({
+            act: act.act,
+            objectives: act.objectives || [],
+            dialogues: [], // 后端数据中没有dialogues，暂时为空
+            private_clues: Array.isArray(character.secrets) ? character.secrets : [] // 确保secrets是数组
+          }));
+        }
+      });
+
+      // 清理时间线数据
+      if (convertedData.timeline) {
+        convertedData.timeline = convertedData.timeline.filter(item =>
+          item && item.time && item.event && Array.isArray(item.witnesses)
+        );
+      }
+
+      // 从角色剧本中提取线索
+      const allClues = [];
+      Object.keys(convertedData.character_scripts).forEach(characterName => {
+        const character = convertedData.character_scripts[characterName];
+        if (character.private_clues && Array.isArray(character.private_clues)) {
+          character.private_clues.forEach(clue => {
+            allClues.push({
+              character: characterName,
+              content: clue,
+              type: 'private'
+            });
+          });
+        }
+      });
+
+      // 从时间线中提取可能的线索
+      if (convertedData.timeline) {
+        convertedData.timeline.forEach(item => {
+          if (item.event && item.event.includes('线索') || item.event.includes('证据')) {
+            allClues.push({
+              character: item.witnesses ? item.witnesses.join(', ') : '未知',
+              content: item.event,
+              type: 'timeline'
+            });
+          }
+        });
+      }
+
+      convertedData.evidence_list = allClues;
+
+      console.log('转换后的剧本数据:', convertedData);
+
+      setScriptData(convertedData);
     }
 
     // 从角色数据中提取角色列表
     const characterData = project?.graph_state?.characters?.final;
-    if (characterData && characterData.length > 0) {
-      setSelectedCharacter(characterData[0].name);
+    if (characterData) {
+      if (Array.isArray(characterData) && characterData.length > 0) {
+        // 新格式：数组
+        setSelectedCharacter(characterData[0].name);
+      } else if (typeof characterData === 'string') {
+        // 旧格式：字符串，尝试解析角色名称
+        const lines = characterData.split('\n');
+        const names = [];
+        for (const line of lines) {
+          let match = line.match(/^\s*(?:\*\*?)*([^:*：]+?)[:：]\s*(.+?)(?:\n|$)/);
+          if (match) {
+            const roleName = match[1].trim();
+            if (roleName &&
+                roleName.length > 1 && // 至少2个字符
+                roleName.length < 50 && // 角色名不会太长
+                !roleName.match(/^(姓名|年龄|职业|性格|背景|秘密|外貌|特征|动机|关系|简介|描述)$/)) {
+              names.push(roleName);
+            }
+          }
+        }
+        // 去重并选择第一个有效角色名
+        const uniqueNames = [...new Set(names.filter(name => name && name.trim()))];
+        if (uniqueNames.length > 0) {
+          setSelectedCharacter(uniqueNames[0]);
+        }
+      }
     }
   }, [project]);
 
@@ -45,128 +134,38 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
 
     setIsGenerating(true);
     try {
-      // 模拟AI生成剧本
-      await new Promise(resolve => setTimeout(resolve, 5000));
+      // 调用后端API生成剧本
+      toast.loading('正在生成剧本，请稍候...', { id: 'script-generation' });
 
-      const generatedScript = {
-        introduction: `欢迎来到"${project.name}"剧本杀游戏。
-
-这是一个发生在${project.worldview?.setting || '未知时空'}的悬疑推理故事。各位将扮演不同的角色，通过搜集线索、推理分析，找出隐藏在事件背后的真相。
-
-游戏时长：约3-4小时
-参与人数：${project.characters.length}人
-难度等级：中等
-
-请仔细阅读你们的角色剧本，在游戏过程中请勿泄露自己的秘密信息。祝各位游戏愉快！`,
-
-        acts: [
-          {
-            title: "第一幕：案发当夜",
-            duration: "45分钟",
-            description: "故事的开端，玩家进行自我介绍，发现案件，初步调查",
-            events: [
-              "玩家自我介绍",
-              "发现死者",
-              "初步现场调查",
-              "第一轮线索分享"
-            ]
-          },
-          {
-            title: "第二幕：深入调查",
-            duration: "60分钟",
-            description: "深入调查各个线索，角色之间的秘密逐渐浮出水面",
-            events: [
-              "一对一私下交流",
-              "深入搜证",
-              "矛盾激化",
-              "第二轮推理"
-            ]
-          },
-          {
-            title: "第三幕：真相大白",
-            duration: "45分钟",
-            description: "最终推理，指认凶手，揭示真相",
-            events: [
-              "最后陈述",
-              "投票指认",
-              "真相揭晓",
-              "游戏复盘"
-            ]
-          }
-        ],
-
-        character_scripts: {},
-        evidence_list: project.graph_state?.clues?.final?.public_clues || [],
-        timeline: project.graph_state?.trick?.final?.timeline || []
-      };
-
-      // 为每个角色生成剧本
-      const characterData = project.graph_state.characters.final;
-      if (Array.isArray(characterData)) {
-        characterData.forEach(character => {
-        generatedScript.character_scripts[character.name] = {
-          background: `你是${character.name}，${character.description || '一位神秘的访客'}。
-
-你的秘密：${character.secret || '你隐藏着重要的信息'}
-你的目标：${character.goal || '找出真相并保护自己'}
-你的不在场证明：${character.alibi || '案发时你独自一人'}`,
-
-          personal_info: {
-            age: character.age || '未知',
-            occupation: character.occupation || '未知',
-            personality: character.personality || '神秘'
-          },
-
-          acts: [
-            {
-              act: 1,
-              objectives: [
-                "完成自我介绍，展示你的基本人设",
-                "参与初步调查，但隐藏关键信息",
-                "观察其他人的反应"
-              ],
-              dialogues: [
-                "我是${character.name}，很高兴认识大家。",
-                "关于这件事，我也很震惊...",
-                "我当时正在房间里，什么也没听到。"
-              ]
-            },
-            {
-              act: 2,
-              objectives: [
-                "与其他角色私下交流",
-                "获取关键信息",
-                "适时透露一些无关紧要的信息"
-              ],
-              dialogues: [
-                "我们私下谈谈吧。",
-                "我发现了一些有趣的事情...",
-                "你觉得谁最可疑？"
-              ]
-            },
-            {
-              act: 3,
-              objectives: [
-                "进行最后的推理陈述",
-                "指认你认为的凶手",
-                "保护自己的秘密不被发现"
-              ],
-              dialogues: [
-                "基于所有的线索，我认为...",
-                "我的推理是...",
-                "请大家仔细考虑我的话。"
-              ]
-            }
-          ],
-
-          private_clues: project.graph_state.clues?.final?.private_clues?.[character.name] || []
-          };
-        });
+      const projectId = project.id || project.project_id;
+      if (!projectId) {
+        console.error('项目ID未找到:', project);
+        toast.error('项目数据异常，请刷新页面重试');
+        return;
       }
 
-      setScriptData(generatedScript);
+      const response = await projectAPI.submitFeedback(projectId, {
+        feedback: {
+          script: {
+            feedback: 'GENERATE_SCRIPT'
+          }
+        }
+      });
+
+      toast.dismiss('script-generation');
       toast.success('剧本生成成功！');
+
+      // 触发父组件刷新数据
+      if (onSubmitFeedback) {
+        onSubmitFeedback({
+          script: {
+            feedback: 'ACCEPT',
+            final: response
+          }
+        });
+      }
     } catch (error) {
+      console.error('剧本生成失败:', error);
       toast.error('生成失败，请重试');
     } finally {
       setIsGenerating(false);
@@ -174,7 +173,7 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
   };
 
   const handleSubmit = () => {
-    if (!scriptData.introduction.trim() || scriptData.acts.length === 0) {
+    if (!scriptData?.introduction?.trim() || !scriptData?.acts || (scriptData?.acts || []).length === 0) {
       toast.error('请完善剧本内容');
       return;
     }
@@ -193,11 +192,21 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
     toast.success(`开始下载${format === 'pdf' ? 'PDF' : 'Word'}格式剧本`);
   };
 
-  if (previewMode && scriptData.introduction) {
+  if (previewMode && scriptData) {
     return (
       <div className="space-y-6">
+        {/* 错误边界：确保即使部分渲染失败也不会导致白屏 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.addEventListener('error', function(e) {
+                console.error('剧本预览页面渲染错误:', e.error);
+              });
+            `
+          }}
+        />
         <div className="flex items-center justify-between mb-4">
-          <h2 className="text-xl font-semibold text-gray-100 flex items-center gap-2">
+          <h2 className="text-xl font-semibold text-black-100 flex items-center gap-2">
             <BookOpen className="w-5 h-5 text-primary" />
             剧本预览
           </h2>
@@ -227,55 +236,165 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
         </div>
 
         {/* 剧本介绍 */}
-        <div className="bg-base-200 rounded-lg p-6">
-          <h3 className="text-lg font-medium text-gray-200 mb-4">剧本介绍</h3>
-          <div className="bg-base-100 rounded">
-            <MarkdownDisplay source={scriptData.introduction} className="p-4" />
+        {(scriptData?.introduction || scriptData?.acts?.length > 0) && (
+          <div className="bg-base-200 rounded-lg p-6">
+            <h3 className="text-lg font-medium text-black-200 mb-4">剧本介绍</h3>
+            <div className="bg-base-100 rounded">
+              <MarkdownDisplay
+                source={scriptData?.introduction || '暂无剧本介绍，请查看下方剧本结构。'}
+                className="p-4"
+              />
+            </div>
           </div>
-        </div>
+        )}
 
         {/* 幕次结构 */}
         <div className="bg-base-200 rounded-lg p-6">
-          <h3 className="text-lg font-medium text-gray-200 mb-4">剧本结构</h3>
-          <div className="space-y-4">
-            {scriptData.acts.map((act, index) => (
+          <h3 className="text-lg font-medium text-black-200 mb-4">剧本结构</h3>
+          {(!scriptData?.acts || scriptData.acts.length === 0) ? (
+            <div className="bg-base-100 p-6 rounded text-center text-base-content/60">
+              暂无剧本结构数据
+            </div>
+          ) : (
+            <div className="space-y-4">
+              {scriptData.acts.map((act, index) => (
               <div key={index} className="bg-base-100 p-4 rounded">
                 <div className="flex items-center gap-3 mb-2">
                   <span className="badge badge-primary">第{index + 1}幕</span>
-                  <h4 className="font-medium text-gray-200">{act.title}</h4>
-                  <span className="badge badge-outline badge-sm">{act.duration}</span>
+                  <h4 className="font-medium text-black-200">{act?.title || `第${index + 1}幕`}</h4>
+                  <span className="badge badge-outline badge-sm">{act?.duration || '未知时长'}</span>
                 </div>
-                <p className="text-gray-400 mb-3">{act.description}</p>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-                  {act.events.map((event, eventIndex) => (
-                    <div key={eventIndex} className="text-sm text-gray-300 pl-4 border-l-2 border-secondary">
-                      {eventIndex + 1}. {event}
+                <p className="text-base-content/80 mb-3">{act?.description || '暂无描述'}</p>
+
+                {/* 目标显示 */}
+                {act?.objectives && act.objectives.length > 0 && (
+                  <div className="mb-4">
+                    <h5 className="font-medium text-black-300 mb-2">本幕目标</h5>
+                    <ul className="list-disc list-inside text-sm text-base-content/80 space-y-1">
+                      {act.objectives.map((objective, objIndex) => (
+                        <li key={objIndex}>{objective}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {/* 场景显示 */}
+                {act?.scenes && act.scenes.length > 0 && (
+                  <div className="mb-4">
+                    <h5 className="font-medium text-black-300 mb-2">本幕场景</h5>
+                    <div className="space-y-3">
+                      {act.scenes.map((scene, sceneIndex) => (
+                        <div key={sceneIndex} className="bg-base-50 p-4 rounded">
+                          <div className="flex items-center gap-2 mb-2">
+                            <span className="badge badge-primary badge-sm">{scene?.title || `场景${sceneIndex + 1}`}</span>
+                            <span className="text-xs text-base-content/60">{scene?.setting || '地点和时间'}</span>
+                          </div>
+                          <p className="text-sm text-base-content/80 mb-2">{scene?.description || '场景描述'}</p>
+                          {scene?.events && scene.events.length > 0 && (
+                            <div>
+                              <h6 className="text-xs font-medium text-black-300 mb-1">场景事件</h6>
+                              <ul className="list-disc list-inside text-xs text-base-content/70 space-y-1">
+                                {scene.events.map((event, eventIndex) => (
+                                  <li key={eventIndex}>{event}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                        </div>
+                      ))}
                     </div>
-                  ))}
-                </div>
+                  </div>
+                )}
+
+                {/* 旧版本兼容：如果events存在但scenes不存在 */}
+                {!act?.scenes && act?.events && act.events.length > 0 && (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
+                    {(act?.events || []).map((event, eventIndex) => (
+                      <div key={eventIndex} className="text-sm text-black-300 pl-4 border-l-2 border-secondary">
+                        {eventIndex + 1}. {event}
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
             ))}
-          </div>
+            </div>
+          )}
         </div>
 
+        {/* 完整时间线 */}
+        {(scriptData?.timeline && scriptData.timeline.length > 0) && (
+          <div className="bg-base-200 rounded-lg p-6">
+            <h3 className="text-lg font-medium text-black-200 mb-4 flex items-center gap-2">
+              <BookOpen className="w-4 h-4" />
+              完整时间线
+            </h3>
+            <div className="space-y-3">
+              {scriptData.timeline.map((timelineItem, index) => (
+                <div key={index} className="bg-base-100 p-4 rounded">
+                  <div className="flex items-center gap-3 mb-2">
+                    <span className="badge badge-primary">{timelineItem.time}</span>
+                    {timelineItem.witnesses && (
+                      <span className="badge badge-outline badge-sm">
+                        目击者: {timelineItem.witnesses.join(', ')}
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-base-content/80">{timelineItem.event}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* 角色剧本预览 */}
-        {selectedCharacter && scriptData.character_scripts[selectedCharacter] && (
+        {selectedCharacter && (scriptData?.character_scripts || {})[selectedCharacter] && (
           <div className="bg-base-200 rounded-lg p-6">
             <div className="flex items-center justify-between mb-4">
-              <h3 className="text-lg font-medium text-gray-200">
+              <h3 className="text-lg font-medium text-black-200">
                 {selectedCharacter}的剧本
               </h3>
               <select
-                className="select select-bordered select-sm bg-base-100 text-gray-100"
+                className="select select-bordered select-sm bg-base-100 text-black-100"
                 value={selectedCharacter}
                 onChange={(e) => setSelectedCharacter(e.target.value)}
               >
                 <option value="">选择角色</option>
-                {project?.graph_state?.characters?.final?.map((character, index) => (
-                  <option key={index} value={character.name}>
-                    {character.name}
-                  </option>
-                ))}
+                {(() => {
+                  const characterData = project?.graph_state?.characters?.final;
+                  if (Array.isArray(characterData)) {
+                    // 新格式：数组
+                    return characterData.map((character, index) => (
+                      <option key={index} value={character.name}>
+                        {character.name}
+                      </option>
+                    ));
+                  } else if (typeof characterData === 'string') {
+                    // 旧格式：字符串，尝试解析角色名称
+                    const lines = characterData.split('\n');
+                    const names = [];
+                    for (const line of lines) {
+                      let match = line.match(/^\s*(?:\*\*?)*([^:*：]+?)[:：]\s*(.+?)(?:\n|$)/);
+                      if (match) {
+                        const roleName = match[1].trim();
+                        if (roleName &&
+                            roleName.length > 1 && // 至少2个字符
+                            roleName.length < 50 && // 角色名不会太长
+                            !roleName.match(/^(姓名|年龄|职业|性格|背景|秘密|外貌|特征|动机|关系|简介|描述)$/)) {
+                          names.push(roleName);
+                        }
+                      }
+                    }
+                    // 去重并过滤空值
+                    const uniqueNames = [...new Set(names.filter(name => name && name.trim()))];
+                    return uniqueNames.map((name, index) => (
+                      <option key={index} value={name}>
+                        {name}
+                      </option>
+                    ));
+                  }
+                  return null;
+                })()}
               </select>
             </div>
 
@@ -283,25 +402,25 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
               {/* 角色背景 */}
               <div className="bg-base-100 p-4 rounded">
                 <h4 className="font-medium text-primary mb-2">角色背景</h4>
-                <div className="whitespace-pre-line text-gray-300 text-sm">
-                  {scriptData.character_scripts[selectedCharacter].background}
+                <div className="whitespace-pre-line text-black-300 text-sm">
+                  {(scriptData?.character_scripts || {})[selectedCharacter]?.background || '暂无背景'}
                 </div>
               </div>
 
               {/* 各幕任务 */}
-              {scriptData.character_scripts[selectedCharacter].acts.map((act, index) => (
+              {((scriptData?.character_scripts || {})[selectedCharacter]?.acts || []).map((act, index) => (
                 <div key={index} className="bg-base-100 p-4 rounded">
-                  <h5 className="font-medium text-gray-200 mb-2">第{act.act}幕任务</h5>
-                  <ul className="list-disc list-inside text-gray-400 text-sm space-y-1 mb-3">
-                    {act.objectives.map((objective, objIndex) => (
+                  <h5 className="font-medium text-black-200 mb-2">第{act.act}幕任务</h5>
+                  <ul className="list-disc list-inside text-base-content/80 text-sm space-y-1 mb-3">
+                    {(act?.objectives || []).map((objective, objIndex) => (
                       <li key={objIndex}>{objective}</li>
                     ))}
                   </ul>
-                  <div className="text-gray-300">
+                  <div className="text-black-300">
                     <span className="text-sm font-medium">建议台词：</span>
                     <div className="mt-2 space-y-1">
-                      {act.dialogues.map((dialogue, dialogIndex) => (
-                        <div key={dialogIndex} className="text-sm italic text-gray-400 pl-4">
+                      {(act?.dialogues || []).map((dialogue, dialogIndex) => (
+                        <div key={dialogIndex} className="text-sm italic text-base-content/80 pl-4">
                           "{dialogue}"
                         </div>
                       ))}
@@ -311,11 +430,11 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
               ))}
 
               {/* 私有线索 */}
-              {scriptData.character_scripts[selectedCharacter].private_clues.length > 0 && (
+              {((scriptData?.character_scripts || {})[selectedCharacter]?.private_clues || []).length > 0 && (
                 <div className="bg-base-100 p-4 rounded">
                   <h5 className="font-medium text-warning mb-2">私有线索</h5>
-                  <ul className="list-disc list-inside text-gray-400 text-sm space-y-1">
-                    {scriptData.character_scripts[selectedCharacter].private_clues.map((clue, clueIndex) => (
+                  <ul className="list-disc list-inside text-base-content/80 text-sm space-y-1">
+                    {((scriptData?.character_scripts || {})[selectedCharacter]?.private_clues || []).map((clue, clueIndex) => (
                       <li key={clueIndex}>{clue}</li>
                     ))}
                   </ul>
@@ -327,12 +446,12 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
 
         {/* 线索清单 */}
         <div className="bg-base-200 rounded-lg p-6">
-          <h3 className="text-lg font-medium text-gray-200 mb-4">线索清单</h3>
+          <h3 className="text-lg font-medium text-black-200 mb-4">线索清单</h3>
           <div className="grid gap-2">
-            {scriptData.evidence_list.map((evidence, index) => (
+            {(scriptData?.evidence_list || []).map((evidence, index) => (
               <div key={index} className="bg-base-100 p-3 rounded flex items-center gap-3">
                 <span className="badge badge-outline badge-sm">{index + 1}</span>
-                <span className="text-gray-300">{evidence}</span>
+                <span className="text-black-300">{evidence}</span>
               </div>
             ))}
           </div>
@@ -361,17 +480,17 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
     <div className="space-y-6">
       {/* 生成选项 */}
       <div className="bg-base-200 rounded-lg p-6">
-        <h3 className="font-medium text-gray-300 mb-4 flex items-center gap-2">
+        <h3 className="font-medium text-black-300 mb-4 flex items-center gap-2">
           <Settings className="w-4 h-4" />
           剧本生成选项
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="form-control">
             <label className="label">
-              <span className="label-text text-gray-400 text-sm">剧本风格</span>
+              <span className="label-text text-base-content/80 text-sm">剧本风格</span>
             </label>
             <select
-              className="select select-bordered bg-base-100 text-gray-100"
+              className="select select-bordered bg-base-100 text-black-100"
               value={generationOptions.style}
               onChange={(e) => setGenerationOptions(prev => ({ ...prev, style: e.target.value }))}
             >
@@ -384,10 +503,10 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
 
           <div className="form-control">
             <label className="label">
-              <span className="label-text text-gray-400 text-sm">剧本长度</span>
+              <span className="label-text text-base-content/80 text-sm">剧本长度</span>
             </label>
             <select
-              className="select select-bordered bg-base-100 text-gray-100"
+              className="select select-bordered bg-base-100 text-black-100"
               value={generationOptions.length}
               onChange={(e) => setGenerationOptions(prev => ({ ...prev, length: e.target.value }))}
             >
@@ -399,10 +518,10 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
 
           <div className="form-control">
             <label className="label">
-              <span className="label-text text-gray-400 text-sm">详细程度</span>
+              <span className="label-text text-base-content/80 text-sm">详细程度</span>
             </label>
             <select
-              className="select select-bordered bg-base-100 text-gray-100"
+              className="select select-bordered bg-base-100 text-black-100"
               value={generationOptions.detail_level}
               onChange={(e) => setGenerationOptions(prev => ({ ...prev, detail_level: e.target.value }))}
             >
@@ -469,30 +588,121 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
 
           {/* 剧本概览 */}
           <div className="bg-base-200 rounded-lg p-6">
-            <h3 className="font-medium text-gray-300 mb-4">剧本概览</h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <h3 className="font-medium text-black-300 mb-4">剧本概览</h3>
+
+            {/* 统计信息 */}
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
               <div className="stat bg-base-100 rounded">
                 <div className="stat-title">幕次</div>
-                <div className="stat-value text-primary">{scriptData.acts.length}</div>
+                <div className="stat-value text-primary">{(scriptData?.acts || []).length}</div>
               </div>
               <div className="stat bg-base-100 rounded">
                 <div className="stat-title">角色</div>
-                <div className="stat-value text-secondary">{Object.keys(scriptData.character_scripts).length}</div>
+                <div className="stat-value text-secondary">{Object.keys(scriptData?.character_scripts || {}).length}</div>
               </div>
               <div className="stat bg-base-100 rounded">
                 <div className="stat-title">线索</div>
-                <div className="stat-value text-accent">{scriptData.evidence_list.length}</div>
+                <div className="stat-value text-accent">{(scriptData?.evidence_list || []).length}</div>
               </div>
               <div className="stat bg-base-100 rounded">
                 <div className="stat-title">预计时长</div>
                 <div className="stat-value text-info">
-                  {scriptData.acts.reduce((total, act) => {
+                  {(scriptData?.acts || []).reduce((total, act) => {
                     const duration = parseInt(act.duration) || 0;
                     return total + duration;
-                  }, 0)}分钟
+                  }, 0)}小时
                 </div>
               </div>
             </div>
+
+            {/* 剧本结构预览 */}
+            {(scriptData?.acts && scriptData.acts.length > 0) && (
+              <div className="mt-4">
+                <h4 className="font-medium text-black-200 mb-3">剧本结构预览</h4>
+                <div className="space-y-2">
+                  {scriptData.acts.map((act, index) => (
+                    <div key={index} className="bg-base-100 p-3 rounded">
+                      <div className="flex items-center gap-2 mb-1">
+                        <span className="badge badge-primary badge-sm">第{index + 1}幕</span>
+                        <span className="badge badge-outline badge-sm">{act?.duration || '未知时长'}</span>
+                      </div>
+                      <div className="text-sm text-base-content/80">
+                        <p className="mb-2">{act?.description || '暂无描述'}</p>
+                        {act?.objectives && act.objectives.length > 0 && (
+                          <div className="mb-2">
+                            <span className="font-medium text-black-300">目标：</span>
+                            <ul className="list-disc list-inside text-xs mt-1 space-y-1">
+                              {act.objectives.slice(0, 3).map((obj, objIndex) => (
+                                <li key={objIndex}>{obj}</li>
+                              ))}
+                              {act.objectives.length > 3 && <li>...还有{act.objectives.length - 3}个目标</li>}
+                            </ul>
+                          </div>
+                        )}
+                        {act?.scenes && act.scenes.length > 0 && (
+                          <div>
+                            <span className="font-medium text-black-300">场景：</span>
+                            <div className="mt-1 space-y-1">
+                              {act.scenes.slice(0, 2).map((scene, sceneIndex) => (
+                                <div key={sceneIndex} className="bg-base-200 p-2 rounded text-xs">
+                                  <div className="font-medium text-primary">{scene?.title || `场景${sceneIndex + 1}`}</div>
+                                  <div className="text-base-content/70 mt-1">{scene?.setting || '暂无地点描述'}</div>
+                                  {scene?.description && (
+                                    <div className="text-base-content/60 mt-1 italic">{scene.description}</div>
+                                  )}
+                                  {scene?.events && scene.events.length > 0 && (
+                                    <div className="mt-1">
+                                      <span className="text-xs font-medium">事件：</span>
+                                      <ul className="list-disc list-inside text-xs mt-1">
+                                        {scene.events.map((event, eventIndex) => (
+                                          <li key={eventIndex}>{event}</li>
+                                        ))}
+                                      </ul>
+                                    </div>
+                                  )}
+                                </div>
+                              ))}
+                              {act.scenes.length > 2 && (
+                                <div className="text-xs text-base-content/60 italic">
+                                  ...还有{act.scenes.length - 2}个场景
+                                </div>
+                              )}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* 线索预览 */}
+            {(scriptData?.evidence_list && scriptData.evidence_list.length > 0) && (
+              <div className="mt-4">
+                <h4 className="font-medium text-black-200 mb-3">线索预览</h4>
+                <div className="space-y-2 max-h-40 overflow-y-auto">
+                  {scriptData.evidence_list.slice(0, 5).map((clue, index) => (
+                    <div key={index} className="bg-base-100 p-2 rounded text-sm">
+                      <div className="flex items-center gap-2 mb-1">
+                        <span className="text-xs font-medium text-primary">{clue.character}</span>
+                        <span className={`badge badge-xs ${
+                          clue.type === 'private' ? 'badge-secondary' : 'badge-accent'
+                        }`}>
+                          {clue.type === 'private' ? '私有' : '时间线'}
+                        </span>
+                      </div>
+                      <p className="text-base-content/80 text-xs">{clue.content}</p>
+                    </div>
+                  ))}
+                  {scriptData.evidence_list.length > 5 && (
+                    <div className="text-center text-xs text-base-content/60">
+                      ...还有{scriptData.evidence_list.length - 5}个线索
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
           </div>
         </>
       )}

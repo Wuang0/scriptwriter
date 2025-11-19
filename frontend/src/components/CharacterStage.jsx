@@ -29,8 +29,8 @@ const CharacterStage = ({ project, onSubmitFeedback, isLoading }) => {
         }
       });
       setIsEditing(false);
-    } catch (error) {
-      toast.error(error.message);
+    } catch {
+      toast.error('操作失败，请重试');
     }
   };
 
@@ -47,8 +47,8 @@ const CharacterStage = ({ project, onSubmitFeedback, isLoading }) => {
         }
       });
       setFeedback('');
-    } catch (error) {
-      toast.error(error.message);
+    } catch {
+      toast.error('操作失败，请重试');
     }
   };
 
@@ -72,8 +72,8 @@ const CharacterStage = ({ project, onSubmitFeedback, isLoading }) => {
       });
       setIsEditing(false);
       setEditedContent('');
-    } catch (error) {
-      toast.error(error.message);
+    } catch {
+      toast.error('操作失败，请重试');
     }
   };
 

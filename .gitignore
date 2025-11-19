@@ -48,3 +48,5 @@ build/
 
 # ESLint缓存
 .eslintcache
+
+CLAUDE.md

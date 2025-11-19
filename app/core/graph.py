@@ -1,105 +1,277 @@
 #graph.py
+from typing import Dict, Any
 from langgraph.graph import StateGraph, END
-from .state import ScriptState
-from .agents import invoke_aether, invoke_persona
+from .state import ScriptState, ProjectStage, get_next_stage
+from .agents import (
+    invoke_aether, invoke_persona, invoke_trick, invoke_clue,
+    invoke_script, invoke_review, AgentFactory
+)
 
+# 更新时间
+from datetime import datetime
 
-#逻辑节点
 
 def process_human_feedback(state: ScriptState) -> dict:
     """处理人类反馈，更新状态"""
-    # 检查世界观的反馈
-    worldview_feedback = state["worldview"].get("feedback", "")
-    print(f"处理世界观反馈: {worldview_feedback}")
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+    stage_data = state.get(current_stage, {})
+    feedback = stage_data.get("feedback", "")
 
-    if worldview_feedback and "REJECT" in worldview_feedback.upper():
-        print("世界观被拒绝，重新调用Aether节点...")
+    print(f"处理{current_stage}阶段反馈: {feedback}")
+
+    # 解析反馈类型
+    if feedback and "REJECT" in feedback.upper():
+        print(f"{current_stage}被拒绝，重新生成...")
+        # 清除当前阶段的数据，重新生成
         return {
-            "worldview": {"draft": None, "final": None, "feedback": None},
-            "decision": "regenerate"
+            current_stage: {"draft": None, "final": None, "feedback": None},
+            "decision": "regenerate",
+            "updated_at": datetime.utcnow().isoformat()
         }
-    elif worldview_feedback and "ACCEPT" in worldview_feedback.upper():
-        print("世界观被接受，继续到角色生成")
+    elif feedback and "GENERATE_SCRIPT" in feedback.upper():
+        print(f"请求生成剧本，切换到script阶段")
+        # 强制切换到剧本生成阶段
         return {
-            "decision": "continue"
+            "current_stage": ProjectStage.SCRIPT,
+            "script": {"draft": None, "final": None, "feedback": None},
+            "decision": "generate_script",
+            "updated_at": datetime.utcnow().isoformat()
         }
-    elif state["worldview"].get("final"):
-        # 如果已经有final版本，说明是被直接设置的，直接继续
-        print("世界观已设置final版本，继续到角色生成")
+    elif feedback and "ACCEPT" in feedback.upper():
+        print(f"{current_stage}被接受，继续到下一阶段")
+        # 设置final版本（如果没有的话）
+        draft_content = stage_data.get("draft", "")
+        result = {
+            "decision": "continue",
+            "updated_at": datetime.utcnow().isoformat()
+        }
+
+        if draft_content and not stage_data.get("final"):
+            result[current_stage] = {
+                "draft": draft_content,
+                "final": draft_content,
+                "feedback": None
+            }
+
+        return result
+    elif stage_data.get("final"):
+        # 如果已经有final版本，直接继续
+        print(f"{current_stage}已设置final版本，继续到下一阶段")
         return {
-            "decision": "continue"
+            "decision": "continue",
+            "updated_at": datetime.utcnow().isoformat()
         }
     else:
-        # 默认情况：如果没有明确反馈，使用draft作为final
-        draft_content = state["worldview"].get("draft", "")
+        # 默认情况：如果有draft内容但没有明确反馈，使用draft作为final
+        draft_content = stage_data.get("draft", "")
         if draft_content:
-            print("使用draft作为final版本，继续到角色生成")
+            print(f"使用{current_stage}的draft作为final版本，继续到下一阶段")
             return {
-                "worldview": {"final": draft_content},
-                "decision": "continue"
+                current_stage: {
+                    "draft": draft_content,
+                    "final": draft_content,
+                    "feedback": None
+                },
+                "decision": "continue",
+                "updated_at": datetime.utcnow().isoformat()
             }
         else:
-            print("没有找到有效内容，重新生成")
+            print(f"{current_stage}没有找到有效内容，重新生成")
             return {
-                "decision": "regenerate"
+                "decision": "regenerate",
+                "updated_at": datetime.utcnow().isoformat()
             }
-    
+
+
+def update_stage_and_continue(state: ScriptState) -> dict:
+    """更新当前阶段并继续到下一阶段"""
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+    next_stage = get_next_stage(current_stage)
+
+    print(f"从{current_stage}阶段继续到{next_stage}阶段")
+
+    return {
+        "current_stage": next_stage,
+        "updated_at": datetime.utcnow().isoformat()
+    }
+
+
+def get_current_stage_agent(state: ScriptState):
+    """根据当前阶段获取对应的AI代理"""
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+    return AgentFactory.create_agent(current_stage)
+
+
+async def invoke_current_agent(state: ScriptState) -> dict:
+    """调用当前阶段的AI代理"""
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+    agent = get_current_stage_agent(state)
+
+    print(f"调用{current_stage}阶段的AI代理: {agent.name}")
+
+    try:
+        result = await agent.invoke(state)
+        # 更新当前阶段和时间戳
+        result["updated_at"] = datetime.utcnow().isoformat()
+        return result
+    except Exception as e:
+        print(f"AI代理调用失败: {e}")
+        return {
+            "error": f"AI代理调用失败: {str(e)}",
+            "updated_at": datetime.utcnow().isoformat()
+        }
+
+
 # --- 条件路由函数 ---
 def entry_router(state: ScriptState) -> str:
     """图的统一入口路由器，决定第一步做什么"""
-    if state.get('worldview') and state['worldview'].get('feedback'):
-        # 如果有反馈，说明不是第一次运行，应该去处理反馈
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+    stage_data = state.get(current_stage, {})
+
+    # 检查当前阶段是否有反馈
+    if stage_data.get("feedback"):
+        # 如果有反馈，需要处理反馈
         return "process_feedback_node"
     else:
-        # 否则，是初次运行，去生成世界观
-        return "aether_node"
+        # 否则，调用对应阶段的AI代理
+        return "invoke_agent_node"
 
 def after_feedback_router(state: ScriptState) -> str:
     """处理完反馈后的路由器"""
-    print(f"--- 正在进行路由决策，Decision: '{state.get('decision')}' ---")
-    if state.get("decision") == "regenerate":
-        return "regenerate"
+    decision = state.get("decision", "")
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+
+    print(f"正在进行路由决策，当前阶段: {current_stage}, 决策: '{decision}'")
+
+    if decision == "regenerate":
+        # 重新生成当前阶段
+        return "invoke_agent_node"
+    elif decision == "generate_script":
+        # 直接调用剧本生成代理
+        return "invoke_agent_node"
+    elif decision == "continue":
+        # 继续到下一阶段
+        next_stage = get_next_stage(current_stage)
+        if next_stage == ProjectStage.COMPLETED:
+            # 所有问题完成，结束
+            return "end_node"
+        else:
+            # 更新当前阶段并继续
+            # 注意：我们不能直接修改state，需要在process_human_feedback中处理
+            # 这里返回一个特殊的路由，让后续节点处理阶段更新
+            return "update_stage_and_continue"
     else:
-        return "continue"
-    
-#构建图
+        # 未知决策，重新生成
+        return "invoke_agent_node"
+
+def after_agent_router(state: ScriptState) -> str:
+    """AI代理调用后的路由器"""
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+
+    # 检查是否有错误
+    if state.get("error"):
+        print(f"检测到错误: {state['error']}")
+        return "error_node"
+
+    # AI代理调用完成后，等待用户反馈
+    return "end_node"
+
+
+def error_handler(state: ScriptState) -> dict:
+    """错误处理节点"""
+    error_msg = state.get("error", "未知错误")
+    print(f"处理错误: {error_msg}")
+
+    # 清除错误状态，准备重试
+    return {
+        "error": None,
+        "decision": "regenerate",
+        "updated_at": datetime.utcnow().isoformat()
+    }
+
+
+# 构建图
 workflow = StateGraph(ScriptState)
 
 # 添加节点
-workflow.add_node("aether_node", invoke_aether)
-workflow.add_node("persona_node", invoke_persona)
+workflow.add_node("invoke_agent_node", invoke_current_agent)
 workflow.add_node("process_feedback_node", process_human_feedback)
+workflow.add_node("update_stage_and_continue", update_stage_and_continue)
+workflow.add_node("error_node", error_handler)
+workflow.add_node("end_node", lambda x: x)  # 结束节点
 
-#设置入口点
-# 设置入口点为一个条件路由器
+# 设置入口点
 workflow.set_conditional_entry_point(
     entry_router,
     {
-        "aether_node": "aether_node",
+        "invoke_agent_node": "invoke_agent_node",
         "process_feedback_node": "process_feedback_node"
     }
 )
 
-#添加边
-# 1. 生成世界观后，结束当前轮次，等待人类输入。
-workflow.add_edge("aether_node", END)
-
-# 2. 角色生成后，结束POC流程。
-workflow.add_edge("persona_node", END)
-#添加逻辑边
+# 添加边
+# 1. AI代理调用后的路由
 workflow.add_conditional_edges(
-    "process_feedback_node",  # 起始节点
-    after_feedback_router,       # 判断函数
+    "invoke_agent_node",
+    after_agent_router,
     {
-        # path_map: 将判断函数的返回值映射到下一个节点
-        "regenerate": "aether_node", # 如果函数返回 'regenerate', 则跳回 aether_node
-        "continue": "persona_node"   # 如果函数返回 'continue', 则跳到 persona_node
+        "end_node": "end_node",
+        "error_node": "error_node"
     }
 )
 
-#编译图
+# 2. 反馈处理后的路由
+workflow.add_conditional_edges(
+    "process_feedback_node",
+    after_feedback_router,
+    {
+        "invoke_agent_node": "invoke_agent_node",
+        "update_stage_and_continue": "update_stage_and_continue",
+        "end_node": "end_node"
+    }
+)
+
+# 3. 阶段更新后直接调用AI代理
+workflow.add_edge("update_stage_and_continue", "invoke_agent_node")
+
+# 4. 错误处理后的路由
+workflow.add_edge("error_node", "invoke_agent_node")
+
+# 5. 结束节点
+workflow.add_edge("end_node", END)
+
+# 编译图
 app = workflow.compile()
 
+
+# 工具函数
+def get_graph_state_info(state: ScriptState) -> Dict[str, Any]:
+    """获取图状态信息，用于调试和监控"""
+    current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
+    stage_data = state.get(current_stage, {})
+
+    return {
+        "current_stage": current_stage,
+        "has_draft": bool(stage_data.get("draft")),
+        "has_final": bool(stage_data.get("final")),
+        "has_feedback": bool(stage_data.get("feedback")),
+        "decision": state.get("decision"),
+        "error": state.get("error"),
+        "updated_at": state.get("updated_at")
+    }
+
+
+def reset_stage(state: ScriptState, stage: ProjectStage) -> dict:
+    """重置指定阶段的状态"""
+    return {
+        stage: {"draft": None, "final": None, "feedback": None},
+        "current_stage": stage,
+        "decision": None,
+        "error": None,
+        "updated_at": datetime.utcnow().isoformat()
+    }
+
+
 # 可以生成一张图的可视化图片来检查逻辑
-#from IPython.display import Image, display
-#display(Image(app.get_graph().draw_png()))
+# from IPython.display import Image, display
+# display(Image(app.get_graph().draw_png()))

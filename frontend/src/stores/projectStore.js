@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { projectAPI } from '@/services/api';
 
-const useProjectStore = create((set, get) => ({
+const useProjectStore = create((set) => ({
   // 状态
   projects: [],
   currentProject: null,

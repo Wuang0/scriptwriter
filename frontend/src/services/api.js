@@ -5,7 +5,7 @@ const API_BASE_URL = '/api';
 // 创建axios实例
 const api = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 30000,
+  timeout: 120000, // 增加到2分钟
   headers: {
     'Content-Type': 'application/json',
   },
@@ -33,6 +33,22 @@ api.interceptors.response.use(
 
     if (error.response?.status === 500) {
       throw new Error('服务器内部错误，请稍后重试');
+    } else if (error.response?.status === 422) {
+      // 处理验证错误
+      const detail = error.response?.data?.detail;
+      if (Array.isArray(detail) && detail.length > 0) {
+        const validationError = detail[0];
+        if (validationError.type === 'string_too_short') {
+          const fieldName = validationError.loc[1];
+          const minLength = validationError.ctx.min_length;
+          const fieldNames = {
+            name: '项目名称',
+            initial_prompt: '创作灵感'
+          };
+          throw new Error(`${fieldNames[fieldName] || fieldName}至少需要${minLength}个字符`);
+        }
+      }
+      throw new Error('输入数据格式不正确，请检查输入内容');
     } else if (error.response?.status === 404) {
       throw new Error('项目未找到');
     } else if (error.code === 'ECONNABORTED') {

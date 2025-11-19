@@ -16,6 +16,53 @@ const DashboardPage = () => {
   const [initialPrompt, setInitialPrompt] = useState('');
   const [activeTab, setActiveTab] = useState('worldview');
 
+  // 状态映射函数 - 与ProjectsPage保持一致
+  const getStatusText = (status) => {
+    // 处理包含ProjectStage类名的状态（如 "reviewing_ProjectStage.WORLDVIEW"）
+    let cleanStatus;
+    if (status.includes('.')) {
+      // 对于 "reviewing_ProjectStage.TRICK"，提取出 "TRICK" 然后加上 "reviewing_"
+      const stageName = status.split('.').pop().toLowerCase();
+      cleanStatus = `reviewing_${stageName}`;
+    } else {
+      cleanStatus = status;
+    }
+
+    const statusMap = {
+      'reviewing_worldview': '世界观创建',
+      'reviewing_characters': '角色塑造',
+      'reviewing_trick': '核心诡计',
+      'reviewing_clues': '线索分发',
+      'reviewing_script': '剧本生成',
+      'reviewing_review': '最终审查',
+      'completed': '已完成'
+    };
+    return statusMap[cleanStatus] || status || '未知状态';
+  };
+
+  const getStatusColor = (status) => {
+    // 处理包含ProjectStage类名的状态
+    let cleanStatus;
+    if (status.includes('.')) {
+      // 对于 "reviewing_ProjectStage.TRICK"，提取出 "TRICK" 然后加上 "reviewing_"
+      const stageName = status.split('.').pop().toLowerCase();
+      cleanStatus = `reviewing_${stageName}`;
+    } else {
+      cleanStatus = status;
+    }
+
+    const colorMap = {
+      'reviewing_worldview': 'badge-warning',
+      'reviewing_characters': 'badge-info',
+      'reviewing_trick': 'badge-error',
+      'reviewing_clues': 'badge-secondary',
+      'reviewing_script': 'badge-accent',
+      'reviewing_review': 'badge-success',
+      'completed': 'badge-primary'
+    };
+    return colorMap[cleanStatus] || 'badge-ghost';
+  };
+
   const {
     currentProject,
     isLoading,
@@ -39,6 +86,11 @@ const DashboardPage = () => {
       return;
     }
 
+    if (initialPrompt.trim().length < 10) {
+      toast.error('创作灵感至少需要10个字符，请详细描述您的创意');
+      return;
+    }
+
     try {
       clearError();
       const project = await createProject({
@@ -58,7 +110,7 @@ const DashboardPage = () => {
 
     try {
       clearError();
-      const updatedProject = await submitFeedback(
+      await submitFeedback(
         currentProject.project_id,
         feedbackData
       );
@@ -87,8 +139,6 @@ const DashboardPage = () => {
   useEffect(() => {
     const initializePage = async () => {
       try {
-        await fetchProjects();
-        // 如果有项目，自动选择第一个作为当前项目
         const storedProjects = await fetchProjects();
         if (storedProjects && storedProjects.length > 0) {
           // 可以在这里添加项目选择逻辑，比如选择最新的项目
@@ -101,7 +151,7 @@ const DashboardPage = () => {
     };
 
     initializePage();
-  }, []);
+  }, [fetchProjects]);
 
   return (
     <div className="container mx-auto p-4">
@@ -126,8 +176,8 @@ const DashboardPage = () => {
                       <div className="flex justify-between items-center">
                         <div>
                           <h4 className="font-semibold">{project.name}</h4>
-                          <div className="badge badge-outline">
-                            {project.status}
+                          <div className={`badge ${getStatusColor(project.status)} badge-sm mt-1`}>
+                            {getStatusText(project.status)}
                           </div>
                         </div>
                         <button
@@ -136,8 +186,17 @@ const DashboardPage = () => {
                             // 设置当前项目并切换到创作阶段
                             setCurrentProject(project);
                             // 根据状态设置对应的标签页
-                            if (project.status === 'reviewing_characters') {
+                            // 根据项目状态设置对应的创作阶段
+                            if (project.status === 'reviewing_characters' || project.status === 'completed') {
                               setActiveTab('characters');
+                            } else if (project.status === 'reviewing_trick') {
+                              setActiveTab('trick');
+                            } else if (project.status === 'reviewing_clues') {
+                              setActiveTab('clues');
+                            } else if (project.status === 'reviewing_script') {
+                              setActiveTab('script');
+                            } else if (project.status === 'reviewing_review') {
+                              setActiveTab('review');
                             } else {
                               setActiveTab('worldview');
                             }
@@ -211,8 +270,8 @@ const DashboardPage = () => {
           <div className="mb-6">
             <div className="bg-base-200 rounded-lg p-4">
               <h1 className="text-2xl font-bold">{currentProject.name}</h1>
-              <div className="badge badge-primary mt-2">
-                状态: {currentProject.status}
+              <div className={`badge ${getStatusColor(currentProject.status)} mt-2`}>
+                状态: {getStatusText(currentProject.status)}
               </div>
             </div>
           </div>

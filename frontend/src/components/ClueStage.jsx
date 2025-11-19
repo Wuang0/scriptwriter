@@ -17,14 +17,40 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
   useEffect(() => {
     // 加载项目的线索数据
     const clueState = project?.graph_state?.clues || {};
-    if (clueState.draft) {
+    if (clueState.draft && typeof clueState.draft === 'object') {
       setClueDistribution(clueState.draft);
     }
 
     // 从角色数据中提取角色列表
     const characterData = project?.graph_state?.characters?.final;
-    if (characterData && characterData.length > 0) {
-      setSelectedCharacter(characterData[0].name);
+    if (characterData) {
+      if (Array.isArray(characterData) && characterData.length > 0) {
+        // 新格式：数组
+        setSelectedCharacter(characterData[0].name);
+      } else if (typeof characterData === 'string') {
+        // 旧格式：字符串，尝试解析角色名称
+        const lines = characterData.split('\n');
+        const names = [];
+        for (const line of lines) {
+          // 使用相同的正则表达式和过滤逻辑
+          let match = line.match(/^\s*(?:\*\*?)*([^:*：]+?)[:：]\s*(.+?)(?:\n|$)/);
+          if (match) {
+            const roleName = match[1].trim();
+            // 基本过滤：确保是合理的角色名
+            if (roleName &&
+                roleName.length > 1 && // 至少2个字符
+                roleName.length < 50 && // 角色名不会太长
+                !roleName.match(/^(姓名|年龄|职业|性格|背景|秘密|外貌|特征|动机|关系|简介|描述)$/)) {
+              names.push(roleName);
+            }
+          }
+        }
+        // 去重并选择第一个有效角色名
+        const uniqueNames = [...new Set(names.filter(name => name && name.trim()))];
+        if (uniqueNames.length > 0) {
+          setSelectedCharacter(uniqueNames[0]);
+        }
+      }
     }
   }, [project]);
 
@@ -79,7 +105,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
 
       setClueDistribution(generatedClues);
       toast.success('AI线索分发生成成功！');
-    } catch (error) {
+    } catch {
       toast.error('生成失败，请重试');
     } finally {
       setIsGenerating(false);
@@ -88,7 +114,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
 
   const handleSubmit = () => {
     // 验证线索分发是否完整
-    if (clueDistribution.public_clues.length === 0) {
+    if (!clueDistribution.public_clues || (clueDistribution.public_clues || []).length === 0) {
       toast.error('请添加公共线索');
       return;
     }
@@ -143,7 +169,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
       ...prev,
       private_clues: {
         ...prev.private_clues,
-        [character]: prev.private_clues[character].map((clue, i) => i === index ? value : clue)
+        [character]: (prev.private_clues[character] || []).map((clue, i) => i === index ? value : clue)
       }
     }));
   };
@@ -153,7 +179,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
       ...prev,
       private_clues: {
         ...prev.private_clues,
-        [character]: prev.private_clues[character].filter((_, i) => i !== index)
+        [character]: (prev.private_clues[character] || []).filter((_, i) => i !== index)
       }
     }));
   };
@@ -208,7 +234,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
     return (
       <div className="space-y-6">
         <div className="flex items-center justify-between mb-4">
-          <h2 className="text-xl font-semibold text-gray-100 flex items-center gap-2">
+          <h2 className="text-xl font-semibold text-black-100 flex items-center gap-2">
             <Eye className="w-5 h-5 text-primary" />
             线索分发预览
           </h2>
@@ -223,14 +249,14 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
 
         {/* 公共线索 */}
         <div className="bg-base-200 rounded-lg p-6">
-          <h3 className="text-lg font-medium text-gray-200 mb-4 flex items-center gap-2">
+          <h3 className="text-lg font-medium text-black-100 mb-4 flex items-center gap-2">
             <Map className="w-4 h-4" />
             公共线索（所有玩家可见）
           </h3>
           <div className="grid gap-3">
-            {clueDistribution.public_clues.filter(clue => clue.trim()).map((clue, index) => (
+            {(clueDistribution.public_clues || []).filter(clue => clue && clue.trim()).map((clue, index) => (
               <div key={index} className="bg-base-100 p-3 rounded border-l-4 border-primary">
-                <span className="text-gray-300">{clue}</span>
+                <span className="text-black-300">{clue}</span>
               </div>
             ))}
           </div>
@@ -238,17 +264,17 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
 
         {/* 角色私有线索 */}
         <div className="bg-base-200 rounded-lg p-6">
-          <h3 className="text-lg font-medium text-gray-200 mb-4 flex items-center gap-2">
+          <h3 className="text-lg font-medium text-black-200 mb-4 flex items-center gap-2">
             <Users className="w-4 h-4" />
             角色私有线索
           </h3>
           <div className="space-y-4">
-            {Object.entries(clueDistribution.private_clues).map(([character, clues]) => (
+            {Object.entries(clueDistribution.private_clues || {}).map(([character, clues]) => (
               <div key={character} className="bg-base-100 rounded-lg p-4">
                 <h4 className="font-medium text-primary mb-3">{character}</h4>
                 <div className="space-y-2">
-                  {clues.filter(clue => clue.trim()).map((clue, index) => (
-                    <div key={index} className="text-gray-300 pl-4 border-l-2 border-secondary">
+                  {(clues || []).filter(clue => clue && clue.trim()).map((clue, index) => (
+                    <div key={index} className="text-black-300 pl-4 border-l-2 border-secondary">
                       {clue}
                     </div>
                   ))}
@@ -260,18 +286,18 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
 
         {/* 场景线索 */}
         <div className="bg-base-200 rounded-lg p-6">
-          <h3 className="text-lg font-medium text-gray-200 mb-4 flex items-center gap-2">
+          <h3 className="text-lg font-medium text-black-200 mb-4 flex items-center gap-2">
             <Target className="w-4 h-4" />
             场景线索
           </h3>
           <div className="space-y-3">
-            {clueDistribution.scene_clues
+            {(clueDistribution.scene_clues || [])
               .filter(clue => clue.location.trim() && clue.clue.trim())
               .map((clue, index) => (
               <div key={index} className="bg-base-100 p-3 rounded flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <span className="badge badge-outline">{clue.location}</span>
-                  <span className="text-gray-300">{clue.clue}</span>
+                  <span className="text-black-300">{clue.clue}</span>
                 </div>
                 <span className={`badge badge-sm ${
                   clue.importance === 'high' ? 'badge-error' :
@@ -287,9 +313,9 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
 
         {/* 时间线索 */}
         <div className="bg-base-200 rounded-lg p-6">
-          <h3 className="text-lg font-medium text-gray-200 mb-4">时间线索</h3>
+          <h3 className="text-lg font-medium text-black-200 mb-4">时间线索</h3>
           <div className="space-y-3">
-            {clueDistribution.timeline_clues
+            {(clueDistribution.timeline_clues || [])
               .filter(clue => clue.time.trim() && clue.clue.trim())
               .map((clue, index) => (
               <div key={index} className="bg-base-100 p-3 rounded">
@@ -297,7 +323,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
                   <span className="text-primary font-medium">{clue.time}</span>
                   {clue.character && <span className="badge badge-secondary badge-sm">{clue.character}</span>}
                 </div>
-                <div className="text-gray-300 pl-4">{clue.clue}</div>
+                <div className="text-black-300 pl-4">{clue.clue}</div>
               </div>
             ))}
           </div>
@@ -364,7 +390,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 公共线索 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-medium text-gray-300 flex items-center gap-2">
+          <h3 className="font-medium text-black-300 flex items-center gap-2">
             <Map className="w-4 h-4" />
             公共线索（所有玩家可见）
           </h3>
@@ -374,16 +400,16 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
           </button>
         </div>
         <div className="space-y-3">
-          {clueDistribution.public_clues.map((clue, index) => (
+          {(clueDistribution.public_clues || []).map((clue, index) => (
             <div key={index} className="flex gap-2">
               <input
                 type="text"
-                className="input input-bordered flex-1 bg-base-100 text-gray-100"
+                className="input input-bordered flex-1 bg-base-100 text-black-100"
                 placeholder={`公共线索 ${index + 1}`}
-                value={clue}
+                value={clue || ''}
                 onChange={(e) => updatePublicClue(index, e.target.value)}
               />
-              {clueDistribution.public_clues.length > 1 && (
+              {(clueDistribution.public_clues || []).length > 1 && (
                 <button
                   className="btn btn-error btn-sm"
                   onClick={() => removePublicClue(index)}
@@ -399,45 +425,42 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 角色私有线索 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-medium text-gray-300 flex items-center gap-2">
+          <h3 className="font-medium text-black-300 flex items-center gap-2">
             <Users className="w-4 h-4" />
             角色私有线索
           </h3>
           <div className="flex gap-2 items-center">
             <select
-              className="select select-bordered select-sm bg-base-100 text-gray-100"
+              className="select select-bordered select-sm bg-base-100 text-black-100"
               value={selectedCharacter}
               onChange={(e) => setSelectedCharacter(e.target.value)}
+              disabled
             >
-              <option value="">选择角色</option>
-              {project?.graph_state?.characters?.final?.map((character, index) => (
-                <option key={index} value={character.name}>
-                  {character.name}
-                </option>
-              ))}
+              <option value="">角色选择功能暂时禁用</option>
             </select>
-            <button className="btn btn-sm btn-secondary" onClick={addPrivateClue}>
+            <button className="btn btn-sm btn-secondary" onClick={addPrivateClue} disabled>
               <Plus className="w-4 h-4" />
               添加线索
             </button>
+            <span className="text-xs text-gray-500">角色选择功能维护中</span>
           </div>
         </div>
 
         <div className="space-y-4">
-          {Object.entries(clueDistribution.private_clues).map(([character, clues]) => (
+          {Object.entries(clueDistribution.private_clues || {}).map(([character, clues]) => (
             <div key={character} className="bg-base-100 rounded-lg p-4">
               <h4 className="font-medium text-primary mb-3">{character}</h4>
               <div className="space-y-2">
-                {clues.map((clue, index) => (
+                {(clues || []).map((clue, index) => (
                   <div key={index} className="flex gap-2">
                     <input
                       type="text"
-                      className="input input-bordered flex-1 bg-base-200 text-gray-100 text-sm"
+                      className="input input-bordered flex-1 bg-base-200 text-black-100 text-sm"
                       placeholder={`${character}的私有线索 ${index + 1}`}
-                      value={clue}
+                      value={clue || ''}
                       onChange={(e) => updatePrivateClue(character, index, e.target.value)}
                     />
-                    {clues.length > 1 && (
+                    {(clues || []).length > 1 && (
                       <button
                         className="btn btn-error btn-xs"
                         onClick={() => removePrivateClue(character, index)}
@@ -456,7 +479,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 场景线索 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-medium text-gray-300 flex items-center gap-2">
+          <h3 className="font-medium text-black-300 flex items-center gap-2">
             <Target className="w-4 h-4" />
             场景线索
           </h3>
@@ -466,24 +489,24 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
           </button>
         </div>
         <div className="space-y-3">
-          {clueDistribution.scene_clues.map((clue, index) => (
+          {(clueDistribution.scene_clues || []).map((clue, index) => (
             <div key={index} className="flex gap-2">
               <input
                 type="text"
-                className="input input-bordered w-1/3 bg-base-100 text-gray-100"
+                className="input input-bordered w-1/3 bg-base-100 text-black-100"
                 placeholder="地点"
                 value={clue.location}
                 onChange={(e) => updateSceneClue(index, 'location', e.target.value)}
               />
               <input
                 type="text"
-                className="input input-bordered flex-1 bg-base-100 text-gray-100"
+                className="input input-bordered flex-1 bg-base-100 text-black-100"
                 placeholder="线索描述"
                 value={clue.clue}
                 onChange={(e) => updateSceneClue(index, 'clue', e.target.value)}
               />
               <select
-                className="select select-bordered bg-base-100 text-gray-100"
+                className="select select-bordered bg-base-100 text-black-100"
                 value={clue.importance}
                 onChange={(e) => updateSceneClue(index, 'importance', e.target.value)}
               >
@@ -491,7 +514,7 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
                 <option value="medium">一般</option>
                 <option value="low">次要</option>
               </select>
-              {clueDistribution.scene_clues.length > 1 && (
+              {(clueDistribution.scene_clues || []).length > 1 && (
                 <button
                   className="btn btn-error btn-sm"
                   onClick={() => removeSceneClue(index)}
@@ -507,37 +530,37 @@ const ClueStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 时间线索 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-medium text-gray-300">时间线索</h3>
+          <h3 className="font-medium text-black-300">时间线索</h3>
           <button className="btn btn-sm btn-warning" onClick={addTimelineClue}>
             <Plus className="w-4 h-4" />
             添加时间线索
           </button>
         </div>
         <div className="space-y-3">
-          {clueDistribution.timeline_clues.map((clue, index) => (
+          {(clueDistribution.timeline_clues || []).map((clue, index) => (
             <div key={index} className="flex gap-2">
               <input
                 type="text"
-                className="input input-bordered w-1/4 bg-base-100 text-gray-100"
+                className="input input-bordered w-1/4 bg-base-100 text-black-100"
                 placeholder="时间点"
                 value={clue.time}
                 onChange={(e) => updateTimelineClue(index, 'time', e.target.value)}
               />
               <input
                 type="text"
-                className="input input-bordered flex-1 bg-base-100 text-gray-100"
+                className="input input-bordered flex-1 bg-base-100 text-black-100"
                 placeholder="线索内容"
                 value={clue.clue}
                 onChange={(e) => updateTimelineClue(index, 'clue', e.target.value)}
               />
               <input
                 type="text"
-                className="input input-bordered w-1/4 bg-base-100 text-gray-100"
+                className="input input-bordered w-1/4 bg-base-100 text-black-100"
                 placeholder="相关人物（可选）"
                 value={clue.character}
                 onChange={(e) => updateTimelineClue(index, 'character', e.target.value)}
               />
-              {clueDistribution.timeline_clues.length > 1 && (
+              {(clueDistribution.timeline_clues || []).length > 1 && (
                 <button
                   className="btn btn-error btn-sm"
                   onClick={() => removeTimelineClue(index)}

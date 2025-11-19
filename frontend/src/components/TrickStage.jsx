@@ -20,7 +20,8 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
   useEffect(() => {
     // 如果项目已有诡计数据，加载它
     const trickState = project?.graph_state?.trick || {};
-    if (trickState.draft) {
+    if (trickState.draft && typeof trickState.draft === 'object' && trickState.draft !== null) {
+      // 只接受结构化对象格式
       setTrickData(trickState.draft);
     }
   }, [project]);
@@ -67,7 +68,7 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
 
       setTrickData(generatedTrick);
       toast.success('AI核心诡计生成成功！');
-    } catch (error) {
+    } catch {
       toast.error('生成失败，请重试');
     } finally {
       setIsGenerating(false);
@@ -83,9 +84,9 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
     // 过滤空的关键线索和误导线索
     const filteredData = {
       ...trickData,
-      key_clues: trickData.key_clues.filter(clue => clue.trim()),
-      red_herrings: trickData.red_herrings.filter(herring => herring.trim()),
-      timeline: trickData.timeline.filter(event => event.time.trim() && event.event.trim())
+      key_clues: (trickData.key_clues || []).filter(clue => clue && clue.trim()),
+      red_herrings: (trickData.red_herrings || []).filter(herring => herring && herring.trim()),
+      timeline: (trickData.timeline || []).filter(event => event && event.time && event.time.trim() && event.event && event.event.trim())
     };
 
     // 使用与现有组件一致的数据结构
@@ -100,56 +101,56 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
   const addKeyClue = () => {
     setTrickData(prev => ({
       ...prev,
-      key_clues: [...prev.key_clues, '']
+      key_clues: [...(prev.key_clues || []), '']
     }));
   };
 
   const updateKeyClue = (index, value) => {
     setTrickData(prev => ({
       ...prev,
-      key_clues: prev.key_clues.map((clue, i) => i === index ? value : clue)
+      key_clues: (prev.key_clues || []).map((clue, i) => i === index ? value : clue)
     }));
   };
 
   const removeKeyClue = (index) => {
     setTrickData(prev => ({
       ...prev,
-      key_clues: prev.key_clues.filter((_, i) => i !== index)
+      key_clues: (prev.key_clues || []).filter((_, i) => i !== index)
     }));
   };
 
   const addRedHerring = () => {
     setTrickData(prev => ({
       ...prev,
-      red_herrings: [...prev.red_herrings, '']
+      red_herrings: [...(prev.red_herrings || []), '']
     }));
   };
 
   const updateRedHerring = (index, value) => {
     setTrickData(prev => ({
       ...prev,
-      red_herrings: prev.red_herrings.map((herring, i) => i === index ? value : herring)
+      red_herrings: (prev.red_herrings || []).map((herring, i) => i === index ? value : herring)
     }));
   };
 
   const removeRedHerring = (index) => {
     setTrickData(prev => ({
       ...prev,
-      red_herrings: prev.red_herrings.filter((_, i) => i !== index)
+      red_herrings: (prev.red_herrings || []).filter((_, i) => i !== index)
     }));
   };
 
   const addTimelineEvent = () => {
     setTrickData(prev => ({
       ...prev,
-      timeline: [...prev.timeline, { time: '', event: '' }]
+      timeline: [...(prev.timeline || []), { time: '', event: '' }]
     }));
   };
 
   const updateTimelineEvent = (index, field, value) => {
     setTrickData(prev => ({
       ...prev,
-      timeline: prev.timeline.map((event, i) =>
+      timeline: (prev.timeline || []).map((event, i) =>
         i === index ? { ...event, [field]: value } : event
       )
     }));
@@ -158,7 +159,7 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
   const removeTimelineEvent = (index) => {
     setTrickData(prev => ({
       ...prev,
-      timeline: prev.timeline.filter((_, i) => i !== index)
+      timeline: (prev.timeline || []).filter((_, i) => i !== index)
     }));
   };
 
@@ -167,7 +168,7 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
     return (
       <div className="space-y-6">
         <div className="flex items-center justify-between mb-4">
-          <h2 className="text-xl font-semibold text-gray-100 flex items-center gap-2">
+          <h2 className="text-xl font-semibold text-black-100 flex items-center gap-2">
             <AlertTriangle className="w-5 h-5 text-warning" />
             核心诡计预览
           </h2>
@@ -183,43 +184,43 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
         <div className="bg-base-200 rounded-lg p-6">
           <div className="prose prose-invert max-w-none">
             <h3 className="text-lg font-medium text-gray-200 mb-3">作案手法</h3>
-            <p className="text-gray-400 mb-6">{trickData.murder_method || '未填写'}</p>
+            <p className="text-base-content/80 mb-6">{trickData.murder_method || '未填写'}</p>
 
             <h3 className="text-lg font-medium text-gray-200 mb-3">核心谜题</h3>
-            <p className="text-gray-400 mb-6">{trickData.mystery_core || '未填写'}</p>
+            <p className="text-base-content/80 mb-6">{trickData.mystery_core || '未填写'}</p>
 
             <h3 className="text-lg font-medium text-gray-200 mb-3">关键线索</h3>
-            <ul className="list-disc list-inside text-gray-400 space-y-2 mb-6">
-              {trickData.key_clues.filter(clue => clue.trim()).map((clue, index) => (
+            <ul className="list-disc list-inside text-base-content/80 space-y-2 mb-6">
+              {(trickData.key_clues || []).filter(clue => clue && clue.trim()).map((clue, index) => (
                 <li key={index}>{clue}</li>
               ))}
             </ul>
 
             <h3 className="text-lg font-medium text-gray-200 mb-3">误导线索</h3>
-            <ul className="list-disc list-inside text-gray-400 space-y-2 mb-6">
-              {trickData.red_herrings.filter(herring => herring.trim()).map((herring, index) => (
+            <ul className="list-disc list-inside text-base-content/80 space-y-2 mb-6">
+              {(trickData.red_herrings || []).filter(herring => herring && herring.trim()).map((herring, index) => (
                 <li key={index}>{herring}</li>
               ))}
             </ul>
 
             <h3 className="text-lg font-medium text-gray-200 mb-3">作案时间线</h3>
             <div className="space-y-3 mb-6">
-              {trickData.timeline.filter(event => event.time.trim() && event.event.trim()).map((event, index) => (
+              {(trickData.timeline || []).filter(event => event && event.time && event.time.trim() && event.event && event.event.trim()).map((event, index) => (
                 <div key={index} className="flex gap-4">
                   <span className="text-primary font-medium whitespace-nowrap">{event.time}</span>
-                  <span className="text-gray-400">{event.event}</span>
+                  <span className="text-base-content/80">{event.event}</span>
                 </div>
               ))}
             </div>
 
             <h3 className="text-lg font-medium text-gray-200 mb-3">动机分析</h3>
-            <p className="text-gray-400 mb-6">{trickData.motivation || '未填写'}</p>
+            <p className="text-base-content/80 mb-6">{trickData.motivation || '未填写'}</p>
 
             <h3 className="text-lg font-medium text-gray-200 mb-3">作案机会</h3>
-            <p className="text-gray-400 mb-6">{trickData.opportunity || '未填写'}</p>
+            <p className="text-base-content/80 mb-6">{trickData.opportunity || '未填写'}</p>
 
             <h3 className="text-lg font-medium text-gray-200 mb-3">掩盖手法</h3>
-            <p className="text-gray-400">{trickData.cover_story || '未填写'}</p>
+            <p className="text-base-content/80">{trickData.cover_story || '未填写'}</p>
           </div>
         </div>
 
@@ -291,12 +292,12 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
             placeholder="描述具体的作案手法，要具有独创性和合理性..."
             height={100}
             label={
-              <span className="label-text font-medium text-gray-300 flex items-center gap-2">
+              <span className="label-text font-medium text-black-100 flex items-center gap-2">
                 <Target className="w-4 h-4" />
                 作案手法
               </span>
             }
-            hideToolbar={false}
+            hideToolbar={true}
             viewMode="edit"
           />
         </label>
@@ -310,12 +311,12 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
             placeholder="描述整个案件的核心矛盾和推理关键..."
             height={100}
             label={
-              <span className="label-text font-medium text-gray-300 flex items-center gap-2">
+              <span className="label-text font-medium text-black-100 flex items-center gap-2">
                 <AlertTriangle className="w-4 h-4" />
                 核心谜题
               </span>
             }
-            hideToolbar={false}
+            hideToolbar={true}
             viewMode="edit"
           />
       </div>
@@ -323,7 +324,7 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 关键线索 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-medium text-gray-300 flex items-center gap-2">
+          <h3 className="font-medium text-black-100 flex items-center gap-2">
             <Shield className="w-4 h-4" />
             关键线索
           </h3>
@@ -332,16 +333,16 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
           </button>
         </div>
         <div className="space-y-3">
-          {trickData.key_clues.map((clue, index) => (
+          {(trickData.key_clues || []).map((clue, index) => (
             <div key={index} className="flex gap-2">
               <input
                 type="text"
-                className="input input-bordered flex-1 bg-base-100 text-gray-100"
+                className="input input-bordered flex-1 bg-base-100 text-black-100"
                 placeholder={`关键线索 ${index + 1}`}
-                value={clue}
+                value={clue || ''}
                 onChange={(e) => updateKeyClue(index, e.target.value)}
               />
-              {trickData.key_clues.length > 1 && (
+              {(trickData.key_clues || []).length > 1 && (
                 <button
                   className="btn btn-error btn-sm"
                   onClick={() => removeKeyClue(index)}
@@ -357,22 +358,22 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 误导线索 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-medium text-gray-300">误导线索</h3>
+          <h3 className="font-medium text-black-100">误导线索</h3>
           <button className="btn btn-sm btn-secondary" onClick={addRedHerring}>
             添加误导
           </button>
         </div>
         <div className="space-y-3">
-          {trickData.red_herrings.map((herring, index) => (
+          {(trickData.red_herrings || []).map((herring, index) => (
             <div key={index} className="flex gap-2">
               <input
                 type="text"
-                className="input input-bordered flex-1 bg-base-100 text-gray-100"
+                className="input input-bordered flex-1 bg-base-100 text-black-100"
                 placeholder={`误导线索 ${index + 1}`}
-                value={herring}
+                value={herring || ''}
                 onChange={(e) => updateRedHerring(index, e.target.value)}
               />
-              {trickData.red_herrings.length > 1 && (
+              {(trickData.red_herrings || []).length > 1 && (
                 <button
                   className="btn btn-error btn-sm"
                   onClick={() => removeRedHerring(index)}
@@ -388,7 +389,7 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 时间线 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="font-medium text-gray-300 flex items-center gap-2">
+          <h3 className="font-medium text-black-100 flex items-center gap-2">
             <Clock className="w-4 h-4" />
             作案时间线
           </h3>
@@ -397,23 +398,23 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
           </button>
         </div>
         <div className="space-y-3">
-          {trickData.timeline.map((event, index) => (
+          {(trickData.timeline || []).map((event, index) => (
             <div key={index} className="flex gap-2">
               <input
                 type="text"
-                className="input input-bordered w-1/3 bg-base-100 text-gray-100"
+                className="input input-bordered w-1/3 bg-base-100 text-black-100"
                 placeholder="时间点"
-                value={event.time}
+                value={event?.time || ''}
                 onChange={(e) => updateTimelineEvent(index, 'time', e.target.value)}
               />
               <input
                 type="text"
-                className="input input-bordered flex-1 bg-base-100 text-gray-100"
+                className="input input-bordered flex-1 bg-base-100 text-black-100"
                 placeholder="事件描述"
-                value={event.event}
+                value={event?.event || ''}
                 onChange={(e) => updateTimelineEvent(index, 'event', e.target.value)}
               />
-              {trickData.timeline.length > 1 && (
+              {(trickData.timeline || []).length > 1 && (
                 <button
                   className="btn btn-error btn-sm"
                   onClick={() => removeTimelineEvent(index)}
@@ -431,10 +432,10 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
         <div className="bg-base-200 rounded-lg p-6">
           <label className="form-control">
             <div className="label">
-              <span className="label-text font-medium text-gray-300">作案动机</span>
+              <span className="label-text font-medium text-black-100">作案动机</span>
             </div>
             <textarea
-              className="textarea textarea-bordered h-20 bg-base-100 text-gray-100"
+              className="textarea textarea-bordered h-20 bg-base-100 text-black-100"
               placeholder="描述凶手的作案动机..."
               value={trickData.motivation}
               onChange={(e) => setTrickData(prev => ({ ...prev, motivation: e.target.value }))}
@@ -445,10 +446,10 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
         <div className="bg-base-200 rounded-lg p-6">
           <label className="form-control">
             <div className="label">
-              <span className="label-text font-medium text-gray-300">作案机会</span>
+              <span className="label-text font-medium text-black-100">作案机会</span>
             </div>
             <textarea
-              className="textarea textarea-bordered h-20 bg-base-100 text-gray-100"
+              className="textarea textarea-bordered h-20 bg-base-100 text-black-100"
               placeholder="描述凶手如何获得作案机会..."
               value={trickData.opportunity}
               onChange={(e) => setTrickData(prev => ({ ...prev, opportunity: e.target.value }))}
@@ -459,10 +460,10 @@ const TrickStage = ({ project, onSubmitFeedback, isLoading }) => {
         <div className="bg-base-200 rounded-lg p-6">
           <label className="form-control">
             <div className="label">
-              <span className="label-text font-medium text-gray-300">掩盖手法</span>
+              <span className="label-text font-medium text-black-100">掩盖手法</span>
             </div>
             <textarea
-              className="textarea textarea-bordered h-20 bg-base-100 text-gray-100"
+              className="textarea textarea-bordered h-20 bg-base-100 text-black-100"
               placeholder="描述如何掩盖犯罪行为..."
               value={trickData.cover_story}
               onChange={(e) => setTrickData(prev => ({ ...prev, cover_story: e.target.value }))}

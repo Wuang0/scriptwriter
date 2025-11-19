@@ -98,11 +98,16 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
 
       setReviewData(generatedReview);
       toast.success('AI审查报告生成成功！');
-    } catch (error) {
+    } catch {
       toast.error('生成失败，请重试');
     } finally {
       setIsGeneratingReview(false);
     }
+  };
+
+  const downloadReport = (format) => {
+    // TODO: 实现报告下载功能
+    toast(`下载${format}格式报告功能开发中...`);
   };
 
   const handleSubmit = () => {
@@ -209,7 +214,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
     return (
       <div className="space-y-6">
         <div className="flex items-center justify-between mb-4">
-          <h2 className="text-xl font-semibold text-gray-100 flex items-center gap-2">
+          <h2 className="text-xl font-semibold text-black-100 flex items-center gap-2">
             <FileCheck className="w-5 h-5 text-primary" />
             最终审查报告
           </h2>
@@ -244,7 +249,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
                 className={`w-8 h-8 ${
                   star <= Math.round(reviewData.overall_score / 20)
                     ? 'fill-yellow-400 text-yellow-400'
-                    : 'text-gray-600'
+                    : 'text-black-600'
                 }`}
               />
             ))}
@@ -261,64 +266,64 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
         {/* 各项评分 */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-base-200 rounded-lg p-6">
-            <h4 className="font-medium text-gray-200 mb-4 flex items-center gap-2">
+            <h4 className="font-medium text-black-200 mb-4 flex items-center gap-2">
               <BookOpen className="w-4 h-4" />
               世界观设定
             </h4>
             <div className={`text-3xl font-bold ${getScoreColor(reviewData.reviews.worldview.score)}`}>
               {reviewData.reviews.worldview.score}分
             </div>
-            <p className="text-gray-400 mt-2 text-sm">{reviewData.reviews.worldview.comments}</p>
+            <p className="text-base-content/80 mt-2 text-sm">{reviewData.reviews.worldview.comments}</p>
           </div>
 
           <div className="bg-base-200 rounded-lg p-6">
-            <h4 className="font-medium text-gray-200 mb-4 flex items-center gap-2">
+            <h4 className="font-medium text-black-200 mb-4 flex items-center gap-2">
               <Users className="w-4 h-4" />
               角色塑造
             </h4>
             <div className={`text-3xl font-bold ${getScoreColor(reviewData.reviews.characters.score)}`}>
               {reviewData.reviews.characters.score}分
             </div>
-            <p className="text-gray-400 mt-2 text-sm">{reviewData.reviews.characters.comments}</p>
+            <p className="text-base-content/80 mt-2 text-sm">{reviewData.reviews.characters.comments}</p>
           </div>
 
           <div className="bg-base-200 rounded-lg p-6">
-            <h4 className="font-medium text-gray-200 mb-4 flex items-center gap-2">
+            <h4 className="font-medium text-black-200 mb-4 flex items-center gap-2">
               <Target className="w-4 h-4" />
               核心诡计
             </h4>
             <div className={`text-3xl font-bold ${getScoreColor(reviewData.reviews.trick.score)}`}>
               {reviewData.reviews.trick.score}分
             </div>
-            <p className="text-gray-400 mt-2 text-sm">{reviewData.reviews.trick.comments}</p>
+            <p className="text-base-content/80 mt-2 text-sm">{reviewData.reviews.trick.comments}</p>
           </div>
 
           <div className="bg-base-200 rounded-lg p-6">
-            <h4 className="font-medium text-gray-200 mb-4 flex items-center gap-2">
+            <h4 className="font-medium text-black-200 mb-4 flex items-center gap-2">
               <Map className="w-4 h-4" />
               线索分发
             </h4>
             <div className={`text-3xl font-bold ${getScoreColor(reviewData.reviews.clues.score)}`}>
               {reviewData.reviews.clues.score}分
             </div>
-            <p className="text-gray-400 mt-2 text-sm">{reviewData.reviews.clues.comments}</p>
+            <p className="text-base-content/80 mt-2 text-sm">{reviewData.reviews.clues.comments}</p>
           </div>
 
           <div className="bg-base-200 rounded-lg p-6 md:col-span-2">
-            <h4 className="font-medium text-gray-200 mb-4 flex items-center gap-2">
+            <h4 className="font-medium text-black-200 mb-4 flex items-center gap-2">
               <Clock className="w-4 h-4" />
               剧本质量
             </h4>
             <div className={`text-3xl font-bold ${getScoreColor(reviewData.reviews.script.score)}`}>
               {reviewData.reviews.script.score}分
             </div>
-            <p className="text-gray-400 mt-2 text-sm">{reviewData.reviews.script.comments}</p>
+            <p className="text-base-content/80 mt-2 text-sm">{reviewData.reviews.script.comments}</p>
           </div>
         </div>
 
         {/* 主要问题 */}
         <div className="bg-base-200 rounded-lg p-6">
-          <h4 className="font-medium text-gray-200 mb-4 flex items-center gap-2">
+          <h4 className="font-medium text-black-200 mb-4 flex items-center gap-2">
             <AlertTriangle className="w-4 h-4 text-warning" />
             主要问题与改进建议
           </h4>
@@ -327,7 +332,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
               review.issues.length > 0 && (
                 <div key={category} className="bg-base-100 rounded p-4">
                   <h5 className="font-medium text-primary mb-2 capitalize">{category}</h5>
-                  <ul className="list-disc list-inside text-gray-400 space-y-1">
+                  <ul className="list-disc list-inside text-base-content/80 space-y-1">
                     {review.issues.filter(issue => issue.trim()).map((issue, index) => (
                       <li key={index}>{issue}</li>
                     ))}
@@ -341,7 +346,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
         {/* 最终意见 */}
         {reviewData.final_notes && (
           <div className="bg-base-200 rounded-lg p-6">
-            <h4 className="font-medium text-gray-200 mb-4 flex items-center gap-2">
+            <h4 className="font-medium text-black-200 mb-4 flex items-center gap-2">
               <MessageSquare className="w-4 h-4" />
               最终意见
             </h4>
@@ -354,12 +359,12 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
         {/* 改进建议 */}
         {reviewData.suggestions.length > 0 && (
           <div className="bg-base-200 rounded-lg p-6">
-            <h4 className="font-medium text-gray-200 mb-4">改进建议</h4>
+            <h4 className="font-medium text-black-200 mb-4">改进建议</h4>
             <div className="grid gap-2">
               {reviewData.suggestions.map((suggestion, index) => (
                 <div key={index} className="bg-base-100 p-3 rounded flex items-center gap-3">
                   <span className="badge badge-outline badge-sm">{index + 1}</span>
-                  <span className="text-gray-300">{suggestion}</span>
+                  <span className="text-black-300">{suggestion}</span>
                 </div>
               ))}
             </div>
@@ -458,7 +463,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
         {activeReviewTab && (
           <div className="space-y-4">
             <div className="flex items-center justify-between">
-              <h3 className="font-medium text-gray-300">
+              <h3 className="font-medium text-black-300">
                 {activeReviewTab === 'worldview' && '世界观设定审查'}
                 {activeReviewTab === 'characters' && '角色塑造审查'}
                 {activeReviewTab === 'trick' && '核心诡计审查'}
@@ -466,16 +471,16 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
                 {activeReviewTab === 'script' && '剧本质量审查'}
               </h3>
               <div className="flex items-center gap-3">
-                <span className="text-gray-400">评分：</span>
+                <span className="text-base-content/80">评分：</span>
                 <input
                   type="number"
-                  className="input input-bordered w-20 bg-base-100 text-gray-100"
+                  className="input input-bordered w-20 bg-base-100 text-black-100"
                   min="0"
                   max="100"
                   value={reviewData.reviews[activeReviewTab].score}
                   onChange={(e) => updateReviewScore(activeReviewTab, parseInt(e.target.value) || 0)}
                 />
-                <span className="text-gray-400">/100</span>
+                <span className="text-base-content/80">/100</span>
               </div>
             </div>
 
@@ -485,13 +490,13 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
               placeholder="请输入对此项的详细评价..."
               height={120}
               label="评论意见"
-              hideToolbar={false}
+              hideToolbar={true}
               viewMode="edit"
             />
 
             <div>
               <div className="flex items-center justify-between mb-3">
-                <span className="text-gray-400">问题与改进建议</span>
+                <span className="text-base-content/80">问题与改进建议</span>
                 <button className="btn btn-sm btn-outline" onClick={() => addIssue(activeReviewTab)}>
                   添加问题
                 </button>
@@ -501,7 +506,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
                   <div key={index} className="flex gap-2">
                     <input
                       type="text"
-                      className="input input-bordered flex-1 bg-base-100 text-gray-100"
+                      className="input input-bordered flex-1 bg-base-100 text-black-100"
                       placeholder={`问题 ${index + 1}`}
                       value={issue}
                       onChange={(e) => updateIssue(activeReviewTab, index, e.target.value)}
@@ -530,7 +535,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
           placeholder="请输入最终的总体评价和建议..."
           height={150}
           label="最终审查意见"
-          hideToolbar={false}
+          hideToolbar={true}
           viewMode="edit"
         />
       </div>
@@ -538,7 +543,7 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
       {/* 审批决定 */}
       <div className="bg-base-200 rounded-lg p-6">
         <div className="flex items-center gap-4">
-          <span className="font-medium text-gray-300">审批决定：</span>
+          <span className="font-medium text-black-300">审批决定：</span>
           <label className="cursor-pointer flex items-center gap-2">
             <input
               type="radio"

@@ -16,7 +16,7 @@ const ProjectsPage = () => {
       try {
         await deleteProject(projectId);
         toast.success('项目已删除');
-      } catch (error) {
+      } catch {
         toast.error('删除项目失败');
       }
       setDropdownOpen(null);
@@ -36,25 +36,25 @@ const ProjectsPage = () => {
 
   const getStatusText = (status) => {
     const statusMap = {
-      'worldview': '世界观创建',
-      'character': '角色塑造',
-      'trick': '核心诡计',
-      'clue': '线索分发',
-      'script': '剧本生成',
-      'review': '最终审查',
+      'reviewing_worldview': '世界观创建',
+      'reviewing_characters': '角色塑造',
+      'reviewing_trick': '核心诡计',
+      'reviewing_clues': '线索分发',
+      'reviewing_script': '剧本生成',
+      'reviewing_review': '最终审查',
       'completed': '已完成'
     };
-    return statusMap[status] || '未知状态';
+    return statusMap[status] || status || '未知状态';
   };
 
   const getStatusColor = (status) => {
     const colorMap = {
-      'worldview': 'badge-warning',
-      'character': 'badge-info',
-      'trick': 'badge-error',
-      'clue': 'badge-secondary',
-      'script': 'badge-accent',
-      'review': 'badge-success',
+      'reviewing_worldview': 'badge-warning',
+      'reviewing_characters': 'badge-info',
+      'reviewing_trick': 'badge-error',
+      'reviewing_clues': 'badge-secondary',
+      'reviewing_script': 'badge-accent',
+      'reviewing_review': 'badge-success',
       'completed': 'badge-primary'
     };
     return colorMap[status] || 'badge-ghost';
@@ -74,7 +74,7 @@ const ProjectsPage = () => {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-6">
         <div>
           <h1 className="text-3xl font-bold text-gray-100">我的项目</h1>
-          <p className="text-gray-400 mt-2">管理您的所有剧本杀创作项目</p>
+          <p className="text-base-content/80 mt-2">管理您的所有剧本杀创作项目</p>
         </div>
         <div className="mt-4 sm:mt-0">
           <button className="btn btn-primary btn-sm sm:btn-md gap-2">
@@ -124,9 +124,9 @@ const ProjectsPage = () => {
       <div className="bg-base-100 rounded-lg shadow-sm">
         {projects?.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-12">
-            <BookOpen className="w-16 h-16 text-gray-500 mb-4" />
+            <BookOpen className="w-16 h-16 text-base-content/70 mb-4" />
             <h3 className="text-xl font-semibold text-gray-300 mb-2">还没有项目</h3>
-            <p className="text-gray-500 mb-6">创建您的第一个剧本杀项目开始创作吧</p>
+            <p className="text-base-content/70 mb-6">创建您的第一个剧本杀项目开始创作吧</p>
             <button className="btn btn-primary">
               <Plus className="w-4 h-4" />
               创建项目
@@ -146,12 +146,12 @@ const ProjectsPage = () => {
               </thead>
               <tbody>
                 {projects?.map((project) => (
-                  <tr key={project.id} className="hover:bg-base-200">
+                  <tr key={project.project_id} className="hover:bg-base-200">
                     <td>
                       <div>
                         <div className="font-medium text-gray-100">{project.name}</div>
                         {project.description && (
-                          <div className="text-sm text-gray-500 truncate max-w-xs">
+                          <div className="text-sm text-base-content/70 truncate max-w-xs">
                             {project.description}
                           </div>
                         )}
@@ -162,31 +162,31 @@ const ProjectsPage = () => {
                         {getStatusText(project.status)}
                       </span>
                     </td>
-                    <td className="text-gray-400">{formatDate(project.created_at)}</td>
-                    <td className="text-gray-400">{formatDate(project.updated_at)}</td>
+                    <td className="text-base-content/80">{formatDate(project.created_at)}</td>
+                    <td className="text-base-content/80">{formatDate(project.updated_at)}</td>
                     <td className="text-right">
                       <div className="dropdown dropdown-end">
                         <button
                           tabIndex={0}
                           className="btn btn-ghost btn-sm btn-circle"
-                          onClick={() => setDropdownOpen(dropdownOpen === project.id ? null : project.id)}
+                          onClick={() => setDropdownOpen(dropdownOpen === project.project_id ? null : project.project_id)}
                         >
                           <MoreHorizontal className="w-4 h-4" />
                         </button>
                         <ul
                           tabIndex={0}
                           className={`dropdown-content menu bg-base-100 rounded-box z-[1] w-52 p-2 shadow-lg border border-base-300 ${
-                            dropdownOpen === project.id ? '' : 'hidden'
+                            dropdownOpen === project.project_id ? '' : 'hidden'
                           }`}
                         >
                           <li>
-                            <a href={`/project/${project.id}`} className="text-gray-300 hover:text-primary">
+                            <a href={`/project/${project.project_id}`} className="text-gray-300 hover:text-primary">
                               <Eye className="w-4 h-4" />
                               查看详情
                             </a>
                           </li>
                           <li>
-                            <a href={`/project/${project.id}/edit`} className="text-gray-300 hover:text-warning">
+                            <a href={`/project/${project.project_id}/edit`} className="text-gray-300 hover:text-warning">
                               <Edit className="w-4 h-4" />
                               编辑项目
                             </a>
@@ -194,7 +194,7 @@ const ProjectsPage = () => {
                           <li>
                             <button
                               className="text-gray-300 hover:text-error"
-                              onClick={() => handleDeleteProject(project.id, project.name)}
+                              onClick={() => handleDeleteProject(project.project_id, project.name)}
                             >
                               <Trash2 className="w-4 h-4" />
                               删除项目

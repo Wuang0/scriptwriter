@@ -183,7 +183,7 @@ const MarkdownTemplate = ({ type, onInsert }) => {
       setCopied(true);
       toast.success('模板已复制到剪贴板');
       setTimeout(() => setCopied(false), 2000);
-    } catch (error) {
+    } catch {
       toast.error('复制失败，请手动复制');
     }
   };
@@ -234,12 +234,12 @@ const MarkdownTemplate = ({ type, onInsert }) => {
       </div>
 
       <div className="bg-base-100 p-3 rounded text-sm max-h-64 overflow-y-auto">
-        <pre className="text-gray-400 whitespace-pre-wrap font-mono text-xs">
+        <pre className="text-base-content/80 whitespace-pre-wrap font-mono text-xs">
           {currentTemplate}
         </pre>
       </div>
 
-      <div className="mt-3 text-xs text-gray-500">
+      <div className="mt-3 text-xs text-base-content/70">
         💡 提示：你可以复制或插入此模板，然后根据自己的需求进行修改
       </div>
     </div>
