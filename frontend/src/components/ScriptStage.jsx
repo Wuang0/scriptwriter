@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { BookOpen, Download, FileText, RefreshCw, Play, Save, Eye, AlertCircle, Settings } from 'lucide-react';
 import toast from 'react-hot-toast';
 import MarkdownEditor, { MarkdownDisplay } from './MarkdownEditor';
-import { projectAPI } from '../services/api';
 
 const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
   const [scriptData, setScriptData] = useState({
@@ -75,7 +74,7 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
       // 从时间线中提取可能的线索
       if (convertedData.timeline) {
         convertedData.timeline.forEach(item => {
-          if (item.event && item.event.includes('线索') || item.event.includes('证据')) {
+          if (item.event && ['线索', '证据'].some(keyword => item.event.includes(keyword))) {
             allClues.push({
               character: item.witnesses ? item.witnesses.join(', ') : '未知',
               content: item.event,
@@ -134,38 +133,28 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
 
     setIsGenerating(true);
     try {
-      // 调用后端API生成剧本
       toast.loading('正在生成剧本，请稍候...', { id: 'script-generation' });
 
-      const projectId = project.id || project.project_id;
+      const projectId = project.project_id;
       if (!projectId) {
         console.error('项目ID未找到:', project);
         toast.error('项目数据异常，请刷新页面重试');
+        setIsGenerating(false);
         return;
       }
 
-      const response = await projectAPI.submitFeedback(projectId, {
-        feedback: {
+      if (onSubmitFeedback) {
+        await onSubmitFeedback({
           script: {
             feedback: 'GENERATE_SCRIPT'
           }
-        }
-      });
-
-      toast.dismiss('script-generation');
-      toast.success('剧本生成成功！');
-
-      // 触发父组件刷新数据
-      if (onSubmitFeedback) {
-        onSubmitFeedback({
-          script: {
-            feedback: 'ACCEPT',
-            final: response
-          }
         });
+        toast.dismiss('script-generation');
+        toast.success('剧本生成成功！');
       }
     } catch (error) {
       console.error('剧本生成失败:', error);
+      toast.dismiss('script-generation');
       toast.error('生成失败，请重试');
     } finally {
       setIsGenerating(false);
@@ -188,9 +177,17 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
   };
 
   const downloadScript = (format) => {
-    // 这里可以实现下载功能
     toast.success(`开始下载${format === 'pdf' ? 'PDF' : 'Word'}格式剧本`);
   };
+
+  if (!project) {
+    return (
+      <div className="text-center py-8">
+        <span className="loading loading-spinner loading-lg"></span>
+        <p className="mt-4">加载项目数据中...</p>
+      </div>
+    );
+  }
 
   if (previewMode && scriptData) {
     return (
@@ -451,7 +448,14 @@ const ScriptStage = ({ project, onSubmitFeedback, isLoading }) => {
             {(scriptData?.evidence_list || []).map((evidence, index) => (
               <div key={index} className="bg-base-100 p-3 rounded flex items-center gap-3">
                 <span className="badge badge-outline badge-sm">{index + 1}</span>
-                <span className="text-black-300">{evidence}</span>
+                {typeof evidence === 'object' ? (
+                  <>
+                    <span className="badge badge-sm">{evidence.character}</span>
+                    <span className="text-black-300">{evidence.content}</span>
+                  </>
+                ) : (
+                  <span className="text-black-300">{evidence}</span>
+                )}
               </div>
             ))}
           </div>

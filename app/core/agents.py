@@ -6,10 +6,12 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_community.chat_models import ChatZhipuAI
 import time
 from jinja2 import Template
+import json
+import re
 
 from .state import ScriptState, ProjectStage
 from .prompts import prompt_manager
-from .config import AISettings, validate_settings
+from .config import AISettings, validate_settings, DefaultValuesSettings
 from .exceptions import AIServiceError, handle_async_exceptions
 from .logging import get_logger, log_async_performance
 
@@ -124,6 +126,66 @@ class AIAgent:
             }
         }
 
+    @staticmethod
+    def _parse_json_content(content: str) -> dict:
+        """
+        通用的 JSON 解析方法，支持多种解析策略
+
+        策略优先级：
+        1. 提取 ```json``` 代码块
+        2. 括号匹配找到完整的 JSON 对象
+        3. 直接解析
+
+        Args:
+            content: 待解析的内容
+
+        Returns:
+            解析后的字典，如果解析失败返回 None
+        """
+        # 方法1. 尝试提取```json```代码块
+        json_pattern = r'```json\s*(.*?)\s*```'
+        match = re.search(json_pattern, content, re.DOTALL)
+        if match:
+            try:
+                data = json.loads(match.group(1).strip())
+                logger.debug("成功从```json```代码块解析", stage="json_parser", method="code_block")
+                return data
+            except json.JSONDecodeError as e:
+                logger.debug(f"```json```代码块解析失败: {e}", stage="json_parser", method="code_block", error=str(e))
+
+        # 方法2: 尝试找到第一个完整的JSON对象
+        start_idx = content.find('{')
+        if start_idx != -1:
+            # 使用栈来找到匹配的 }
+            stack = []
+            for i in range(start_idx, len(content)):
+                if content[i] == '{':
+                    stack.append('{')
+                elif content[i] == '}':
+                    if not stack:
+                        continue
+                    stack.pop()
+                    if not stack:
+                        # 找到完整的JSON对象
+                        json_str = content[start_idx:i+1]
+                        try:
+                            data = json.loads(json_str)
+                            logger.debug("成功通过括号匹配解析JSON", stage="json_parser", method="bracket_match")
+                            return data
+                        except json.JSONDecodeError as e:
+                            logger.debug(f"括号匹配解析失败: {e}", stage="json_parser", method="bracket_match", error=str(e))
+                        break
+
+        # 方法3: 尝试直接解析
+        try:
+            data = json.loads(content.strip())
+            logger.debug("成功直接解析JSON", stage="json_parser", method="direct")
+            return data
+        except json.JSONDecodeError:
+            logger.debug("JSON解析失败", stage="json_parser", method="direct")
+
+        return None
+
 
 class WorldviewAgent(AIAgent):
     """世界观架构师代理"""
@@ -133,7 +195,12 @@ class WorldviewAgent(AIAgent):
 
     async def invoke(self, state: ScriptState) -> dict:
         """调用世界观架构师"""
-        print(f"正在调用{self.name}...")
+        logger.info(
+            f"正在调用{self.name}",
+            agent=self.name,
+            stage=self.stage,
+            project_id=state.get("project_id")
+        )
 
         # 准备提示词变量
         variables = self._prepare_prompt_variables(state)
@@ -141,11 +208,11 @@ class WorldviewAgent(AIAgent):
         # 获取提示词
         prompt_str = prompt_manager.get_prompt(self.stage, **variables)
 
-        # 创建链并调用
+        # 创建链并调用（使用异步调用）
         chain = self._create_chain(prompt_str)
-        result = chain.invoke(variables)
+        result = await chain.ainvoke(variables)
 
-        print(f"{self.name}生成完成")
+        logger.info(f"{self.name}生成完成", agent=self.name, stage=self.stage)
         return self._format_result(result.content)
 
     def _prepare_prompt_variables(self, state: ScriptState) -> Dict[str, Any]:
@@ -160,7 +227,7 @@ class CharacterAgent(AIAgent):
 
     async def invoke(self, state: ScriptState) -> dict:
         """调用角色塑造师"""
-        print(f"正在调用{self.name}...")
+        logger.info(f"正在调用{self.name}", agent=self.name, stage=self.stage)
 
         # 准备提示词变量
         variables = self._prepare_prompt_variables(state)
@@ -168,11 +235,11 @@ class CharacterAgent(AIAgent):
         # 获取提示词
         prompt_str = prompt_manager.get_prompt(self.stage, **variables)
 
-        # 创建链并调用
+        # 创建链并调用（使用异步调用）
         chain = self._create_chain(prompt_str)
-        result = chain.invoke(variables)
+        result = await chain.ainvoke(variables)
 
-        print(f"{self.name}生成完成")
+        logger.info(f"{self.name}生成完成", agent=self.name, stage=self.stage)
         return self._format_result(result.content)
 
     def _prepare_prompt_variables(self, state: ScriptState) -> Dict[str, Any]:
@@ -181,7 +248,11 @@ class CharacterAgent(AIAgent):
             state["worldview"].get("draft") or
             "暂无世界观设定"
         )
-        return {"worldview": worldview_content}
+        initial_prompt = state.get("initial_prompt", "")
+        return {
+            "worldview": worldview_content,
+            "initial_prompt": initial_prompt
+        }
 
 
 class TrickAgent(AIAgent):
@@ -192,7 +263,7 @@ class TrickAgent(AIAgent):
 
     async def invoke(self, state: ScriptState) -> dict:
         """调用诡计设计师"""
-        print(f"正在调用{self.name}...")
+        logger.info(f"正在调用{self.name}", agent=self.name, stage=self.stage)
 
         # 准备提示词变量
         variables = self._prepare_prompt_variables(state)
@@ -200,11 +271,11 @@ class TrickAgent(AIAgent):
         # 获取提示词
         prompt_str = prompt_manager.get_prompt(self.stage, **variables)
 
-        # 创建链并调用
+        # 创建链并调用（使用异步调用）
         chain = self._create_chain(prompt_str)
-        result = chain.invoke(variables)
+        result = await chain.ainvoke(variables)
 
-        print(f"{self.name}生成完成")
+        logger.info(f"{self.name}生成完成", agent=self.name, stage=self.stage)
 
         # 尝试解析JSON格式的结果
         formatted_result = self._parse_trick_result(result.content)
@@ -212,44 +283,15 @@ class TrickAgent(AIAgent):
 
     def _parse_trick_result(self, content: str) -> dict:
         """解析诡计结果，尝试提取JSON数据"""
-        import json
-        import re
+        # 使用通用的 JSON 解析方法
+        parsed_data = self._parse_json_content(content)
 
-        try:
-            # 尝试直接解析JSON
-            if content.strip().startswith('{'):
-                data = json.loads(content)
-                return data
-        except json.JSONDecodeError:
-            pass
-
-        # 尝试提取JSON代码块
-        json_pattern = r'```json\s*(.*?)\s*```'
-        match = re.search(json_pattern, content, re.DOTALL)
-        if match:
-            try:
-                data = json.loads(match.group(1).strip())
-                return data
-            except json.JSONDecodeError:
-                pass
+        if parsed_data:
+            return parsed_data
 
         # 如果JSON解析失败，返回默认结构
-        print("JSON解析失败，返回默认结构")
-        return {
-            "murder_method": "待补充",
-            "mystery_core": "待补充",
-            "key_clues": ["线索1", "线索2", "线索3", "线索4"],
-            "red_herrings": ["误导1", "误导2", "误导3", "误导4"],
-            "timeline": [
-                {"time": "时间点1", "event": "事件1"},
-                {"time": "时间点2", "event": "事件2"},
-                {"time": "时间点3", "event": "事件3"},
-                {"time": "时间点4", "event": "事件4"}
-            ],
-            "motivation": "待补充",
-            "opportunity": "待补充",
-            "cover_story": "待补充"
-        }
+        logger.warning("JSON解析失败，返回默认结构", agent=self.name, content_preview=content[:200])
+        return DefaultValuesSettings.get_trick_defaults()
 
     def _prepare_prompt_variables(self, state: ScriptState) -> Dict[str, Any]:
         worldview_content = (
@@ -262,9 +304,11 @@ class TrickAgent(AIAgent):
             state["characters"].get("draft") or
             "暂无角色设定"
         )
+        initial_prompt = state.get("initial_prompt", "")
         return {
             "worldview": worldview_content,
-            "characters": characters_content
+            "characters": characters_content,
+            "initial_prompt": initial_prompt
         }
 
 
@@ -276,7 +320,7 @@ class ClueAgent(AIAgent):
 
     async def invoke(self, state: ScriptState) -> dict:
         """调用线索分发师"""
-        print(f"正在调用{self.name}...")
+        logger.info(f"正在调用{self.name}", agent=self.name, stage=self.stage)
 
         # 准备提示词变量
         variables = self._prepare_prompt_variables(state)
@@ -284,11 +328,11 @@ class ClueAgent(AIAgent):
         # 获取提示词
         prompt_str = prompt_manager.get_prompt(self.stage, **variables)
 
-        # 创建链并调用
+        # 创建链并调用（使用异步调用）
         chain = self._create_chain(prompt_str)
-        result = chain.invoke(variables)
+        result = await chain.ainvoke(variables)
 
-        print(f"{self.name}生成完成")
+        logger.info(f"{self.name}生成完成", agent=self.name, stage=self.stage)
 
         # 尝试解析JSON格式的结果
         formatted_result = self._parse_clue_result(result.content)
@@ -305,6 +349,12 @@ class ClueAgent(AIAgent):
             state["characters"].get("draft") or
             "暂无角色设定"
         )
+        worldview_content = (
+            state["worldview"].get("final") or
+            state["worldview"].get("draft") or
+            "暂无世界观设定"
+        )
+        initial_prompt = state.get("initial_prompt", "")
 
         # 如果是复杂对象，转换为字符串并限制长度
         if isinstance(trick_content, dict):
@@ -319,59 +369,35 @@ class ClueAgent(AIAgent):
         elif len(str(characters_content)) > 2000:
             characters_content = str(characters_content)[:2000] + "..."
 
-        print(f"ClueAgent输入数据 - 诡计长度: {len(str(trick_content))}, 角色长度: {len(str(characters_content))}")
+        if len(str(worldview_content)) > 1000:
+            worldview_content = str(worldview_content)[:1000] + "..."
+
+        logger.debug(
+            f"ClueAgent输入数据",
+            agent=self.name,
+            trick_length=len(str(trick_content)),
+            characters_length=len(str(characters_content)),
+            worldview_length=len(str(worldview_content))
+        )
 
         return {
             "trick": trick_content,
-            "characters": characters_content
+            "characters": characters_content,
+            "worldview": worldview_content,
+            "initial_prompt": initial_prompt
         }
 
     def _parse_clue_result(self, content: str) -> dict:
         """解析线索结果，尝试提取JSON数据"""
-        import json
-        import re
+        # 使用通用的 JSON 解析方法
+        parsed_data = self._parse_json_content(content)
 
-        try:
-            # 尝试直接解析JSON
-            if content.strip().startswith('{'):
-                data = json.loads(content)
-                return data
-        except json.JSONDecodeError:
-            pass
-
-        # 尝试提取JSON代码块
-        json_pattern = r'```json\s*(.*?)\s*```'
-        match = re.search(json_pattern, content, re.DOTALL)
-        if match:
-            try:
-                data = json.loads(match.group(1).strip())
-                return data
-            except json.JSONDecodeError:
-                pass
+        if parsed_data:
+            return parsed_data
 
         # 如果JSON解析失败，返回默认结构
-        print("JSON解析失败，返回默认结构")
-        return {
-            "public_clues": ["公共线索1：现场发现的一枚纽扣", "公共线索2：地上的拖拽痕迹", "公共线索3：破碎的茶杯", "公共线索4：窗户上的指纹"],
-            "private_clues": {
-                "角色名1": ["私有线索1：曾与死者发生争执", "私有线索2：拥有作案工具", "私有线索3：有作案时间"],
-                "角色名2": ["私有线索1：目击到可疑人员", "私有线索2：发现了重要物证", "私有线索3：知道死者秘密"],
-                "角色名3": ["私有线索1：听到异常声音", "私有线索2：发现异常情况", "私有线索3：有不在场证明"],
-                "角色名4": ["私有线索1：了解案件背景", "私有线索2：掌握关键信息", "私有线索3：涉案动机"]
-            },
-            "scene_clues": [
-                {"location": "客厅", "clue": "地毯上的血迹", "importance": "high"},
-                {"location": "书房", "clue": "翻倒的椅子", "importance": "medium"},
-                {"location": "厨房", "clue": "清洗过的刀具", "importance": "high"},
-                {"location": "花园", "clue": "泥泞的脚印", "importance": "medium"}
-            ],
-            "timeline_clues": [
-                {"time": "19:00", "clue": "晚餐开始", "character": "所有人"},
-                {"time": "20:30", "clue": "发生争执", "character": "角色1,死者"},
-                {"time": "21:00", "clue": "听到尖叫声", "character": "角色2"},
-                {"time": "21:15", "clue": "发现尸体", "character": "角色3"}
-            ]
-        }
+        logger.warning("JSON解析失败，返回默认结构", agent=self.name, content_preview=content[:200])
+        return DefaultValuesSettings.get_clue_defaults()
 
 
 class ScriptAgent(AIAgent):
@@ -382,7 +408,7 @@ class ScriptAgent(AIAgent):
 
     async def invoke(self, state: ScriptState) -> dict:
         """调用剧本创作师"""
-        print(f"正在调用{self.name}...")
+        logger.info(f"正在调用{self.name}", agent=self.name, stage=self.stage)
 
         # 准备提示词变量
         variables = self._prepare_prompt_variables(state)
@@ -390,11 +416,11 @@ class ScriptAgent(AIAgent):
         # 获取提示词
         prompt_str = prompt_manager.get_prompt(self.stage, **variables)
 
-        # 创建链并调用
+        # 创建链并调用（使用异步调用）
         chain = self._create_chain(prompt_str)
-        result = chain.invoke(variables)
+        result = await chain.ainvoke(variables)
 
-        print(f"{self.name}生成完成")
+        logger.info(f"{self.name}生成完成", agent=self.name, stage=self.stage)
 
         # 尝试解析JSON格式的结果
         formatted_result = self._parse_script_result(result.content)
@@ -421,120 +447,47 @@ class ScriptAgent(AIAgent):
             state["clues"].get("draft") or
             "暂无线索设计"
         )
+        initial_prompt = state.get("initial_prompt", "")
 
-        # 如果是复杂对象，转换为字符串并限制长度
+        # 保留完整数据，不压缩
         if isinstance(characters_content, dict):
-            characters_content = f"包含{len(characters_content)}个角色的详细设定"
-        elif len(str(characters_content)) > 3000:
-            characters_content = str(characters_content)[:3000] + "..."
+            characters_content = json.dumps(characters_content, ensure_ascii=False, indent=2)
 
         if isinstance(trick_content, dict):
-            trick_str = f"作案手法: {trick_content.get('murder_method', '')}\n"
-            trick_str += f"核心谜题: {trick_content.get('mystery_core', '')}\n"
-            trick_str += f"关键线索: {', '.join(trick_content.get('key_clues', [])[:3])}"
-            trick_content = trick_str
+            trick_content = json.dumps(trick_content, ensure_ascii=False, indent=2)
 
         if isinstance(clues_content, dict):
-            clue_str = f"公共线索: {len(clues_content.get('public_clues', []))}个\n"
-            clue_str += f"私有线索: 涉及{len(clues_content.get('private_clues', {}))}个角色\n"
-            clue_str += f"场景线索: {len(clues_content.get('scene_clues', []))}个\n"
-            clue_str += f"时间线索: {len(clues_content.get('timeline_clues', []))}个"
-            clues_content = clue_str
+            clues_content = json.dumps(clues_content, ensure_ascii=False, indent=2)
 
-        print(f"ScriptAgent输入数据 - 世界观长度: {len(str(worldview_content))}, 角色长度: {len(str(characters_content))}")
+        logger.debug(
+            f"ScriptAgent输入数据 - 世界观长度: {len(str(worldview_content))}, 角色长度: {len(str(characters_content))}, 诡计长度: {len(str(trick_content))}, 线索长度: {len(str(clues_content))}, 原始创意: {len(str(initial_prompt))}",
+            agent=self.name,
+            worldview_length=len(str(worldview_content)),
+            characters_length=len(str(characters_content)),
+            trick_length=len(str(trick_content)),
+            clues_length=len(str(clues_content)),
+            initial_prompt_length=len(str(initial_prompt))
+        )
 
         return {
             "worldview": worldview_content,
             "characters": characters_content,
             "trick": trick_content,
-            "clues": clues_content
+            "clues": clues_content,
+            "initial_prompt": initial_prompt
         }
 
     def _parse_script_result(self, content: str) -> dict:
         """解析剧本结果，尝试提取JSON数据"""
-        import json
-        import re
+        # 使用通用的 JSON 解析方法
+        parsed_data = self._parse_json_content(content)
 
-        try:
-            # 尝试直接解析JSON
-            if content.strip().startswith('{'):
-                data = json.loads(content)
-                return data
-        except json.JSONDecodeError:
-            pass
-
-        # 尝试提取JSON代码块
-        json_pattern = r'```json\s*(.*?)\s*```'
-        match = re.search(json_pattern, content, re.DOTALL)
-        if match:
-            try:
-                data = json.loads(match.group(1).strip())
-                return data
-            except json.JSONDecodeError:
-                pass
+        if parsed_data:
+            return parsed_data
 
         # 如果JSON解析失败，返回默认结构
-        print("JSON解析失败，返回默认结构")
-        return {
-            "game_info": {
-                "title": "神秘谋杀案",
-                "duration": "3-4小时",
-                "player_count": "6人",
-                "difficulty": "中等",
-                "theme": "推理"
-            },
-            "story_background": {
-                "setting": "现代都市背景下的豪华庄园",
-                "main_story": "一位富商在其庄园中遇害，所有相关人员都有嫌疑",
-                "game_rules": "玩家需要通过推理和线索找出真凶，真相只有一个"
-            },
-            "character_scripts": {
-                "角色1": {
-                    "background": "庄园主人的商业伙伴",
-                    "objectives": ["找出凶手", "保护自己的秘密"],
-                    "secrets": ["与死者有商业纠纷", "曾在案发当晚与死者争吵"],
-                    "relationships": {"死者": "商业伙伴兼对手"}
-                },
-                "角色2": {
-                    "background": "庄园主人的继承人",
-                    "objectives": ["找出凶手", "维护家族名誉"],
-                    "secrets": ["知道死者的秘密", "有动机杀害死者"],
-                    "relationships": {"死者": "父子关系"}
-                }
-            },
-            "script_structure": [
-                {
-                    "act": "第一幕",
-                    "duration": "60分钟",
-                    "objectives": ["自我介绍", "初步调查"],
-                    "flow": ["角色介绍", "现场勘查", "初步交流", "发现关键线索"]
-                },
-                {
-                    "act": "第二幕",
-                    "duration": "90分钟",
-                    "objectives": ["深入调查", "指认凶手"],
-                    "flow": ["深入分析", "揭露秘密", "最终指认", "真相揭晓"]
-                }
-            ],
-            "complete_timeline": [
-                {"time": "18:00", "event": "晚餐开始", "witnesses": ["所有人"]},
-                {"time": "19:30", "event": "死者与某人争吵", "witnesses": ["证人"]},
-                {"time": "20:00", "event": "死者死亡", "witnesses": ["凶手"]},
-                {"time": "21:00", "event": "发现尸体", "witnesses": ["发现者"]}
-            ],
-            "endings": [
-                {
-                    "condition": "正确指认凶手",
-                    "description": "真相大白，凶手被绳之以法",
-                    "winner": "好人阵营"
-                },
-                {
-                    "condition": "凶手逃脱",
-                    "description": "真相被掩盖，凶手成功脱罪",
-                    "winner": "凶手"
-                }
-            ]
-        }
+        logger.warning("JSON解析失败，返回默认结构", agent=self.name, content_preview=content[:200])
+        return DefaultValuesSettings.get_script_defaults()
 
 
 class ReviewAgent(AIAgent):
@@ -545,7 +498,7 @@ class ReviewAgent(AIAgent):
 
     async def invoke(self, state: ScriptState) -> dict:
         """调用剧本审查师"""
-        print(f"正在调用{self.name}...")
+        logger.info(f"正在调用{self.name}", agent=self.name, stage=self.stage)
 
         # 准备提示词变量
         variables = self._prepare_prompt_variables(state)
@@ -553,19 +506,19 @@ class ReviewAgent(AIAgent):
         # 获取提示词
         prompt_str = prompt_manager.get_prompt(self.stage, **variables)
 
-        # 创建链并调用
+        # 创建链并调用（使用异步调用）
         chain = self._create_chain(prompt_str)
-        result = chain.invoke(variables)
+        result = await chain.ainvoke(variables)
 
-        print(f"{self.name}生成完成")
+        logger.info(f"{self.name}生成完成", agent=self.name, stage=self.stage)
 
         # 尝试解析JSON格式的结果
         formatted_result = self._parse_review_result(result.content)
         return self._format_result(formatted_result)
 
     def _prepare_prompt_variables(self, state: ScriptState) -> Dict[str, Any]:
-        # 收集所有已完成的内容
-        content_summary = []
+        # 收集所有已完成的内容，保留完整数据
+        content_sections = []
 
         stages = ["worldview", "characters", "trick", "clues", "script"]
         stage_names = ["世界观", "角色", "诡计", "线索", "剧本"]
@@ -573,92 +526,27 @@ class ReviewAgent(AIAgent):
         for stage, name in zip(stages, stage_names):
             content = state[stage].get("final") or state[stage].get("draft")
             if content:
-                content_summary.append(f"{name}：{content[:500]}...")
+                # 如果是dict类型，格式化为JSON
+                if isinstance(content, dict):
+                    formatted_content = json.dumps(content, ensure_ascii=False, indent=2)
+                else:
+                    formatted_content = str(content)
+                content_sections.append(f"## {name}\n\n{formatted_content}")
 
-        all_content = "\n\n".join(content_summary) if content_summary else "暂无内容"
+        all_content = "\n\n".join(content_sections) if content_sections else "暂无内容"
         return {"content": all_content}
 
     def _parse_review_result(self, content: str) -> dict:
         """解析审查结果，尝试提取JSON数据"""
-        import json
-        import re
+        # 使用通用的 JSON 解析方法
+        parsed_data = self._parse_json_content(content)
 
-        try:
-            # 尝试直接解析JSON
-            if content.strip().startswith('{'):
-                data = json.loads(content)
-                return data
-        except json.JSONDecodeError:
-            pass
-
-        # 尝试提取JSON代码块
-        json_pattern = r'```json\s*(.*?)\s*```'
-        match = re.search(json_pattern, content, re.DOTALL)
-        if match:
-            try:
-                data = json.loads(match.group(1).strip())
-                return data
-            except json.JSONDecodeError:
-                pass
+        if parsed_data:
+            return parsed_data
 
         # 如果JSON解析失败，返回默认结构
-        print("JSON解析失败，返回默认结构")
-        return {
-            "evaluation_scores": {
-                "worldview": {
-                    "score": 20,
-                    "max_score": 25,
-                    "creativity": "世界观设定较为传统，缺乏独特性",
-                    "completeness": "背景描述相对完整",
-                    "logic": "逻辑基本自洽",
-                    "comment": "世界观设定中等，建议增加更多独特元素"
-                },
-                "characters": {
-                    "score": 22,
-                    "max_score": 25,
-                    "richness": "角色有一定的背景故事",
-                    "relationship_complexity": "角色关系较为复杂",
-                    "motivation_reasonableness": "角色动机基本合理",
-                    "comment": "角色塑造较好，关系网络复杂"
-                },
-                "trick": {
-                    "score": 18,
-                    "max_score": 25,
-                    "cleverness": "诡计设计中等巧妙",
-                    "logic_rigor": "逻辑基本严密",
-                    "solvability": "难度适中，可解性良好",
-                    "comment": "诡计设计中等，有改进空间"
-                },
-                "clues": {
-                    "score": 12,
-                    "max_score": 15,
-                    "fairness": "线索分配相对公平",
-                    "difficulty": "难度适中",
-                    "information_distribution": "信息分配基本均衡",
-                    "comment": "线索设计良好"
-                },
-                "structure": {
-                    "score": 8,
-                    "max_score": 10,
-                    "flow_design": "流程设计合理",
-                    "time_control": "时间控制适中",
-                    "user_experience": "用户体验良好",
-                    "comment": "剧本结构清晰"
-                }
-            },
-            "summary": {
-                "total_score": 80,
-                "max_total_score": 100,
-                "strengths": ["角色塑造生动", "诡计设计巧妙", "线索分配合理"],
-                "issues": ["世界观缺乏独特性", "部分逻辑需要加强"],
-                "improvements": ["增加世界观的独特元素", "完善诡计的逻辑严密性"]
-            },
-            "final_decision": {
-                "passed": True,
-                "reason": "整体质量良好，达到发布标准",
-                "required_changes": ["微调世界观细节", "完善部分逻辑链条"]
-            }
-        }
+        logger.warning("JSON解析失败，返回默认结构", agent=self.name, content_preview=content[:200])
+        return DefaultValuesSettings.get_review_defaults()
 
 
 # 为了向后兼容，保留原有的函数接口

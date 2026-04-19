@@ -4,7 +4,7 @@ import toast from 'react-hot-toast';
 import MarkdownEditor, { MarkdownDisplay } from './MarkdownEditor';
 
 const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
-  const [reviewData, setReviewData] = useState({
+  const defaultReviewData = {
     overall_score: 0,
     reviews: {
       worldview: { score: 0, comments: '', issues: [] },
@@ -16,16 +16,27 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
     final_notes: '',
     approved: false,
     suggestions: []
-  });
+  };
+
+  const [reviewData, setReviewData] = useState(defaultReviewData);
   const [isGeneratingReview, setIsGeneratingReview] = useState(false);
   const [previewMode, setPreviewMode] = useState(false);
   const [activeReviewTab, setActiveReviewTab] = useState('worldview');
 
   useEffect(() => {
-    // 加载项目的审查数据
     const reviewState = project?.graph_state?.review || {};
-    if (reviewState.draft) {
-      setReviewData(reviewState.draft);
+    if (reviewState.draft && typeof reviewState.draft === 'object') {
+      const draftData = reviewState.draft;
+      setReviewData({
+        overall_score: draftData.overall_score ?? defaultReviewData.overall_score,
+        reviews: {
+          ...defaultReviewData.reviews,
+          ...(draftData.reviews || {})
+        },
+        final_notes: draftData.final_notes ?? defaultReviewData.final_notes,
+        approved: draftData.approved ?? defaultReviewData.approved,
+        suggestions: draftData.suggestions ?? defaultReviewData.suggestions
+      });
     }
   }, [project]);
 
@@ -209,6 +220,15 @@ const ReviewStage = ({ project, onSubmitFeedback, isLoading }) => {
     if (score >= 70) return 'badge-info';
     return 'badge-error';
   };
+
+  if (!project) {
+    return (
+      <div className="text-center py-8">
+        <span className="loading loading-spinner loading-lg"></span>
+        <p className="mt-4">加载项目数据中...</p>
+      </div>
+    );
+  }
 
   if (previewMode) {
     return (

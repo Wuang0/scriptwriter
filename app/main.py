@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.api import projects
-from app.db.client import init_db
+from app.db.client import init_db, close_db
 from app.core.config import Settings, check_environment, SecuritySettings
 from app.core.logging import setup_logging, get_logger
 from app.core.exceptions import ScriptwriterException
@@ -44,7 +44,12 @@ async def lifespan(app: FastAPI):
     # 关闭逻辑
     logger.info("Shutting down application...")
     # 清理资源（如果需要）
-    logger.info("Application shutdown completed")
+    try:
+        await close_db()
+        logger.info("Application shutdown completed")
+    except Exception as e:
+        logger.error(f"Error during shutdown: {str(e)}")
+        raise
 
 
 # 创建FastAPI应用实例

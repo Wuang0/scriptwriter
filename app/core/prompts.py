@@ -3,6 +3,7 @@
 
 from typing import Dict, Any, List
 from jinja2 import Template
+from .config import ScriptCreationSettings
 
 
 class PromptTemplates:
@@ -11,7 +12,8 @@ class PromptTemplates:
     @staticmethod
     def worldview_prompt() -> str:
         """世界观架构师提示词"""
-        return """你是一位顶级的剧本杀世界观架构师。
+        core_elements = ScriptCreationSettings.get_worldview_core_elements()
+        return f"""你是一位顶级的剧本杀世界观架构师。
 请根据以下核心创意，构建一个引人入胜的剧本杀世界观背景。
 
 要求：
@@ -19,8 +21,12 @@ class PromptTemplates:
 2. 描述核心冲突或诡异的氛围
 3. 包含300-500字的详细描述
 4. 确保世界观具有足够的深度和独特性
+5. **必须严格围绕用户的原始创意进行创作，不得偏离核心主题**
 
-核心创意: {prompt}"""
+用户原始创意：
+{{ prompt }}
+
+请基于上述创意创作世界观，确保世界观完全体现"{core_elements}"等核心元素。"""
 
     @staticmethod
     def characters_prompt() -> str:
@@ -34,9 +40,15 @@ class PromptTemplates:
 3. 每个角色都要有独特的动机和目标
 4. 输出格式清晰，使用Markdown格式
 5. 确保角色既有深度又有可玩性
+6. **角色设定必须与世界观背景完全匹配，不能出现风格冲突**
 
-世界观背景:
-{worldview}"""
+用户原始创意（重要参考）：
+{{ initial_prompt }}
+
+世界观背景：
+{{ worldview }}
+
+注意：请确保角色完全符合上述世界观的设定，不要创造与世界观不符的角色。"""
 
     @staticmethod
     def trick_prompt() -> str:
@@ -46,21 +58,12 @@ class PromptTemplates:
 
 请严格按照以下JSON格式返回数据，不要添加任何其他文字：
 
+```json
 {
-  "murder_method": "具体的作案手法描述，如：毒杀、刺杀、意外事故等",
+  "murder_method": "具体的作案手法描述",
   "mystery_core": "核心谜题和诡计的详细解释",
-  "key_clues": [
-    "关键线索1：具体描述",
-    "关键线索2：具体描述",
-    "关键线索3：具体描述",
-    "关键线索4：具体描述"
-  ],
-  "red_herrings": [
-    "误导线索1：具体描述",
-    "误导线索2：具体描述",
-    "误导线索3：具体描述",
-    "误导线索4：具体描述"
-  ],
+  "key_clues": ["关键线索1", "关键线索2", "关键线索3", "关键线索4"],
+  "red_herrings": ["误导线索1", "误导线索2", "误导线索3", "误导线索4"],
   "timeline": [
     {"time": "时间点1", "event": "事件描述1"},
     {"time": "时间点2", "event": "事件描述2"},
@@ -71,6 +74,7 @@ class PromptTemplates:
   "opportunity": "凶手的机会和作案条件",
   "cover_story": "凶手的掩盖手法和不在场证明"
 }
+```
 
 要求：
 1. 确保诡计既巧妙又合乎逻辑
@@ -78,7 +82,11 @@ class PromptTemplates:
 3. 线索要有真实性和可解性
 4. 时间线要逻辑清晰
 5. 动机要充分合理
-6. 必须返回有效的JSON格式
+6. **诡计设计必须与世界观的设定一致（如世界观有超自然元素，诡计可以呼应）**
+7. 必须返回有效的JSON格式，用```json```代码块包裹
+
+用户原始创意（重要参考）：
+{{ initial_prompt }}
 
 世界观背景：
 {{ worldview }}
@@ -96,13 +104,9 @@ class PromptTemplates:
 
 请严格按照以下JSON格式返回数据，不要添加任何其他文字：
 
+```json
 {
-  "public_clues": [
-    "公共线索1：具体描述",
-    "公共线索2：具体描述",
-    "公共线索3：具体描述",
-    "公共线索4：具体描述"
-  ],
+  "public_clues": ["公共线索1", "公共线索2", "公共线索3", "公共线索4"],
   "private_clues": {
     "角色名1": ["私有线索1", "私有线索2", "私有线索3"],
     "角色名2": ["私有线索1", "私有线索2", "私有线索3"],
@@ -110,10 +114,10 @@ class PromptTemplates:
     "角色名4": ["私有线索1", "私有线索2", "私有线索3"]
   },
   "scene_clues": [
-    {"location": "地点1", "clue": "线索描述", "importance": "high|medium|low"},
-    {"location": "地点2", "clue": "线索描述", "importance": "high|medium|low"},
-    {"location": "地点3", "clue": "线索描述", "importance": "high|medium|low"},
-    {"location": "地点4", "clue": "线索描述", "importance": "high|medium|low"}
+    {"location": "地点1", "clue": "线索描述", "importance": "high"},
+    {"location": "地点2", "clue": "线索描述", "importance": "medium"},
+    {"location": "地点3", "clue": "线索描述", "importance": "high"},
+    {"location": "地点4", "clue": "线索描述", "importance": "medium"}
   ],
   "timeline_clues": [
     {"time": "时间点1", "clue": "线索描述", "character": "相关角色"},
@@ -122,13 +126,21 @@ class PromptTemplates:
     {"time": "时间点4", "clue": "线索描述", "character": "相关角色"}
   ]
 }
+```
 
 要求：
 1. 确保线索的公平性和可解性
 2. 线索分布合理，不会让某个角色过于有利或不利
 3. 所有字段都必须填写完整
 4. importance字段只能是 "high", "medium", "low" 之一
-5. 必须返回有效的JSON格式
+5. **线索必须与世界观设定一致，角色名必须从角色设定中提取**
+6. 必须返回有效的JSON格式，用```json```代码块包裹
+
+用户原始创意（重要参考）：
+{{ initial_prompt }}
+
+世界观背景：
+{{ worldview }}
 
 诡计设计：
 {{ trick }}
@@ -146,27 +158,22 @@ class PromptTemplates:
 
 请严格按照以下JSON格式返回数据，不要添加任何其他文字：
 
+```json
 {
   "game_info": {
     "title": "剧本标题",
-    "duration": "游戏时长（如：3-4小时）",
-    "player_count": "玩家人数（如：6人）",
-    "difficulty": "难度等级（如：中等）",
-    "theme": "主题类型（如：古风、现代、科幻）"
+    "duration": "游戏时长",
+    "player_count": "玩家人数",
+    "difficulty": "难度等级",
+    "theme": "主题类型"
   },
   "story_background": {
-    "setting": "时代背景和地点描述",
+    "setting": "时代背景和地点描述（必须与世界观一致）",
     "main_story": "主要故事背景",
     "game_rules": "游戏规则和胜利条件"
   },
   "character_scripts": {
     "角色名1": {
-      "background": "角色背景故事",
-      "objectives": ["主要任务1", "主要任务2"],
-      "secrets": ["秘密信息1", "秘密信息2"],
-      "relationships": {"其他角色": "关系描述"}
-    },
-    "角色名2": {
       "background": "角色背景故事",
       "objectives": ["主要任务1", "主要任务2"],
       "secrets": ["秘密信息1", "秘密信息2"],
@@ -178,28 +185,13 @@ class PromptTemplates:
       "act": "第一幕",
       "duration": "建议时长",
       "objectives": ["本幕目标1", "本幕目标2"],
-      "flow": ["流程步骤1", "流程步骤2", "流程步骤3"],
-      "description": "第一幕的详细描述，包括主要情节、氛围营造和关键事件",
+      "flow": ["流程步骤1", "流程步骤2"],
+      "description": "第一幕的详细描述",
       "scenes": [
         {
           "title": "场景标题",
           "setting": "场景地点、时间和环境描述",
-          "description": "场景的详细描述，包括氛围、重要元素和关键细节",
-          "events": ["发生的重要事件1", "发生的重要事件2"]
-        }
-      ]
-    },
-    {
-      "act": "第二幕",
-      "duration": "建议时长",
-      "objectives": ["本幕目标1", "本幕目标2"],
-      "flow": ["流程步骤1", "流程步骤2", "流程步骤3"],
-      "description": "第二幕的详细描述，包括剧情发展、冲突升级和关键转折",
-      "scenes": [
-        {
-          "title": "场景标题",
-          "setting": "场景地点、时间和环境描述",
-          "description": "场景的详细描述，包括氛围、重要元素和关键细节",
+          "description": "场景的详细描述",
           "events": ["发生的重要事件1", "发生的重要事件2"]
         }
       ]
@@ -215,21 +207,22 @@ class PromptTemplates:
       "condition": "达成条件",
       "description": "结局描述",
       "winner": "获胜方"
-    },
-    {
-      "condition": "达成条件",
-      "description": "结局描述",
-      "winner": "获胜方"
     }
   ]
 }
+```
 
 要求：
 1. 确保剧本结构清晰，流程合理
 2. 所有字段都必须填写完整
-3. 角色剧本要与世界观、诡计设计保持一致
-4. 时间线要与诡计设计中的时间线匹配
-5. 必须返回有效的JSON格式
+3. **剧本必须与世界观、角色设定、诡计设计、线索设计完全一致**
+4. **背景设定必须与世界观完全匹配，不能出现"现代庄园"等与世界观不符的内容**
+5. **角色名必须从角色设定中提取**
+6. 时间线要与诡计设计中的时间线匹配
+7. 必须返回有效的JSON格式，用```json```代码块包裹
+
+用户原始创意（重要参考）：
+{{ initial_prompt }}
 
 世界观：
 {{ worldview }}
@@ -333,10 +326,10 @@ class PromptManager:
         # 定义每个阶段所需的变量
         required_variables = {
             'worldview': ['prompt'],
-            'characters': ['worldview'],
-            'trick': ['worldview', 'characters'],
-            'clues': ['trick', 'characters'],
-            'script': ['worldview', 'characters', 'trick', 'clues'],
+            'characters': ['worldview', 'initial_prompt'],
+            'trick': ['worldview', 'characters', 'initial_prompt'],
+            'clues': ['worldview', 'trick', 'characters', 'initial_prompt'],
+            'script': ['worldview', 'characters', 'trick', 'clues', 'initial_prompt'],
             'review': ['content']
         }
 
@@ -380,10 +373,10 @@ class PromptManager:
         """获取指定阶段所需的变量列表"""
         required_variables = {
             'worldview': ['prompt'],
-            'characters': ['worldview'],
-            'trick': ['worldview', 'characters'],
-            'clues': ['trick', 'characters'],
-            'script': ['worldview', 'characters', 'trick', 'clues'],
+            'characters': ['worldview', 'initial_prompt'],
+            'trick': ['worldview', 'characters', 'initial_prompt'],
+            'clues': ['worldview', 'trick', 'characters', 'initial_prompt'],
+            'script': ['worldview', 'characters', 'trick', 'clues', 'initial_prompt'],
             'review': ['content']
         }
         return required_variables.get(stage, [])

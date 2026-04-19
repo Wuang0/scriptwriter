@@ -111,13 +111,17 @@ async def submit_feedback(project_id: str, update_data: ProjectUpdate = Body(...
     # 确保状态结构完整
     stages = ["worldview", "characters", "trick", "clues", "script", "review"]
     for stage in stages:
-        if stage not in current_state:
+        if stage not in current_state or not isinstance(current_state[stage], dict):
             current_state[stage] = {"draft": None, "final": None, "feedback": None}
 
-    # 将 feedback 更新到对应的 stage
     for stage, data in update_data.feedback.items():
         if stage in current_state:
-            current_state[stage].update(data)
+            if isinstance(current_state[stage], dict) and isinstance(data, dict):
+                for key, value in data.items():
+                    if value is not None:
+                        current_state[stage][key] = value
+            else:
+                current_state[stage] = data
         else:
             current_state[stage] = data
 

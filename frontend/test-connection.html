@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前后端连接测试</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .log-entry {
+            font-family: monospace;
+            font-size: 14px;
+            padding: 4px 8px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .log-success { background-color: #d1fae5; color: #065f46; }
+        .log-error { background-color: #fee2e2; color: #991b1b; }
+        .log-info { background-color: #dbeafe; color: #1e40af; }
+        .log-warning { background-color: #fef3c7; color: #92400e; }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-8">
+    <div class="max-w-4xl mx-auto">
+        <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2">前后端连接测试工具</h1>
+            <p class="text-gray-600 mb-4">用于测试前端和后端之间的数据传输连接</p>
+
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-700 mb-2">API 基础 URL</label>
+                <input
+                    type="text"
+                    id="apiBaseUrl"
+                    value="/api"
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="例如: /api 或 http://localhost:8000"
+                />
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <button
+                    onclick="testConnection()"
+                    class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition"
+                >
+                    测试连接
+                </button>
+                <button
+                    onclick="testHealthCheck()"
+                    class="bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700 transition"
+                >
+                    健康检查
+                </button>
+                <button
+                    onclick="testCreateProject()"
+                    class="bg-purple-600 text-white px-4 py-2 rounded-md hover:bg-purple-700 transition"
+                >
+                    创建项目
+                </button>
+                <button
+                    onclick="testGetProjects()"
+                    class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 transition"
+                >
+                    获取列表
+                </button>
+            </div>
+
+            <div id="testSection" class="mt-6 hidden">
+                <h3 class="text-lg font-semibold text-gray-800 mb-4">项目操作测试</h3>
+                <div class="mb-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">项目 ID</label>
+                    <input
+                        type="text"
+                        id="projectId"
+                        class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        placeholder="输入项目 ID"
+                    />
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <button
+                        onclick="testGetProject()"
+                        class="bg-teal-600 text-white px-4 py-2 rounded-md hover:bg-teal-700 transition"
+                    >
+                        获取详情
+                    </button>
+                    <button
+                        onclick="testSubmitFeedback()"
+                        class="bg-orange-600 text-white px-4 py-2 rounded-md hover:bg-orange-700 transition"
+                    >
+                        提交反馈
+                    </button>
+                    <button
+                        onclick="testDeleteProject()"
+                        class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition"
+                    >
+                        删除项目
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg p-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">测试日志</h2>
+            <button
+                onclick="clearLog()"
+                class="mb-4 bg-gray-200 text-gray-700 px-4 py-2 rounded-md hover:bg-gray-300 transition"
+            >
+                清空日志
+            </button>
+            <div id="logContainer" class="bg-gray-50 rounded-md max-h-96 overflow-y-auto">
+                <div class="p-4 text-gray-500 text-center">等待测试...</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let createdProjectId = null;
+
+        function getApiBaseUrl() {
+            return document.getElementById('apiBaseUrl').value;
+        }
+
+        function log(message, type = 'info') {
+            const container = document.getElementById('logContainer');
+            const timestamp = new Date().toLocaleTimeString('zh-CN');
+
+            const entry = document.createElement('div');
+            entry.className = `log-entry log-${type}`;
+            entry.textContent = `[${timestamp}] ${message}`;
+
+            container.appendChild(entry);
+            container.scrollTop = container.scrollHeight;
+
+            console.log(`[${type.toUpperCase()}] ${message}`);
+        }
+
+        function clearLog() {
+            const container = document.getElementById('logContainer');
+            container.innerHTML = '<div class="p-4 text-gray-500 text-center">等待测试...</div>';
+        }
+
+        function showTestSection() {
+            document.getElementById('testSection').classList.remove('hidden');
+        }
+
+        async function apiRequest(endpoint, options = {}) {
+            const baseUrl = getApiBaseUrl();
+            const url = endpoint.startsWith('http') ? endpoint : `${baseUrl}${endpoint}`;
+
+            log(`请求: ${options.method || 'GET'} ${url}`, 'info');
+
+            try {
+                const response = await fetch(url, {
+                    headers: {
+                        'Content-Type': 'application/json',
+                        ...(options.headers || {})
+                    },
+                    ...options
+                });
+
+                const contentType = response.headers.get('content-type');
+                let data;
+                if (contentType && contentType.includes('application/json')) {
+                    data = await response.json();
+                } else {
+                    data = await response.text();
+                }
+
+                if (response.ok) {
+                    log(`响应成功 (${response.status}): ${JSON.stringify(data).substring(0, 200)}...`, 'success');
+                    return data;
+                } else {
+                    log(`响应失败 (${response.status}): ${JSON.stringify(data)}`, 'error');
+                    throw new Error(`HTTP ${response.status}: ${JSON.stringify(data)}`);
+                }
+            } catch (error) {
+                log(`请求错误: ${error.message}`, 'error');
+                throw error;
+            }
+        }
+
+        async function testConnection() {
+            try {
+                await apiRequest('/health');
+                log('✓ 后端连接正常', 'success');
+            } catch (error) {
+                log('✗ 后端连接失败，请检查：', 'error');
+                log('  1. 后端服务是否启动 (http://localhost:8000)', 'warning');
+                log('  2. 前端代理配置是否正确', 'warning');
+                log('  3. 防火墙是否阻止连接', 'warning');
+            }
+        }
+
+        async function testHealthCheck() {
+            try {
+                const data = await apiRequest('/health');
+                log(`✓ 健康检查通过: ${JSON.stringify(data)}`, 'success');
+            } catch (error) {
+                log('✗ 健康检查失败', 'error');
+            }
+        }
+
+        async function testCreateProject() {
+            const projectData = {
+                name: '测试项目 ' + new Date().toLocaleTimeString('zh-CN'),
+                initial_prompt: '这是一个测试项目的初始创意描述，用于验证前后端数据传输。'
+            };
+
+            try {
+                const data = await apiRequest('/projects', {
+                    method: 'POST',
+                    body: JSON.stringify(projectData)
+                });
+
+                createdProjectId = data.project_id;
+                document.getElementById('projectId').value = createdProjectId;
+
+                log(`✓ 项目创建成功`, 'success');
+                log(`  项目 ID: ${createdProjectId}`, 'info');
+                log(`  状态: ${data.status}`, 'info');
+
+                showTestSection();
+            } catch (error) {
+                log('✗ 项目创建失败', 'error');
+            }
+        }
+
+        async function testGetProjects() {
+            try {
+                const data = await apiRequest('/projects');
+                log(`✓ 获取项目列表成功，共 ${data.length} 个项目`, 'success');
+
+                if (data.length > 0) {
+                    const firstProject = data[0];
+                    log(`  第一个项目: ${firstProject.name} (${firstProject.status})`, 'info');
+                    if (!document.getElementById('projectId').value) {
+                        document.getElementById('projectId').value = firstProject.project_id;
+                    }
+                    showTestSection();
+                }
+            } catch (error) {
+                log('✗ 获取项目列表失败', 'error');
+            }
+        }
+
+        async function testGetProject() {
+            const projectId = document.getElementById('projectId').value;
+            if (!projectId) {
+                log('✗ 请输入项目 ID', 'warning');
+                return;
+            }
+
+            try {
+                const data = await apiRequest(`/projects/${projectId}`);
+                log(`✓ 获取项目详情成功`, 'success');
+                log(`  项目名称: ${data.name}`, 'info');
+                log(`  状态: ${data.status}`, 'info');
+                log(`  graph_state 包含: ${Object.keys(data.graph_state || {}).join(', ')}`, 'info');
+            } catch (error) {
+                log('✗ 获取项目详情失败', 'error');
+            }
+        }
+
+        async function testSubmitFeedback() {
+            const projectId = document.getElementById('projectId').value;
+            if (!projectId) {
+                log('✗ 请输入项目 ID', 'warning');
+                return;
+            }
+
+            const feedbackData = {
+                feedback: {
+                    worldview: {
+                        feedback: 'ACCEPT',
+                        final: '测试最终内容'
+                    }
+                }
+            };
+
+            try {
+                const data = await apiRequest(`/projects/${projectId}/feedback`, {
+                    method: 'POST',
+                    body: JSON.stringify(feedbackData)
+                });
+
+                log(`✓ 提交反馈成功`, 'success');
+                log(`  新状态: ${data.status}`, 'info');
+            } catch (error) {
+                log('✗ 提交反馈失败', 'error');
+            }
+        }
+
+        async function testDeleteProject() {
+            const projectId = document.getElementById('projectId').value;
+            if (!projectId) {
+                log('✗ 请输入项目 ID', 'warning');
+                return;
+            }
+
+            if (!confirm(`确定要删除项目 ${projectId} 吗？`)) {
+                return;
+            }
+
+            try {
+                const data = await apiRequest(`/projects/${projectId}`, {
+                    method: 'DELETE'
+                });
+
+                log(`✓ 删除项目成功`, 'success');
+                if (createdProjectId === projectId) {
+                    createdProjectId = null;
+                }
+            } catch (error) {
+                log('✗ 删除项目失败', 'error');
+            }
+        }
+
+        // 页面加载时自动测试连接
+        window.onload = function() {
+            log('前后端连接测试工具已加载', 'info');
+            log('点击上方按钮开始测试', 'info');
+        };
+    </script>
+</body>
+</html>

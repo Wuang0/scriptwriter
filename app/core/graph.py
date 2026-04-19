@@ -6,9 +6,10 @@ from .agents import (
     invoke_aether, invoke_persona, invoke_trick, invoke_clue,
     invoke_script, invoke_review, AgentFactory
 )
-
-# 更新时间
+from .logging import get_logger
 from datetime import datetime
+
+logger = get_logger("graph")
 
 
 def process_human_feedback(state: ScriptState) -> dict:
@@ -17,28 +18,30 @@ def process_human_feedback(state: ScriptState) -> dict:
     stage_data = state.get(current_stage, {})
     feedback = stage_data.get("feedback", "")
 
-    print(f"处理{current_stage}阶段反馈: {feedback}")
+    logger.info(f"处理{current_stage}阶段反馈: {feedback}")
 
-    # 解析反馈类型
+    for stage_name in ["worldview", "characters", "trick", "clues", "script", "review"]:
+        stage_item = state.get(stage_name, {})
+        if isinstance(stage_item, dict):
+            stage_feedback = stage_item.get("feedback", "")
+            if stage_feedback and "GENERATE_SCRIPT" in str(stage_feedback).upper():
+                logger.info(f"检测到GENERATE_SCRIPT指令，来自{stage_name}阶段，切换到script阶段")
+                return {
+                    "current_stage": ProjectStage.SCRIPT,
+                    "script": {"draft": None, "final": None, "feedback": None},
+                    "decision": "generate_script",
+                    "updated_at": datetime.utcnow().isoformat()
+                }
+
     if feedback and "REJECT" in feedback.upper():
-        print(f"{current_stage}被拒绝，重新生成...")
-        # 清除当前阶段的数据，重新生成
+        logger.info(f"{current_stage}被拒绝，重新生成...")
         return {
             current_stage: {"draft": None, "final": None, "feedback": None},
             "decision": "regenerate",
             "updated_at": datetime.utcnow().isoformat()
         }
-    elif feedback and "GENERATE_SCRIPT" in feedback.upper():
-        print(f"请求生成剧本，切换到script阶段")
-        # 强制切换到剧本生成阶段
-        return {
-            "current_stage": ProjectStage.SCRIPT,
-            "script": {"draft": None, "final": None, "feedback": None},
-            "decision": "generate_script",
-            "updated_at": datetime.utcnow().isoformat()
-        }
     elif feedback and "ACCEPT" in feedback.upper():
-        print(f"{current_stage}被接受，继续到下一阶段")
+        logger.info(f"{current_stage}被接受，继续到下一阶段")
         # 设置final版本（如果没有的话）
         draft_content = stage_data.get("draft", "")
         result = {
@@ -56,7 +59,7 @@ def process_human_feedback(state: ScriptState) -> dict:
         return result
     elif stage_data.get("final"):
         # 如果已经有final版本，直接继续
-        print(f"{current_stage}已设置final版本，继续到下一阶段")
+        logger.info(f"{current_stage}已设置final版本，继续到下一阶段")
         return {
             "decision": "continue",
             "updated_at": datetime.utcnow().isoformat()
@@ -65,7 +68,7 @@ def process_human_feedback(state: ScriptState) -> dict:
         # 默认情况：如果有draft内容但没有明确反馈，使用draft作为final
         draft_content = stage_data.get("draft", "")
         if draft_content:
-            print(f"使用{current_stage}的draft作为final版本，继续到下一阶段")
+            logger.info(f"使用{current_stage}的draft作为final版本，继续到下一阶段")
             return {
                 current_stage: {
                     "draft": draft_content,
@@ -76,7 +79,7 @@ def process_human_feedback(state: ScriptState) -> dict:
                 "updated_at": datetime.utcnow().isoformat()
             }
         else:
-            print(f"{current_stage}没有找到有效内容，重新生成")
+            logger.warning(f"{current_stage}没有找到有效内容，重新生成")
             return {
                 "decision": "regenerate",
                 "updated_at": datetime.utcnow().isoformat()
@@ -88,7 +91,7 @@ def update_stage_and_continue(state: ScriptState) -> dict:
     current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
     next_stage = get_next_stage(current_stage)
 
-    print(f"从{current_stage}阶段继续到{next_stage}阶段")
+    logger.info(f"从{current_stage}阶段继续到{next_stage}阶段")
 
     return {
         "current_stage": next_stage,
@@ -107,7 +110,7 @@ async def invoke_current_agent(state: ScriptState) -> dict:
     current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
     agent = get_current_stage_agent(state)
 
-    print(f"调用{current_stage}阶段的AI代理: {agent.name}")
+    logger.info(f"调用{current_stage}阶段的AI代理: {agent.name}")
 
     try:
         result = await agent.invoke(state)
@@ -115,7 +118,7 @@ async def invoke_current_agent(state: ScriptState) -> dict:
         result["updated_at"] = datetime.utcnow().isoformat()
         return result
     except Exception as e:
-        print(f"AI代理调用失败: {e}")
+        logger.error(f"AI代理调用失败: {e}")
         return {
             "error": f"AI代理调用失败: {str(e)}",
             "updated_at": datetime.utcnow().isoformat()
@@ -141,7 +144,7 @@ def after_feedback_router(state: ScriptState) -> str:
     decision = state.get("decision", "")
     current_stage = state.get("current_stage", ProjectStage.WORLDVIEW)
 
-    print(f"正在进行路由决策，当前阶段: {current_stage}, 决策: '{decision}'")
+    logger.info(f"正在进行路由决策，当前阶段: {current_stage}, 决策: '{decision}'")
 
     if decision == "regenerate":
         # 重新生成当前阶段
@@ -170,7 +173,7 @@ def after_agent_router(state: ScriptState) -> str:
 
     # 检查是否有错误
     if state.get("error"):
-        print(f"检测到错误: {state['error']}")
+        logger.error(f"检测到错误: {state['error']}")
         return "error_node"
 
     # AI代理调用完成后，等待用户反馈
@@ -180,7 +183,7 @@ def after_agent_router(state: ScriptState) -> str:
 def error_handler(state: ScriptState) -> dict:
     """错误处理节点"""
     error_msg = state.get("error", "未知错误")
-    print(f"处理错误: {error_msg}")
+    logger.error(f"处理错误: {error_msg}")
 
     # 清除错误状态，准备重试
     return {
