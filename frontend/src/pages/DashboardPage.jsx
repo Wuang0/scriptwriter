@@ -71,6 +71,8 @@ const DashboardPage = () => {
     fetchProjects,
     createProject,
     submitFeedback,
+    regenerateStage,
+    deleteProject,
     setCurrentProject,
     clearError
   } = useProjectStore();
@@ -117,7 +119,6 @@ const DashboardPage = () => {
 
       toast.success(`${stage}反馈提交成功！`);
 
-      // 自动切换到下一个阶段
       const stageOrder = {
         'worldview': 'characters',
         'characters': 'trick',
@@ -130,6 +131,32 @@ const DashboardPage = () => {
       if (stageOrder[stage]) {
         setActiveTab(stageOrder[stage]);
       }
+    } catch (error) {
+      toast.error(error.message);
+    }
+  };
+
+  const handleRegenerateStage = async (stage) => {
+    if (!currentProject) return;
+
+    try {
+      clearError();
+      await regenerateStage(currentProject.project_id, stage);
+      toast.success(`${stage}已重新生成！`);
+    } catch (error) {
+      toast.error(error.message);
+    }
+  };
+
+  const handleDeleteProject = async (projectId) => {
+    if (!window.confirm('确定要删除这个项目吗？此操作不可撤销。')) {
+      return;
+    }
+
+    try {
+      clearError();
+      await deleteProject(projectId);
+      toast.success('项目已删除');
     } catch (error) {
       toast.error(error.message);
     }
@@ -180,30 +207,36 @@ const DashboardPage = () => {
                             {getStatusText(project.status)}
                           </div>
                         </div>
-                        <button
-                          className="btn btn-primary btn-sm"
-                          onClick={() => {
-                            // 设置当前项目并切换到创作阶段
-                            setCurrentProject(project);
-                            // 根据状态设置对应的标签页
-                            // 根据项目状态设置对应的创作阶段
-                            if (project.status === 'reviewing_characters' || project.status === 'completed') {
-                              setActiveTab('characters');
-                            } else if (project.status === 'reviewing_trick') {
-                              setActiveTab('trick');
-                            } else if (project.status === 'reviewing_clues') {
-                              setActiveTab('clues');
-                            } else if (project.status === 'reviewing_script') {
-                              setActiveTab('script');
-                            } else if (project.status === 'reviewing_review') {
-                              setActiveTab('review');
-                            } else {
-                              setActiveTab('worldview');
-                            }
-                          }}
-                        >
-                          继续创作
-                        </button>
+                        <div className="flex gap-2">
+                          <button
+                            className="btn btn-primary btn-sm"
+                            onClick={() => {
+                              setCurrentProject(project);
+                              if (project.status === 'reviewing_characters' || project.status === 'completed') {
+                                setActiveTab('characters');
+                              } else if (project.status === 'reviewing_trick') {
+                                setActiveTab('trick');
+                              } else if (project.status === 'reviewing_clues') {
+                                setActiveTab('clues');
+                              } else if (project.status === 'reviewing_script') {
+                                setActiveTab('script');
+                              } else if (project.status === 'reviewing_review') {
+                                setActiveTab('review');
+                              } else {
+                                setActiveTab('worldview');
+                              }
+                            }}
+                          >
+                            继续创作
+                          </button>
+                          <button
+                            className="btn btn-error btn-sm btn-outline"
+                            onClick={() => handleDeleteProject(project.project_id)}
+                            disabled={isLoading}
+                          >
+                            删除
+                          </button>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -292,6 +325,7 @@ const DashboardPage = () => {
               <WorldviewStage
                 project={currentProject}
                 onSubmitFeedback={(feedback) => handleFeedbackSubmit('worldview', feedback)}
+                onRegenerate={() => handleRegenerateStage('worldview')}
                 isLoading={isLoading}
               />
             </div>
@@ -310,6 +344,7 @@ const DashboardPage = () => {
               <CharacterStage
                 project={currentProject}
                 onSubmitFeedback={(feedback) => handleFeedbackSubmit('characters', feedback)}
+                onRegenerate={() => handleRegenerateStage('characters')}
                 isLoading={isLoading}
               />
             </div>
@@ -328,6 +363,7 @@ const DashboardPage = () => {
               <TrickStage
                 project={currentProject}
                 onSubmitFeedback={(feedback) => handleFeedbackSubmit('trick', feedback)}
+                onRegenerate={() => handleRegenerateStage('trick')}
                 isLoading={isLoading}
               />
             </div>
@@ -346,6 +382,7 @@ const DashboardPage = () => {
               <ClueStage
                 project={currentProject}
                 onSubmitFeedback={(feedback) => handleFeedbackSubmit('clues', feedback)}
+                onRegenerate={() => handleRegenerateStage('clues')}
                 isLoading={isLoading}
               />
             </div>
@@ -364,6 +401,7 @@ const DashboardPage = () => {
               <ScriptStage
                 project={currentProject}
                 onSubmitFeedback={(feedback) => handleFeedbackSubmit('script', feedback)}
+                onRegenerate={() => handleRegenerateStage('script')}
                 isLoading={isLoading}
               />
             </div>
@@ -382,6 +420,7 @@ const DashboardPage = () => {
               <ReviewStage
                 project={currentProject}
                 onSubmitFeedback={(feedback) => handleFeedbackSubmit('review', feedback)}
+                onRegenerate={() => handleRegenerateStage('review')}
                 isLoading={isLoading}
               />
             </div>

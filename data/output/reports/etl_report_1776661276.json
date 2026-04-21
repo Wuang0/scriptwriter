@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-04-20T13:01:16.164876",
+  "total_time": 0.7161092758178711,
+  "total_records": 296,
+  "data_type_distribution": {
+    "history": 53,
+    "poison": 105,
+    "forensic": 84,
+    "trick": 54
+  },
+  "quality_distribution": {
+    "excellent": 296
+  },
+  "average_quality_score": 1.0
+}

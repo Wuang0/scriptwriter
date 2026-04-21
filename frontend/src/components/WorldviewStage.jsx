@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import toast from 'react-hot-toast';
 import MarkdownEditor, { MarkdownDisplay } from './MarkdownEditor';
 
-const WorldviewStage = ({ project, onSubmitFeedback, isLoading }) => {
+const WorldviewStage = ({ project, onSubmitFeedback, onRegenerate, isLoading }) => {
   const [feedback, setFeedback] = useState('');
   const [isEditing, setIsEditing] = useState(false);
   const [editedContent, setEditedContent] = useState('');
@@ -46,6 +46,17 @@ const WorldviewStage = ({ project, onSubmitFeedback, isLoading }) => {
       setFeedback('');
     } catch {
       toast.error('操作失败，请重试');
+    }
+  };
+
+  const handleRegenerate = async () => {
+    if (!onRegenerate) return;
+    
+    try {
+      await onRegenerate();
+      toast.success('正在重新生成世界观...');
+    } catch {
+      toast.error('重新生成失败，请重试');
     }
   };
 
@@ -153,6 +164,15 @@ const WorldviewStage = ({ project, onSubmitFeedback, isLoading }) => {
                   >
                     编辑修改
                   </button>
+                  {onRegenerate && (
+                    <button
+                      className="btn btn-warning btn-outline"
+                      onClick={handleRegenerate}
+                      disabled={isLoading}
+                    >
+                      重新生成
+                    </button>
+                  )}
                 </div>
 
                 <div className="space-y-2">

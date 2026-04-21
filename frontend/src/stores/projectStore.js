@@ -2,23 +2,20 @@ import { create } from 'zustand';
 import { projectAPI } from '@/services/api';
 
 const useProjectStore = create((set) => ({
-  // 状态
   projects: [],
   currentProject: null,
+  projectStatus: null,
   isLoading: false,
   error: null,
 
-  // 清除错误
   clearError: () => set({ error: null }),
 
-  // 设置加载状态
   setLoading: (loading) => set({ isLoading: loading }),
 
-  // 获取所有项目
-  fetchProjects: async () => {
+  fetchProjects: async (params = {}) => {
     try {
       set({ isLoading: true, error: null });
-      const projects = await projectAPI.listProjects();
+      const projects = await projectAPI.listProjects(params);
       set({ projects, isLoading: false });
       return projects;
     } catch (error) {
@@ -27,13 +24,11 @@ const useProjectStore = create((set) => ({
     }
   },
 
-  // 创建项目
   createProject: async (projectData) => {
     try {
       set({ isLoading: true, error: null });
       const newProject = await projectAPI.createProject(projectData);
 
-      // 更新项目列表
       set(state => ({
         projects: [newProject, ...state.projects],
         currentProject: newProject,
@@ -47,7 +42,6 @@ const useProjectStore = create((set) => ({
     }
   },
 
-  // 获取单个项目
   fetchProject: async (projectId) => {
     try {
       set({ isLoading: true, error: null });
@@ -60,13 +54,11 @@ const useProjectStore = create((set) => ({
     }
   },
 
-  // 提交反馈
   submitFeedback: async (projectId, feedbackData) => {
     try {
       set({ isLoading: true, error: null });
       const updatedProject = await projectAPI.submitFeedback(projectId, feedbackData);
 
-      // 更新当前项目和项目列表中的对应项
       set(state => ({
         currentProject: updatedProject,
         projects: state.projects.map(p =>
@@ -82,13 +74,62 @@ const useProjectStore = create((set) => ({
     }
   },
 
-  // 设置当前项目
+  regenerateStage: async (projectId, stage) => {
+    try {
+      set({ isLoading: true, error: null });
+      const updatedProject = await projectAPI.regenerateStage(projectId, stage);
+
+      set(state => ({
+        currentProject: updatedProject,
+        projects: state.projects.map(p =>
+          p.project_id === projectId ? updatedProject : p
+        ),
+        isLoading: false
+      }));
+
+      return updatedProject;
+    } catch (error) {
+      set({ error: error.message, isLoading: false });
+      throw error;
+    }
+  },
+
+  fetchProjectStatus: async (projectId) => {
+    try {
+      set({ isLoading: true, error: null });
+      const status = await projectAPI.getProjectStatus(projectId);
+      set({ projectStatus: status, isLoading: false });
+      return status;
+    } catch (error) {
+      set({ error: error.message, isLoading: false });
+      throw error;
+    }
+  },
+
+  deleteProject: async (projectId) => {
+    try {
+      set({ isLoading: true, error: null });
+      await projectAPI.deleteProject(projectId);
+
+      set(state => ({
+        projects: state.projects.filter(p => p.project_id !== projectId),
+        currentProject: state.currentProject?.project_id === projectId ? null : state.currentProject,
+        isLoading: false
+      }));
+
+      return true;
+    } catch (error) {
+      set({ error: error.message, isLoading: false });
+      throw error;
+    }
+  },
+
   setCurrentProject: (project) => set({ currentProject: project }),
 
-  // 重置状态
   reset: () => set({
     projects: [],
     currentProject: null,
+    projectStatus: null,
     isLoading: false,
     error: null
   })

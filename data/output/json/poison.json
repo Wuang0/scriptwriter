@@ -1,0 +1,3774 @@
+{
+  "generated_at": "2026-04-20T13:15:45.800402",
+  "total_count": 134,
+  "records": [
+    {
+      "id": "4e3ba2317530e92691dabd4349cfe7ac",
+      "title": "一氧化碳中毒",
+      "content": "一氧化碳中毒由吸入过量一氧化碳（CO）所导致。其症状与流感有相似之处，包括头痛、头晕、虚弱、呕吐、胸痛、迷糊等。",
+      "summary": "一氧化碳中毒由吸入过量一氧化碳（CO）所导致。其症状与流感有相似之处，包括头痛、头晕、虚弱、呕吐、胸痛、迷糊等。",
+      "data_type": "poison",
+      "keywords": [
+        "一氧化碳中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\一氧化碳中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.166330",
+        "file_size": 2322,
+        "page_num": null,
+        "checksum": "3fbf0a6ac4aad4a7afc192ef2918ce9f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797840",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.166336",
+      "updated_at": "2026-04-20T13:15:45.166337"
+    },
+    {
+      "id": "2ed491b5fcbba8a63c36035eb8f72f4f",
+      "title": "神经系统症状",
+      "content": "1. **感觉异常**： - 口唇、四肢麻木 - 蚁走感 2. **运动障碍**： - 肌肉无力 - 运动不协调",
+      "summary": "1. **感觉异常**： - 口唇、四肢麻木 - 蚁走感 2. **运动障碍**： - 肌肉无力 - 运动不协调",
+      "data_type": "poison",
+      "keywords": [
+        "神经系统症状"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\乌头碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.168018",
+        "file_size": 2757,
+        "page_num": null,
+        "checksum": "344f1b947c48c54ee1e8c2c1a1b5de73"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797849",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.168021",
+      "updated_at": "2026-04-20T13:15:45.168021"
+    },
+    {
+      "id": "ab31706802b037d4463477d404fc1fa6",
+      "title": "心血管系统症状",
+      "content": "1. **心律失常**： - 室性早搏 - 室性心动过速 - 心室颤动 2. **传导阻滞**： - 房室传导阻滞 - 窦房传导阻滞 3. **循环衰竭**： - 血压下降 - 心源性休克",
+      "summary": "1. **心律失常**： - 室性早搏 - 室性心动过速 - 心室颤动 2. **传导阻滞**： - 房室传导阻滞 - 窦房传导阻滞 3. **循环衰竭**： - 血压下降 - 心源性休克",
+      "data_type": "poison",
+      "keywords": [
+        "心血管系统症状"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\乌头碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.168037",
+        "file_size": 2757,
+        "page_num": null,
+        "checksum": "344f1b947c48c54ee1e8c2c1a1b5de73"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797853",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.168041",
+      "updated_at": "2026-04-20T13:15:45.168041"
+    },
+    {
+      "id": "9ebd270e2fed19bbb722e448fb5e6e57",
+      "title": "抗心律失常",
+      "content": "1. **利多卡因**： - 室性心律失常首选 2. **阿托品**： - 缓慢型心律失常 3. **电复律**： - 顽固性室颤",
+      "summary": "1. **利多卡因**： - 室性心律失常首选 2. **阿托品**： - 缓慢型心律失常 3. **电复律**： - 顽固性室颤",
+      "data_type": "poison",
+      "keywords": [
+        "抗心律失常"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\乌头碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.168121",
+        "file_size": 2757,
+        "page_num": null,
+        "checksum": "344f1b947c48c54ee1e8c2c1a1b5de73"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797857",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.168125",
+      "updated_at": "2026-04-20T13:15:45.168125"
+    },
+    {
+      "id": "bf966efa92af37c866c4c14af1d3cbd1",
+      "title": "实验室检查",
+      "content": "1. **乙二醇检测**： - 血乙二醇 - 尿乙二醇 - 浓度测定 2. **酸碱平衡**： - pH降低 - AG升高 - 代谢性酸中毒 3. **肾功能**： - BUN升高 - 肌酐升高 - 肾功能损害 4. **尿液检查**： - 草酸钙结晶 - 蛋白尿 - 管型",
+      "summary": "1. **乙二醇检测**： - 血乙二醇 - 尿乙二醇 - 浓度测定 2. **酸碱平衡**： - pH降低 - AG升高 - 代谢性酸中毒 3. **肾功能**： - BUN升高 - 肌酐升高 - 肾功能损害 4. **尿液检查**： - 草酸钙结晶 - 蛋白尿 - 管型",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\乙二醇中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.170912",
+        "file_size": 3946,
+        "page_num": null,
+        "checksum": "f8cde8adff20b2842f5478513c306141"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797860",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.170916",
+      "updated_at": "2026-04-20T13:15:45.170916"
+    },
+    {
+      "id": "850e5c353671c6c55c38ff52f29f5c76",
+      "title": "按用途分类",
+      "content": "1. **杀虫剂**： - 有机磷类 - 氨基甲酸酯类 - 拟除虫菊酯类 2. **杀菌剂**： - 含硫杀菌剂 - 有机硫类 3. **除草剂**： - 百草枯 - 草甘膦 - 2,4-D 4. **杀鼠剂**： - 毒鼠强 - 抗凝血剂",
+      "summary": "1. **杀虫剂**： - 有机磷类 - 氨基甲酸酯类 - 拟除虫菊酯类 2. **杀菌剂**： - 含硫杀菌剂 - 有机硫类 3. **除草剂**： - 百草枯 - 草甘膦 - 2,4-D 4. **杀鼠剂**： - 毒鼠强 - 抗凝血剂",
+      "data_type": "poison",
+      "keywords": [
+        "按用途分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175382",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797864",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175387",
+      "updated_at": "2026-04-20T13:15:45.175387"
+    },
+    {
+      "id": "8536dd1ff38e572c0f6c23e99f2c6acc",
+      "title": "按毒性分类",
+      "content": "1. **剧毒**： - 对硫磷 - 内吸磷 - 毒鼠强 2. **高毒**： - 甲胺磷 - 甲基对硫磷 3. **中毒**： - 敌敌畏 - 乐果 4. **低毒**： - 马拉硫磷 - 草甘膦",
+      "summary": "1. **剧毒**： - 对硫磷 - 内吸磷 - 毒鼠强 2. **高毒**： - 甲胺磷 - 甲基对硫磷 3. **中毒**： - 敌敌畏 - 乐果 4. **低毒**： - 马拉硫磷 - 草甘膦",
+      "data_type": "poison",
+      "keywords": [
+        "按毒性分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175406",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797868",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175410",
+      "updated_at": "2026-04-20T13:15:45.175410"
+    },
+    {
+      "id": "4c04d2f8107981b6f6f11b9822d5b7da",
+      "title": "有机磷农药",
+      "content": "1. **常见种类**： - 敌敌畏 - 对硫磷 - 甲胺磷 - 氧化乐果 2. **中毒机制**： - 抑制胆碱酯酶 - 乙酰胆碱蓄积 - 神经传导障碍 3. **中毒症状**： - 毒蕈碱样症状（M样）： - 流涎 - 流泪 - 瞳孔缩小 - 呼吸困难 - 腹痛腹泻 - 尿失禁 - 烟碱样症状（N样）： - 肌肉震颤 - 无力 - 心率增快 - 中枢神经系统症状： - 头痛头晕 - 意识障碍 - 抽搐昏迷",
+      "summary": "1",
+      "data_type": "poison",
+      "keywords": [
+        "有机磷农药"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175439",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797871",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175445",
+      "updated_at": "2026-04-20T13:15:45.175445"
+    },
+    {
+      "id": "56b259c648637d756e750329f355d0a2",
+      "title": "氨基甲酸酯类",
+      "content": "1. **常见种类**： - 西维因 - 呋喃丹 - 涕灭威 2. **中毒机制**： - 抑制胆碱酯酶（可逆） - 症状较轻 3. **中毒症状**： - 类似有机磷 - 程度较轻 - 恢复较快",
+      "summary": "1. **常见种类**： - 西维因 - 呋喃丹 - 涕灭威 2. **中毒机制**： - 抑制胆碱酯酶（可逆） - 症状较轻 3. **中毒症状**： - 类似有机磷 - 程度较轻 - 恢复较快",
+      "data_type": "poison",
+      "keywords": [
+        "氨基甲酸酯类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175463",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797875",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175467",
+      "updated_at": "2026-04-20T13:15:45.175467"
+    },
+    {
+      "id": "bbf35c75258f6cf338bd42835646eb81",
+      "title": "拟除虫菊酯类",
+      "content": "1. **常见种类**： - 溴氰菊酯 - 氯氰菊酯 2. **中毒症状**： - 神经系统症状 - 消化道症状 - 皮肤刺激",
+      "summary": "1. **常见种类**： - 溴氰菊酯 - 氯氰菊酯 2. **中毒症状**： - 神经系统症状 - 消化道症状 - 皮肤刺激",
+      "data_type": "poison",
+      "keywords": [
+        "拟除虫菊酯类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175482",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797878",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175488",
+      "updated_at": "2026-04-20T13:15:45.175488"
+    },
+    {
+      "id": "93e7c83af6f9c6a176162c50b5f71b1d",
+      "title": "消化道（最常见）",
+      "content": "1. **误食**： - 误当饮料 - 标签不清 2. **自杀**： - 常见方式 - 死亡率高",
+      "summary": "1. **误食**： - 误当饮料 - 标签不清 2. **自杀**： - 常见方式 - 死亡率高",
+      "data_type": "poison",
+      "keywords": [
+        "消化道",
+        "最常见"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175524",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797882",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175528",
+      "updated_at": "2026-04-20T13:15:45.175528"
+    },
+    {
+      "id": "70d5c72bf5832edc3a5f8eecc7763e55",
+      "title": "实验室检查",
+      "content": "1. **胆碱酯酶**： - 血胆碱酯酶 - 活力下降 - 有机磷特征 2. **毒物检测**： - 血液检测 - 尿液检测 - 胃内容物",
+      "summary": "1. **胆碱酯酶**： - 血胆碱酯酶 - 活力下降 - 有机磷特征 2. **毒物检测**： - 血液检测 - 尿液检测 - 胃内容物",
+      "data_type": "poison",
+      "keywords": [
+        "毒物",
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175610",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797885",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175614",
+      "updated_at": "2026-04-20T13:15:45.175614"
+    },
+    {
+      "id": "ab9dd2d19fe05bd59205ff11de0ea733",
+      "title": "百草枯中毒",
+      "content": "1. **无特效解毒剂** 2. **早期血液灌流** 3. **对症支持** 4. **肺移植**（晚期）",
+      "summary": "1. **无特效解毒剂** 2. **早期血液灌流** 3. **对症支持** 4. **肺移植**（晚期）",
+      "data_type": "poison",
+      "keywords": [
+        "百草枯中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175674",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797889",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175679",
+      "updated_at": "2026-04-20T13:15:45.175679"
+    },
+    {
+      "id": "3ce98d929056847e46659938bff81e77",
+      "title": "自杀vs他杀",
+      "content": "1. **现场勘查**： - 杀虫剂容器 - 遗书 - 现场痕迹 2. **毒物分析**： - 胃内容物 - 血液浓度 - 死亡原因",
+      "summary": "1. **现场勘查**： - 农药容器 - 遗书 - 现场痕迹 2. **毒物分析**： - 胃内容物 - 血液浓度 - 死亡原因",
+      "data_type": "poison",
+      "keywords": [
+        "他杀",
+        "毒物",
+        "自杀"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.175736",
+        "file_size": 4721,
+        "page_num": null,
+        "checksum": "ed9e0e0f0136e4d565bdd7497aba23c1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797892",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.175740",
+      "updated_at": "2026-04-20T13:15:45.175740"
+    },
+    {
+      "id": "ba0fdd4038e4942ba1756b9fbcd0f48e",
+      "title": "有机磷农药",
+      "content": "1. **常见品种**： - 敌敌畏 - 乐果 - 敌百虫 - 对硫磷 2. **中毒机制**： - 抑制胆碱酯酶 - 乙酰胆碱蓄积 - 神经传导障碍 3. **中毒症状**： - 毒蕈碱样症状 - 烟碱样症状 - 中枢神经症状",
+      "summary": "1. **常见品种**： - 敌敌畏 - 乐果 - 敌百虫 - 对硫磷 2. **中毒机制**： - 抑制胆碱酯酶 - 乙酰胆碱蓄积 - 神经传导障碍 3. **中毒症状**： - 毒蕈碱样症状 - 烟碱样症状 - 中枢神经症状",
+      "data_type": "poison",
+      "keywords": [
+        "有机磷农药"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.177293",
+        "file_size": 3223,
+        "page_num": null,
+        "checksum": "d6a96dc4613130c085fc3ee1cfd56783"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797896",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.177298",
+      "updated_at": "2026-04-20T13:15:45.177298"
+    },
+    {
+      "id": "c60209b899cf72b0087170b452985a2c",
+      "title": "氨基甲酸酯",
+      "content": "1. **常见品种**： - 西维因 - 叶蝉散 - 速灭威 2. **中毒机制**： - 可逆性抑制胆碱酯酶 - 作用较快 - 恢复也快 3. **中毒症状**： - 与有机磷相似 - 相对较轻",
+      "summary": "1. **常见品种**： - 西维因 - 叶蝉散 - 速灭威 2. **中毒机制**： - 可逆性抑制胆碱酯酶 - 作用较快 - 恢复也快 3. **中毒症状**： - 与有机磷相似 - 相对较轻",
+      "data_type": "poison",
+      "keywords": [
+        "氨基甲酸酯"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.177317",
+        "file_size": 3223,
+        "page_num": null,
+        "checksum": "d6a96dc4613130c085fc3ee1cfd56783"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797899",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.177321",
+      "updated_at": "2026-04-20T13:15:45.177321"
+    },
+    {
+      "id": "863761a5656cc4f563ddd3fadca4ef41",
+      "title": "拟除虫菊酯",
+      "content": "1. **常见品种**： - 氯菊酯 - 溴氰菊酯 - 氰菊酯 2. **中毒机制**： - 作用于钠通道 - 神经毒性 3. **中毒症状**： - 神经系统症状 - 消化道症状 - 皮肤刺激",
+      "summary": "1. **常见品种**： - 氯菊酯 - 溴氰菊酯 - 氰菊酯 2. **中毒机制**： - 作用于钠通道 - 神经毒性 3. **中毒症状**： - 神经系统症状 - 消化道症状 - 皮肤刺激",
+      "data_type": "poison",
+      "keywords": [
+        "拟除虫菊酯"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.177338",
+        "file_size": 3223,
+        "page_num": null,
+        "checksum": "d6a96dc4613130c085fc3ee1cfd56783"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797903",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.177343",
+      "updated_at": "2026-04-20T13:15:45.177343"
+    },
+    {
+      "id": "57371df566e78372e3e54f571ba66216",
+      "title": "死亡性质判断",
+      "content": "1. **自杀中毒**： - 常见 - 空瓶 - 遗书 2. **意外中毒**： - 误食 - 使用不当 - 污染食物 3. **他杀中毒**： - 投毒 - 强迫服毒",
+      "summary": "1. **自杀中毒**： - 常见 - 空瓶 - 遗书 2. **意外中毒**： - 误食 - 使用不当 - 污染食物 3. **他杀中毒**： - 投毒 - 强迫服毒",
+      "data_type": "poison",
+      "keywords": [
+        "死亡性质判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.177591",
+        "file_size": 3223,
+        "page_num": null,
+        "checksum": "d6a96dc4613130c085fc3ee1cfd56783"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797906",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.177609",
+      "updated_at": "2026-04-20T13:15:45.177610"
+    },
+    {
+      "id": "4b127d07f8fc85816ef146c20aff3ec6",
+      "title": "有机磷中毒",
+      "content": "1. **清除毒物**： - 洗胃 - 皮肤清洗 2. **解毒治疗**： - 阿托品 - 肟类药物 3. **支持治疗**： - 呼吸支持 - 对症治疗",
+      "summary": "1. **清除毒物**： - 洗胃 - 皮肤清洗 2. **解毒治疗**： - 阿托品 - 肟类药物 3. **支持治疗**： - 呼吸支持 - 对症治疗",
+      "data_type": "poison",
+      "keywords": [
+        "有机磷中毒",
+        "毒物"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\农药中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.177690",
+        "file_size": 3223,
+        "page_num": null,
+        "checksum": "d6a96dc4613130c085fc3ee1cfd56783"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797909",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.177695",
+      "updated_at": "2026-04-20T13:15:45.177696"
+    },
+    {
+      "id": "95500644b672bbfd6711e93c68d6cbe3",
+      "title": "按毒性作用",
+      "content": "1. **神经性毒剂**： - 沙林、梭曼 - VX - 乙基沙林 2. **糜烂性毒剂**： - 芥子气 - 路易氏气 3. **窒息性毒剂**： - 光气 - 双光气 4. **全身中毒性毒剂**： - 氢氰酸 - 氯化氰 5. **失能性毒剂**： - BZ - 毕兹",
+      "summary": "1. **神经性毒剂**： - 沙林、梭曼 - VX - 乙基沙林 2. **糜烂性毒剂**： - 芥子气 - 路易氏气 3. **窒息性毒剂**： - 光气 - 双光气 4. **全身中毒性毒剂**： - 氢氰酸 - 氯化氰 5. **失能性毒剂**： - BZ - 毕兹",
+      "data_type": "poison",
+      "keywords": [
+        "按毒性作用"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\化学武器.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.181091",
+        "file_size": 3470,
+        "page_num": null,
+        "checksum": "981793ec35edb5d017dd0c203d1c721f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797913",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.181096",
+      "updated_at": "2026-04-20T13:15:45.181096"
+    },
+    {
+      "id": "a6ddc64267c0e619246d98d7bb5e2683",
+      "title": "神经性毒剂",
+      "content": "1. **阿托品**： - 对抗毒蕈碱症状 - 首选药物 2. **肟类药物**： - 重活化酶 - 氯磷定",
+      "summary": "1. **阿托品**： - 对抗毒蕈碱症状 - 首选药物 2. **肟类药物**： - 重活化酶 - 氯磷定",
+      "data_type": "poison",
+      "keywords": [
+        "神经性毒剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\化学武器.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.181275",
+        "file_size": 3470,
+        "page_num": null,
+        "checksum": "981793ec35edb5d017dd0c203d1c721f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797917",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.181279",
+      "updated_at": "2026-04-20T13:15:45.181279"
+    },
+    {
+      "id": "612d08c2aa0ab1b29070b53db8ec1e30",
+      "title": "糜烂性毒剂",
+      "content": "1. **清除毒物**： - 皮肤清洗 - 眼部冲洗 2. **对症治疗**： - 支持治疗 - 防治感染",
+      "summary": "1. **清除毒物**： - 皮肤清洗 - 眼部冲洗 2. **对症治疗**： - 支持治疗 - 防治感染",
+      "data_type": "poison",
+      "keywords": [
+        "毒物",
+        "糜烂性毒剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\化学武器.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.181292",
+        "file_size": 3470,
+        "page_num": null,
+        "checksum": "981793ec35edb5d017dd0c203d1c721f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797920",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.181296",
+      "updated_at": "2026-04-20T13:15:45.181296"
+    },
+    {
+      "id": "05195085b40d22d9a572e2a72150c2ff",
+      "title": "实验室检查",
+      "content": "1. **血液检查**： - 钾离子 - 氮质 - 电解质 2. **毒物检测**： - 胃内容物 - 血液",
+      "summary": "1. **血液检查**： - 钾离子 - 氮质 - 电解质 2. **毒物检测**： - 胃内容物 - 血液",
+      "data_type": "poison",
+      "keywords": [
+        "毒物",
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\化肥中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.182992",
+        "file_size": 3744,
+        "page_num": null,
+        "checksum": "78c55f05eb56fb880d8a13ea7a5ee7d8"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797924",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.182996",
+      "updated_at": "2026-04-20T13:15:45.182996"
+    },
+    {
+      "id": "51e4c42ec25c7d022823d8197f9b7868",
+      "title": "意外vs故意",
+      "content": "1. **现场勘查**： - 化肥容器 - 现场痕迹 - 情况调查 2. **毒物分析**： - 胃内容物 - 血液浓度",
+      "summary": "1. **现场勘查**： - 化肥容器 - 现场痕迹 - 情况调查 2. **毒物分析**： - 胃内容物 - 血液浓度",
+      "data_type": "poison",
+      "keywords": [
+        "毒物",
+        "故意",
+        "意外"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\化肥中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.183105",
+        "file_size": 3744,
+        "page_num": null,
+        "checksum": "78c55f05eb56fb880d8a13ea7a5ee7d8"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797927",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.183109",
+      "updated_at": "2026-04-20T13:15:45.183109"
+    },
+    {
+      "id": "3184c22189ef2a98e2ef0f720b6ebf6c",
+      "title": "产地与产量",
+      "content": "- 主要产地：南美（古柯树的叶子） - 2013年合法生产数量：419公斤 - 美国非法市场：一千亿到五千亿美金之间",
+      "summary": "- 主要产地：南美（古柯树的叶子） - 2013年合法生产数量：419公斤 - 美国非法市场：一千亿到五千亿美金之间",
+      "data_type": "poison",
+      "keywords": [
+        "产地与产量"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\可卡因.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.184640",
+        "file_size": 2686,
+        "page_num": null,
+        "checksum": "74a1bb5ca0a5436232168c0b4b8a0c3a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797931",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.184643",
+      "updated_at": "2026-04-20T13:15:45.184643"
+    },
+    {
+      "id": "95f68f98a7621cf1dc935b7b20b1be13",
+      "title": "全球使用情况",
+      "content": "- 每年用药人数：1,400万至2,100万人 - 北美洲用量最大 - 其次为欧洲和南美洲 - 1-3%的已開發國家人口在其一生中至少使用过一次",
+      "summary": "- 每年用药人数：1,400万至2,100万人 - 北美洲用量最大 - 其次为欧洲和南美洲 - 1-3%的已開發國家人口在其一生中至少使用过一次",
+      "data_type": "poison",
+      "keywords": [
+        "全球使用情况"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\可卡因.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.184657",
+        "file_size": 2686,
+        "page_num": null,
+        "checksum": "74a1bb5ca0a5436232168c0b4b8a0c3a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797934",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.184660",
+      "updated_at": "2026-04-20T13:15:45.184660"
+    },
+    {
+      "id": "8df6f0925d959a820ba3d8572a88a877",
+      "title": "专用解毒剂",
+      "content": "**阿托品** - 最常见的专门解毒剂 - 剂量是每天最多100 mg - 建议一天多次，少量给药 - 阿托品本身也有毒性",
+      "summary": "**阿托品** - 最常见的专门解毒剂 - 剂量是每天最多100 mg - 建议一天多次，少量给药 - 阿托品本身也有毒性",
+      "data_type": "poison",
+      "keywords": [
+        "专用解毒剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\对硫磷.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.188101",
+        "file_size": 6523,
+        "page_num": null,
+        "checksum": "64f7043f9f790dca47f2a3e93d0c9cdb"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797938",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.188104",
+      "updated_at": "2026-04-20T13:15:45.188104"
+    },
+    {
+      "id": "168d77398fa276350bb33009a1b8c030",
+      "title": "巴比妥类药物",
+      "content": "巴比妥类药物或巴比类药物，是一类化学结构衍生自巴比妥酸的中枢抑制剂类药物，其应用范围可以从轻度镇静到完全麻醉，还可以用作抗焦虑药、安眠药、抗痉挛药。",
+      "summary": "巴比妥类药物或巴比类药物，是一类化学结构衍生自巴比妥酸的中枢抑制剂类药物，其应用范围可以从轻度镇静到完全麻醉，还可以用作抗焦虑药、安眠药、抗痉挛药。",
+      "data_type": "poison",
+      "keywords": [
+        "巴比妥类药物"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\巴比妥类药物.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.190011",
+        "file_size": 2971,
+        "page_num": null,
+        "checksum": "81ed34af6ba8e04291d135df1213d72a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797941",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.190016",
+      "updated_at": "2026-04-20T13:15:45.190016"
+    },
+    {
+      "id": "90c2498f7b068dccbc00cbe6c0b76468",
+      "title": "重金属反应",
+      "content": "- 与硝酸银反应生成白色或有色沉淀 - 与铜吡啶试剂反应生成紫堇色或紫色沉淀 - 含硫巴比妥类药物出现绿色沉淀",
+      "summary": "- 与硝酸银反应生成白色或有色沉淀 - 与铜吡啶试剂反应生成紫堇色或紫色沉淀 - 含硫巴比妥类药物出现绿色沉淀",
+      "data_type": "poison",
+      "keywords": [
+        "重金属反应"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\巴比妥类药物.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.190167",
+        "file_size": 2971,
+        "page_num": null,
+        "checksum": "81ed34af6ba8e04291d135df1213d72a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797945",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.190170",
+      "updated_at": "2026-04-20T13:15:45.190171"
+    },
+    {
+      "id": "7a4284b7b5535c140b91d13cbfd8dfef",
+      "title": "紫外吸收光谱特征",
+      "content": "- 二取代和三取代巴比妥类药物在pH为10的溶液中，最大吸收峰位于240nm - 二取代巴比妥类药物在pH为13的溶液中，最大吸收峰红移至255nm",
+      "summary": "- 二取代和三取代巴比妥类药物在pH为10的溶液中，最大吸收峰位于240nm - 二取代巴比妥类药物在pH为13的溶液中，最大吸收峰红移至255nm",
+      "data_type": "poison",
+      "keywords": [
+        "紫外吸收光谱特征"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\巴比妥类药物.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.190185",
+        "file_size": 2971,
+        "page_num": null,
+        "checksum": "81ed34af6ba8e04291d135df1213d72a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797949",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.190188",
+      "updated_at": "2026-04-20T13:15:45.190189"
+    },
+    {
+      "id": "a56d41f50dca01b7b452a7dab1e05fab",
+      "title": "乙酰胆碱酯酶抑制",
+      "content": "- 与昆虫的神经系统有关 - 作用于乙酰胆碱酯酶 - 破坏昆虫的DNA - 对高等动物也有类似作用方式",
+      "summary": "- 与昆虫的神经系统有关 - 作用于乙酰胆碱酯酶 - 破坏昆虫的DNA - 对高等动物也有类似作用方式",
+      "data_type": "poison",
+      "keywords": [
+        "乙酰胆碱酯酶抑制"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\敌敌畏.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.193666",
+        "file_size": 5512,
+        "page_num": null,
+        "checksum": "283bad38378014d4e53927cd3620dec7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797953",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.193670",
+      "updated_at": "2026-04-20T13:15:45.193670"
+    },
+    {
+      "id": "05153e281aafb0087a2c24ed052d85f7",
+      "title": "职业暴露限值",
+      "content": "**OSHA（职业安全与健康管理局）** - 工作场所敌敌畏暴露的法定限值（PEL）：1 mg/m³（工作日8小时） **NIOSH（美国国家职业安全卫生研究所）** - 8小时工作日内的推荐暴露限值（REL）：1 mg/m³ - 立即危及生命或健康浓度（IDLH）：100 mg/m³",
+      "summary": "**OSHA（职业安全与健康管理局）** - 工作场所敌敌畏暴露的法定限值（PEL）：1 mg/m³（工作日8小时） **NIOSH（美国国家职业安全卫生研究所）** - 8小时工作日内的推荐暴露限值（REL）：1 mg/m³ - 立即危及生命或健康浓度（IDLH）：100 mg/m³",
+      "data_type": "poison",
+      "keywords": [
+        "职业暴露限值"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\敌敌畏.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.193704",
+        "file_size": 5512,
+        "page_num": null,
+        "checksum": "283bad38378014d4e53927cd3620dec7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797956",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.193708",
+      "updated_at": "2026-04-20T13:15:45.193708"
+    },
+    {
+      "id": "d48cce8446c95b40f64e7e6660b45ea7",
+      "title": "动物毒性数据",
+      "content": "**急性吸入毒性** - 大鼠：15mg/m³（4小时） - 小鼠：13mg/m³（4小时） **急性口服毒性** - 狗：100mg/kg - 小鼠：61mg/kg - 兔子：10mg/kg - 大鼠：17mg/kg",
+      "summary": "**急性吸入毒性** - 大鼠：15mg/m³（4小时） - 小鼠：13mg/m³（4小时） **急性口服毒性** - 狗：100mg/kg - 小鼠：61mg/kg - 兔子：10mg/kg - 大鼠：17mg/kg",
+      "data_type": "poison",
+      "keywords": [
+        "动物毒性数据"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\敌敌畏.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.193724",
+        "file_size": 5512,
+        "page_num": null,
+        "checksum": "283bad38378014d4e53927cd3620dec7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797960",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.193727",
+      "updated_at": "2026-04-20T13:15:45.193727"
+    },
+    {
+      "id": "8a920e747ae15593df68a19e17b989c8",
+      "title": "自愿协议（1995年）",
+      "content": "- 与供应商Amvac Chemical Corporation达成自愿协议 - 限制敌敌畏在许多（但不是全部）家庭用途 - 限制所有航空应用 - 限制其他用途",
+      "summary": "- 与供应商Amvac Chemical Corporation达成自愿协议 - 限制敌敌畏在许多（但不是全部）家庭用途 - 限制所有航空应用 - 限制其他用途",
+      "data_type": "poison",
+      "keywords": [
+        "自愿协议"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\敌敌畏.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.193780",
+        "file_size": 5512,
+        "page_num": null,
+        "checksum": "283bad38378014d4e53927cd3620dec7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797963",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.193783",
+      "updated_at": "2026-04-20T13:15:45.193783"
+    },
+    {
+      "id": "b28356f00a7db641d11891e78a81a9ca",
+      "title": "有机磷中毒",
+      "content": "有机磷酸酯中毒或有机磷酸盐中毒、简称有机磷中毒，是由磷酸酯所导致的中毒，以体内胆碱酯酶活性受抑制从而导致神经机能紊乱为特征。",
+      "summary": "有机磷酸酯中毒或有机磷酸盐中毒、简称有机磷中毒，是由磷酸酯所导致的中毒，以体内胆碱酯酶活性受抑制从而导致神经机能紊乱为特征。",
+      "data_type": "poison",
+      "keywords": [
+        "有机磷中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\有机磷中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.195342",
+        "file_size": 2917,
+        "page_num": null,
+        "checksum": "d5cd5e20ce3da6a7d8e0f60f7f2f55ed"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797966",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.195347",
+      "updated_at": "2026-04-20T13:15:45.195347"
+    },
+    {
+      "id": "c104d83192957e9fba5b629665a17d14",
+      "title": "有机磷酸酯中毒",
+      "content": "有机磷酸酯中毒（en organophosphate poisoning）或有机磷酸盐中毒、简称有机磷中毒，是由 磷酸酯所導致的 中毒。",
+      "summary": "有机磷酸酯中毒（en organophosphate poisoning）或有机磷酸盐中毒、简称有机磷中毒，是由 磷酸酯所導致的 中毒。",
+      "data_type": "poison",
+      "keywords": [
+        "有机磷酸酯中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\有机磷酸酯中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.197039",
+        "file_size": 2536,
+        "page_num": null,
+        "checksum": "c5eb6ca585f68b23234735600f47c8c7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797970",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.197044",
+      "updated_at": "2026-04-20T13:15:45.197045"
+    },
+    {
+      "id": "fca2a801dd1353600e91aa11a9da4e85",
+      "title": "毒蕈碱樣症狀（Muscarinic）",
+      "content": "- 唾液分泌增加 - 淚液分泌增加 - 腹瀉 - 嘔吐 - 瞳孔縮小（针尖瞳） - 流汗 - 心跳減慢 - 氣管分泌增加",
+      "summary": "- 唾液分泌增加 - 淚液分泌增加 - 腹瀉 - 嘔吐 - 瞳孔縮小（针尖瞳） - 流汗 - 心跳減慢 - 氣管分泌增加",
+      "data_type": "poison",
+      "keywords": [
+        "毒蕈碱樣症狀"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\有机磷酸酯中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.197105",
+        "file_size": 2536,
+        "page_num": null,
+        "checksum": "c5eb6ca585f68b23234735600f47c8c7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797973",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.197108",
+      "updated_at": "2026-04-20T13:15:45.197109"
+    },
+    {
+      "id": "ee8c7c560c781bda01dde58b1042fbb9",
+      "title": "死亡性质判断",
+      "content": "1. **意外中毒**： - 过量使用 - 纯度未知 2. **自杀中毒**： - 吸毒自杀 - 相对常见 3. **他杀中毒**： - 强迫吸毒 - 投毒",
+      "summary": "1. **意外中毒**： - 过量使用 - 纯度未知 2. **自杀中毒**： - 吸毒自杀 - 相对常见 3. **他杀中毒**： - 强迫吸毒 - 投毒",
+      "data_type": "poison",
+      "keywords": [
+        "死亡性质判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒品中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.203716",
+        "file_size": 3084,
+        "page_num": null,
+        "checksum": "d977ceba7cc283d3e3ab295854d0ab2f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797977",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.203720",
+      "updated_at": "2026-04-20T13:15:45.203720"
+    },
+    {
+      "id": "f7225f4946b48db75b9b88bde4f707ca",
+      "title": "阿片类中毒",
+      "content": "1. **纳洛酮**： - 阿片受体拮抗剂 - 首选药物 - 立即起效 2. **呼吸支持**： - 维持呼吸 - 气管插管",
+      "summary": "1. **纳洛酮**： - 阿片受体拮抗剂 - 首选药物 - 立即起效 2. **呼吸支持**： - 维持呼吸 - 气管插管",
+      "data_type": "poison",
+      "keywords": [
+        "阿片类中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒品中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.203736",
+        "file_size": 3084,
+        "page_num": null,
+        "checksum": "d977ceba7cc283d3e3ab295854d0ab2f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797980",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.203740",
+      "updated_at": "2026-04-20T13:15:45.203740"
+    },
+    {
+      "id": "1ee43a05defba3eb75d522ae496fd0d7",
+      "title": "兴奋剂中毒",
+      "content": "1. **镇静治疗**： - 苯二氮卓类 - 控制激越 2. **对症治疗**： - 控制心律 - 降温",
+      "summary": "1. **镇静治疗**： - 苯二氮卓类 - 控制激越 2. **对症治疗**： - 控制心律 - 降温",
+      "data_type": "poison",
+      "keywords": [
+        "兴奋剂中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒品中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.203753",
+        "file_size": 3084,
+        "page_num": null,
+        "checksum": "d977ceba7cc283d3e3ab295854d0ab2f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797984",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.203756",
+      "updated_at": "2026-04-20T13:15:45.203757"
+    },
+    {
+      "id": "21dab99fc61348ce5efbdb94f88673e5",
+      "title": "基礎毒理學",
+      "content": "1. **描述毒理學**： - 毒物毒性测定 - 剂量-反应关系 - 毒性分级 2. **機制毒理學**： - 毒作用机制 - 靶器官毒性 - 分子毒理學 3. **管理毒理學**： - 风险评估 - 安全标准制定 - 法规管理",
+      "summary": "1. **描述毒理學**： - 毒物毒性测定 - 剂量-反应关系 - 毒性分级 2. **機制毒理學**： - 毒作用机制 - 靶器官毒性 - 分子毒理學 3. **管理毒理學**： - 风险评估 - 安全标准制定 - 法规管理",
+      "data_type": "poison",
+      "keywords": [
+        "毒物",
+        "基礎毒理學"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒理学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.205162",
+        "file_size": 3135,
+        "page_num": null,
+        "checksum": "8d38b1d5c366bb8c1cf2d9b16a71dcd2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797987",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.205166",
+      "updated_at": "2026-04-20T13:15:45.205166"
+    },
+    {
+      "id": "f146ee5db11853732208db6be5c9671d",
+      "title": "應用毒理學",
+      "content": "1. **法醫毒理學**： - 中毒案件鉴定 - 毒物检测 - 死亡原因分析 2. **臨床毒理學**： - 中毒诊断 - 解毒治疗 - 中毒急救 3. **環境毒理學**： - 環境污染物毒性 - 生態風險評估 - 環境保護 4. **工業毒理學**： - 職業中毒預防 - 勞動保護 - 安全評價",
+      "summary": "1. **法醫毒理學**： - 中毒案件鉴定 - 毒物检测 - 死因分析 2. **臨床毒理學**： - 中毒诊断 - 解毒治疗 - 中毒急救 3. **環境毒理學**： - 環境污染物毒性 - 生態風險評估 - 環境保護 4. **工業毒理學**： - 職業中毒預防 - 勞動保護 - 安全評價",
+      "data_type": "poison",
+      "keywords": [
+        "應用毒理學",
+        "毒物"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒理学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.205184",
+        "file_size": 3135,
+        "page_num": null,
+        "checksum": "8d38b1d5c366bb8c1cf2d9b16a71dcd2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797991",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.205189",
+      "updated_at": "2026-04-20T13:15:45.205189"
+    },
+    {
+      "id": "c998547be6bceec1b6a41e05498477f2",
+      "title": "劑量-反應關係",
+      "content": "- **闕劑量**：開始出現毒效應的劑量 - **有效劑量**：產生預期效應的劑量 - **半數致死量**：50%實驗動物死亡的劑量 - **絕對致死量**：全部實驗動物死亡的劑量",
+      "summary": "- **闕劑量**：開始出現毒效應的劑量 - **有效劑量**：產生預期效應的劑量 - **半數致死量**：50%實驗動物死亡的劑量 - **絕對致死量**：全部實驗動物死亡的劑量",
+      "data_type": "poison",
+      "keywords": [
+        "反應關係",
+        "劑量"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒理学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.205243",
+        "file_size": 3135,
+        "page_num": null,
+        "checksum": "8d38b1d5c366bb8c1cf2d9b16a71dcd2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797994",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.205247",
+      "updated_at": "2026-04-20T13:15:45.205247"
+    },
+    {
+      "id": "5899732e865f4672c87c0a82e30fb7b3",
+      "title": "胆碱能症状",
+      "content": "1. **副交感神经兴奋**： - 流泪、流涎 - 出汗 - 瞳孔缩小 2. **消化系统**： - 恶心、呕吐 - 腹痛、腹泻 - 胃肠痉挛 3. **呼吸系统**： - 支气管痉挛 - 呼吸困难 - 肺水肿 4. **心血管系统**： - 心动过缓 - 血压下降 - 休克",
+      "summary": "1. **副交感神经兴奋**： - 流泪、流涎 - 出汗 - 瞳孔缩小 2. **消化系统**： - 恶心、呕吐 - 腹痛、腹泻 - 胃肠痉挛 3. **呼吸系统**： - 支气管痉挛 - 呼吸困难 - 肺水肿 4. **心血管系统**： - 心动过缓 - 血压下降 - 休克",
+      "data_type": "poison",
+      "keywords": [
+        "胆碱能症状"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒蕈碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.206760",
+        "file_size": 2611,
+        "page_num": null,
+        "checksum": "fe3a4786dda1f3c2b2cf69c13b8feaa2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.797998",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.206766",
+      "updated_at": "2026-04-20T13:15:45.206766"
+    },
+    {
+      "id": "99da00a528a8ff8de2b04f75bbd511a1",
+      "title": "发现与合成",
+      "content": "**1933年** - 德国化学家Wood和Bettye首次报告合成TETS - 报告了一种透明的、稳定的物质 **1949年** - G.Hecht等人报导了TETS的合成 - 拜耳公司针对TETS提交的专利申请获审通过 - 专利拟将TETS作为灭鼠剂推广 **1959年（中国）** - 任職于中国醫學科學院药物研究所合成室的莫若瑩、秦锡元教授报告了TETS的合成 - 此为TETS首次在中国大陆得到报导 - 汪诚信发表了中国大陆内第一篇介绍TETS的文章 - 对其滅鼠效果表示肯定",
+      "summary": "**1933年** - 德国化学家Wood和Bettye首次报告合成TETS - 报告了一种透明的、稳定的物质 **1949年** - G",
+      "data_type": "poison",
+      "keywords": [
+        "发现与合成"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒鼠强.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.208322",
+        "file_size": 4686,
+        "page_num": null,
+        "checksum": "0471341ff54da68abc7bcff2f7c699b7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798001",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.208327",
+      "updated_at": "2026-04-20T13:15:45.208327"
+    },
+    {
+      "id": "27d93d0047b7322a8e2e884e66502493",
+      "title": "正常GABA功能",
+      "content": "- GABA作用于相应受体 - 使神经细胞膜的氯离子通透性增加 - 产生抑制性突触后电位（IPSP） - 神经细胞的兴奋性相应下降",
+      "summary": "- GABA作用于相应受体 - 使神经细胞膜的氯离子通透性增加 - 产生抑制性突触后电位（IPSP） - 神经细胞的兴奋性相应下降",
+      "data_type": "poison",
+      "keywords": [
+        "正常",
+        "功能"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒鼠强.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.208401",
+        "file_size": 4686,
+        "page_num": null,
+        "checksum": "0471341ff54da68abc7bcff2f7c699b7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798005",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.208405",
+      "updated_at": "2026-04-20T13:15:45.208405"
+    },
+    {
+      "id": "8ea9904398457c7e1c17aa59ea627b96",
+      "title": "发现特效解毒剂",
+      "content": "**1998年（温州医学院附屬第二醫院）** - 醫師应斌宇因误诊而对1例急性TETS中毒者给予二巰基丙磺酸钠（Na-DMPS） - 发现Na-DMPS对TETS中毒具有显著治疗效果 - 若及时给药，Na-DMPS可有效缓解TETS中毒引起的抽搐症状 - 有降低死亡率的可能",
+      "summary": "**1998年（温州医学院附屬第二醫院）** - 醫師应斌宇因误诊而对1例急性TETS中毒者给予二巰基丙磺酸钠（Na-DMPS） - 发现Na-DMPS对TETS中毒具有显著治疗效果 - 若及时给药，Na-DMPS可有效缓解TETS中毒引起的抽搐症状 - 有降低死亡率的可能",
+      "data_type": "poison",
+      "keywords": [
+        "发现特效解毒剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\毒鼠强.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.208459",
+        "file_size": 4686,
+        "page_num": null,
+        "checksum": "0471341ff54da68abc7bcff2f7c699b7"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798008",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.208463",
+      "updated_at": "2026-04-20T13:15:45.208463"
+    },
+    {
+      "id": "c634009e8cfdd60216c6f8eae781eedb",
+      "title": "呼吸道（主要途径）",
+      "content": "1. **工业事故**： - 设备泄漏 - 管道破裂 - 储罐事故 2. **农业使用**： - 化肥施用 - 畜禽养殖 3. **室内环境**： - 清洁剂 - 装修材料",
+      "summary": "1. **工业事故**： - 设备泄漏 - 管道破裂 - 储罐事故 2. **农业使用**： - 化肥施用 - 畜禽养殖 3. **室内环境**： - 清洁剂 - 装修材料",
+      "data_type": "poison",
+      "keywords": [
+        "主要途径",
+        "呼吸道"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氨中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.210114",
+        "file_size": 4938,
+        "page_num": null,
+        "checksum": "1518a5df391c391add2c9d6c06944c6f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798012",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.210118",
+      "updated_at": "2026-04-20T13:15:45.210118"
+    },
+    {
+      "id": "1496f9c708dde06405923297fad046c3",
+      "title": "实验室检查",
+      "content": "1. **血氨测定**：血氨升高 2. **动脉血气**：低氧血症 3. **胸部X线/CT**：肺部炎症、水肿",
+      "summary": "1. **血氨测定**：血氨升高 2. **动脉血气**：低氧血症 3. **胸部X线/CT**：肺部炎症、水肿",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氨中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.210265",
+        "file_size": 4938,
+        "page_num": null,
+        "checksum": "1518a5df391c391add2c9d6c06944c6f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798015",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.210268",
+      "updated_at": "2026-04-20T13:15:45.210269"
+    },
+    {
+      "id": "a389bbf49960cfcabd3befbc14ecb752",
+      "title": "呼吸道损伤治疗",
+      "content": "1. **保持呼吸道通畅**： - 吸氧 - 气管插管（必要时） - 人工通气 2. **肺水肿治疗**： - 糖皮质激素 - 利尿剂 - 呼吸支持 3. **抗感染**： - 预防感染 - 抗生素治疗",
+      "summary": "1. **保持呼吸道通畅**： - 吸氧 - 气管插管（必要时） - 人工通气 2. **肺水肿治疗**： - 糖皮质激素 - 利尿剂 - 呼吸支持 3. **抗感染**： - 预防感染 - 抗生素治疗",
+      "data_type": "poison",
+      "keywords": [
+        "呼吸道损伤治疗"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氨中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.210305",
+        "file_size": 4938,
+        "page_num": null,
+        "checksum": "1518a5df391c391add2c9d6c06944c6f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798019",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.210309",
+      "updated_at": "2026-04-20T13:15:45.210309"
+    },
+    {
+      "id": "5667722b10ef51068f3762619980661d",
+      "title": "眼部损伤治疗",
+      "content": "1. **彻底冲洗**： - 生理盐水 - 持续冲洗 2. **对症治疗**： - 抗生素眼药水 - 糖皮质激素 - 散瞳",
+      "summary": "1. **彻底冲洗**： - 生理盐水 - 持续冲洗 2. **对症治疗**： - 抗生素眼药水 - 糖皮质激素 - 散瞳",
+      "data_type": "poison",
+      "keywords": [
+        "眼部损伤治疗"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氨中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.210324",
+        "file_size": 4938,
+        "page_num": null,
+        "checksum": "1518a5df391c391add2c9d6c06944c6f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798022",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.210327",
+      "updated_at": "2026-04-20T13:15:45.210327"
+    },
+    {
+      "id": "b152cda875392a7507e90c1c02e8f0e8",
+      "title": "皮肤灼伤治疗",
+      "content": "1. **清创**： - 去除坏死组织 - 冲洗创面 2. **抗感染**： - 局部抗生素 - 全身抗感染 3. **植皮**： - 深度灼伤 - 后期整形",
+      "summary": "1. **清创**： - 去除坏死组织 - 冲洗创面 2. **抗感染**： - 局部抗生素 - 全身抗感染 3. **植皮**： - 深度灼伤 - 后期整形",
+      "data_type": "poison",
+      "keywords": [
+        "皮肤灼伤治疗"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氨中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.210343",
+        "file_size": 4938,
+        "page_num": null,
+        "checksum": "1518a5df391c391add2c9d6c06944c6f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798025",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.210346",
+      "updated_at": "2026-04-20T13:15:45.210346"
+    },
+    {
+      "id": "0e4261f784a3b62671cb1ae5ff0f430c",
+      "title": "损伤程度评定",
+      "content": "1. **呼吸系统**： - 肺功能损害 - 后遗症 2. **眼部**： - 视力损害 - 眼球结构破坏 3. **皮肤**： - 灼伤面积 - 瘢痕形成",
+      "summary": "1. **呼吸系统**： - 肺功能损害 - 后遗症 2. **眼部**： - 视力损害 - 眼球结构破坏 3. **皮肤**： - 灼伤面积 - 瘢痕形成",
+      "data_type": "poison",
+      "keywords": [
+        "损伤程度评定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氨中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.210440",
+        "file_size": 4938,
+        "page_num": null,
+        "checksum": "1518a5df391c391add2c9d6c06944c6f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798029",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.210443",
+      "updated_at": "2026-04-20T13:15:45.210443"
+    },
+    {
+      "id": "aae450403ee62c91361008d48259b86e",
+      "title": "实验室检查",
+      "content": "1. **动脉血气**： - 低氧血症 - 酸碱失衡 2. **胸部X线/CT**： - 肺水肿 - 肺炎 - 间质改变",
+      "summary": "1. **动脉血气**： - 低氧血症 - 酸碱失衡 2. **胸部X线/CT**： - 肺水肿 - 肺炎 - 间质改变",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氯气中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.214253",
+        "file_size": 4655,
+        "page_num": null,
+        "checksum": "b59a9880d8881200dc87ff3c57f65420"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798032",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.214257",
+      "updated_at": "2026-04-20T13:15:45.214257"
+    },
+    {
+      "id": "cbaf36d9eaf3cebe7c72e573d4eef809",
+      "title": "损伤程度评定",
+      "content": "1. **呼吸系统**： - 肺功能损害 - 后遗症 2. **眼部**： - 视力损害 - 结构破坏 3. **皮肤**： - 灼伤面积 - 瘢痕形成",
+      "summary": "1. **呼吸系统**： - 肺功能损害 - 后遗症 2. **眼部**： - 视力损害 - 结构破坏 3. **皮肤**： - 灼伤面积 - 瘢痕形成",
+      "data_type": "poison",
+      "keywords": [
+        "损伤程度评定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\氯气中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.214418",
+        "file_size": 4655,
+        "page_num": null,
+        "checksum": "b59a9880d8881200dc87ff3c57f65420"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798036",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.214423",
+      "updated_at": "2026-04-20T13:15:45.214423"
+    },
+    {
+      "id": "9b7d7554e2b44e90e30c94a044464501",
+      "title": "有机汞中毒",
+      "content": "1. **甲基汞中毒**： - 水俣病 - 感觉障碍 - 共济失调 - 视野缩小 - 听力障碍 - 语言障碍 - 智力障碍",
+      "summary": "1. **甲基汞中毒**： - 水俣病 - 感觉障碍 - 共济失调 - 视野缩小 - 听力障碍 - 语言障碍 - 智力障碍",
+      "data_type": "poison",
+      "keywords": [
+        "有机汞中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\汞中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.223824",
+        "file_size": 4418,
+        "page_num": null,
+        "checksum": "4b832b183a3172bcdd294557badf0bbf"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798039",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.223828",
+      "updated_at": "2026-04-20T13:15:45.223828"
+    },
+    {
+      "id": "74ba5bc11e27ec74a4cf7e1d780a62e7",
+      "title": "实验室检查",
+      "content": "1. **汞测定**： - 血汞 - 尿汞 - 发汞 2. **功能检查**： - 肾功能 - 肝功能 - 神经系统检查",
+      "summary": "1. **汞测定**： - 血汞 - 尿汞 - 发汞 2. **功能检查**： - 肾功能 - 肝功能 - 神经系统检查",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\汞中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.223866",
+        "file_size": 4418,
+        "page_num": null,
+        "checksum": "4b832b183a3172bcdd294557badf0bbf"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798043",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.223870",
+      "updated_at": "2026-04-20T13:15:45.223870"
+    },
+    {
+      "id": "c78f643a35cb801431a416990864dc69",
+      "title": "职业病鉴定",
+      "content": "1. **诊断标准**： - 职业接触史 - 临床表现 - 实验室证据 2. **伤残评定**： - 神经系统损害 - 肾功能损害 - 伤残等级",
+      "summary": "1. **诊断标准**： - 职业接触史 - 临床表现 - 实验室证据 2. **伤残评定**： - 神经系统损害 - 肾功能损害 - 伤残等级",
+      "data_type": "poison",
+      "keywords": [
+        "职业病鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\汞中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.223975",
+        "file_size": 4418,
+        "page_num": null,
+        "checksum": "4b832b183a3172bcdd294557badf0bbf"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798046",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.223979",
+      "updated_at": "2026-04-20T13:15:45.223979"
+    },
+    {
+      "id": "5b7801b78e2139be5f5e368fda3bc2a7",
+      "title": "水俣病事件",
+      "content": "- **地点**：日本水俣湾 - **时间**：1950s - **原因**：汞污染水域 - **症状**：甲基汞中毒 - **影响**：世界著名公害病",
+      "summary": "- **地点**：日本水俣湾 - **时间**：1950s - **原因**：汞污染水域 - **症状**：甲基汞中毒 - **影响**：世界著名公害病",
+      "data_type": "poison",
+      "keywords": [
+        "水俣病事件"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\汞中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.223994",
+        "file_size": 4418,
+        "page_num": null,
+        "checksum": "4b832b183a3172bcdd294557badf0bbf"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798049",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.223999",
+      "updated_at": "2026-04-20T13:15:45.223999"
+    },
+    {
+      "id": "278c3e8c2cb155e8c0cd4eb94dcece70",
+      "title": "麻痹性贝毒",
+      "content": "1. **来源**： - 有毒藻类 - 贝类摄食积累 2. **毒素成分**： - 石房蛤毒素 - 神经毒素 3. **中毒症状**： - 口唇麻木 - 吞咽困难 - 呼吸麻痹 4. **治疗**： - 支持治疗 - 呼吸支持",
+      "summary": "1. **来源**： - 有毒藻类 - 贝类摄食积累 2. **毒素成分**： - 石房蛤毒素 - 神经毒素 3. **中毒症状**： - 口唇麻木 - 吞咽困难 - 呼吸麻痹 4. **治疗**： - 支持治疗 - 呼吸支持",
+      "data_type": "poison",
+      "keywords": [
+        "麻痹性贝毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\海洋生物毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.227116",
+        "file_size": 2988,
+        "page_num": null,
+        "checksum": "8cd706cb5ea4eac3db0eff38bbf1e361"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798053",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.227120",
+      "updated_at": "2026-04-20T13:15:45.227120"
+    },
+    {
+      "id": "1352c17dcf93ef8db78294721c22a7f5",
+      "title": "腹泻性贝毒",
+      "content": "1. **毒素成分**： - 软海绵酸 - 腹泻毒素 2. **症状**： - 腹泻 - 恶心呕吐 - 腹痛",
+      "summary": "1. **毒素成分**： - 软海绵酸 - 腹泻毒素 2. **症状**： - 腹泻 - 恶心呕吐 - 腹痛",
+      "data_type": "poison",
+      "keywords": [
+        "腹泻性贝毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\海洋生物毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.227139",
+        "file_size": 2988,
+        "page_num": null,
+        "checksum": "8cd706cb5ea4eac3db0eff38bbf1e361"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798057",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.227143",
+      "updated_at": "2026-04-20T13:15:45.227143"
+    },
+    {
+      "id": "14a0c6fafba1b563a08ae3cda369edc6",
+      "title": "记忆缺失性贝毒",
+      "content": "1. **毒素成分**： - 多莫酸 - 神经毒素 2. **症状**： - 胃肠症状 - 记忆障碍 - 神经症状",
+      "summary": "1. **毒素成分**： - 多莫酸 - 神经毒素 2. **症状**： - 胃肠症状 - 记忆障碍 - 神经症状",
+      "data_type": "poison",
+      "keywords": [
+        "记忆缺失性贝毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\海洋生物毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.227160",
+        "file_size": 2988,
+        "page_num": null,
+        "checksum": "8cd706cb5ea4eac3db0eff38bbf1e361"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798060",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.227163",
+      "updated_at": "2026-04-20T13:15:45.227164"
+    },
+    {
+      "id": "62aad2fc9af5b6380616143eb8bae540",
+      "title": "短裸甲藻毒素",
+      "content": "1. **来源**： - 有毒藻类 2. **症状**： - 呼吸困难 - 神经症状 - 皮疹",
+      "summary": "1. **来源**： - 有毒藻类 2. **症状**： - 呼吸困难 - 神经症状 - 皮疹",
+      "data_type": "poison",
+      "keywords": [
+        "短裸甲藻毒素"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\海洋生物毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.227204",
+        "file_size": 2988,
+        "page_num": null,
+        "checksum": "8cd706cb5ea4eac3db0eff38bbf1e361"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798063",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.227208",
+      "updated_at": "2026-04-20T13:15:45.227208"
+    },
+    {
+      "id": "3d3b443b27a2b1c5c8eeda3465977e29",
+      "title": "产量与消费",
+      "content": "- **2016年产量**：448吨 - **2015年产量**：约66%的鸦片产自阿富汗 - **截至2015年**：有1,700万人使用鸦片制剂，其中最常见的就是海洛因 - **2000-2015年**：不论是在非洲、美洲还是亚洲，全世界总用药人数都在增长",
+      "summary": "- **2016年产量**：448吨 - **2015年产量**：约66%的鸦片产自阿富汗 - **截至2015年**：有1,700万人使用鸦片制剂，其中最常见的就是海洛因 - **2000-2015年**：不论是在非洲、美洲还是亚洲，全世界总用药人数都在增长",
+      "data_type": "poison",
+      "keywords": [
+        "产量与消费"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\海洛因.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.229270",
+        "file_size": 3464,
+        "page_num": null,
+        "checksum": "18ad1499ddcc33349d382f432eb38c22"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798067",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.229274",
+      "updated_at": "2026-04-20T13:15:45.229274"
+    },
+    {
+      "id": "5fc4f70ae9af2f0c2c3cf1284a0bc4ca",
+      "title": "急性杀鼠剂",
+      "content": "1. **毒鼠强**： - 剧毒 - 中枢神经毒 - 禁止使用 2. **磷化锌**： - 胃肠道产生磷化氢 - 剧毒 - 有大蒜味 3. **氟乙酸钠**： - 扰乱糖代谢 - 剧毒 - 禁止使用",
+      "summary": "1. **毒鼠强**： - 剧毒 - 中枢神经毒 - 禁止使用 2. **磷化锌**： - 胃肠道产生磷化氢 - 剧毒 - 有大蒜味 3. **氟乙酸钠**： - 扰乱糖代谢 - 剧毒 - 禁止使用",
+      "data_type": "poison",
+      "keywords": [
+        "急性杀鼠剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\灭鼠剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.230831",
+        "file_size": 3915,
+        "page_num": null,
+        "checksum": "8ed11153892a2bfdc0ca06386b8af9b0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798070",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.230835",
+      "updated_at": "2026-04-20T13:15:45.230835"
+    },
+    {
+      "id": "7310808f23ca43741763d2f75cc29ccc",
+      "title": "抗凝血灭鼠剂",
+      "content": "1. **杀鼠迷**： - **机制**：抑制维生素K环氧化物还原酶 - **症状**：出血倾向 - **潜伏期**：3-7天 2. **溴敌隆**： - **机制**：同杀鼠迷，但更强 - **症状**：严重出血 - **潜伏期**：1-3天",
+      "summary": "1. **杀鼠迷**： - **机制**：抑制维生素K环氧化物还原酶 - **症状**：出血倾向 - **潜伏期**：3-7天 2. **溴敌隆**： - **机制**：同杀鼠迷，但更强 - **症状**：严重出血 - **潜伏期**：1-3天",
+      "data_type": "poison",
+      "keywords": [
+        "抗凝血灭鼠剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\灭鼠剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.230856",
+        "file_size": 3915,
+        "page_num": null,
+        "checksum": "8ed11153892a2bfdc0ca06386b8af9b0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798074",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.230860",
+      "updated_at": "2026-04-20T13:15:45.230860"
+    },
+    {
+      "id": "956bcc20ecf8d6295eed394e9561771f",
+      "title": "禁用灭鼠剂",
+      "content": "1. **毒鼠强**： - **机制**：中枢神经系统损害 - **症状**：抽搐、惊厥、昏迷 - **特点**：剧毒、无特效解毒剂 2. **氟乙酸钠**： - **机制**：抑制柠檬酸循环 - **症状**：抽搐、心律失常、昏迷 - **特效解毒剂**：乙酰胺",
+      "summary": "1. **毒鼠强**： - **机制**：中枢神经系统损害 - **症状**：抽搐、惊厥、昏迷 - **特点**：剧毒、无特效解毒剂 2. **氟乙酸钠**： - **机制**：抑制柠檬酸循环 - **症状**：抽搐、心律失常、昏迷 - **特效解毒剂**：乙酰胺",
+      "data_type": "poison",
+      "keywords": [
+        "禁用灭鼠剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\灭鼠剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.230877",
+        "file_size": 3915,
+        "page_num": null,
+        "checksum": "8ed11153892a2bfdc0ca06386b8af9b0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798077",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.230880",
+      "updated_at": "2026-04-20T13:15:45.230880"
+    },
+    {
+      "id": "b0502d32251cd8b6fdb56aba8013fc6d",
+      "title": "急性杀鼠剂",
+      "content": "1. **毒鼠强**： - 抽搐 - 惊厥 - 昏迷 - 呼吸衰竭 2. **磷化锌**： - 恶心呕吐 - 腹痛腹泻 - 大蒜味 - 呼吸困难",
+      "summary": "1. **毒鼠强**： - 抽搐 - 惊厥 - 昏迷 - 呼吸衰竭 2. **磷化锌**： - 恶心呕吐 - 腹痛腹泻 - 大蒜味 - 呼吸困难",
+      "data_type": "poison",
+      "keywords": [
+        "急性杀鼠剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\灭鼠剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.230918",
+        "file_size": 3915,
+        "page_num": null,
+        "checksum": "8ed11153892a2bfdc0ca06386b8af9b0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798081",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.230921",
+      "updated_at": "2026-04-20T13:15:45.230922"
+    },
+    {
+      "id": "33977a3c752f5f114d1f11f4e74fab3e",
+      "title": "实验室检查",
+      "content": "1. **凝血功能**： - PT延长 - APTT延长 2. **毒物检测**： - 血液检测 - 尿液检测 - 胃内容物",
+      "summary": "1. **凝血功能**： - PT延长 - APTT延长 2. **毒物检测**： - 血液检测 - 尿液检测 - 胃内容物",
+      "data_type": "poison",
+      "keywords": [
+        "毒物",
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\灭鼠剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.230974",
+        "file_size": 3915,
+        "page_num": null,
+        "checksum": "8ed11153892a2bfdc0ca06386b8af9b0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798084",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.230977",
+      "updated_at": "2026-04-20T13:15:45.230977"
+    },
+    {
+      "id": "c707480aea03f6918c71776595414c5e",
+      "title": "自杀vs他杀",
+      "content": "1. **现场勘查**： - 灭鼠剂容器 - 遗书 - 现场痕迹 2. **毒物分析**： - 胃内容物 - 血液浓度",
+      "summary": "1. **现场勘查**： - 灭鼠剂容器 - 遗书 - 现场痕迹 2. **毒物分析**： - 胃内容物 - 血液浓度",
+      "data_type": "poison",
+      "keywords": [
+        "他杀",
+        "毒物",
+        "自杀"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\灭鼠剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.231112",
+        "file_size": 3915,
+        "page_num": null,
+        "checksum": "8ed11153892a2bfdc0ca06386b8af9b0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798088",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.231116",
+      "updated_at": "2026-04-20T13:15:45.231116"
+    },
+    {
+      "id": "dfb9c062966b32f646a4fabc470aaf01",
+      "title": "吸收与分布",
+      "content": "**生物利用度** - 口服：20至45% - 鼻内：53% - 经皮：68% **血脑屏障** - 吸入后平均只需7秒即可到达脑部 - 快速通过血脑屏障 **血浆蛋白结合率** - <5% **半衰期** - 1-2小时 - 活性代谢产物为20小时",
+      "summary": "**生物利用度** - 口服：20至45% - 鼻内：53% - 经皮：68% **血脑屏障** - 吸入后平均只需7秒即可到达脑部 - 快速通过血脑屏障 **血浆蛋白结合率** - <5% **半衰期** - 1-2小时 - 活性代谢产物为20小时",
+      "data_type": "poison",
+      "keywords": [
+        "吸收与分布"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.232872",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798091",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.232876",
+      "updated_at": "2026-04-20T13:15:45.232876"
+    },
+    {
+      "id": "633b6a8db237f665053463dc1145072d",
+      "title": "代谢与排泄",
+      "content": "**代谢器官** - 肝脏（主要） - 代谢酶：细胞色素P450（CYP2A6、CYP2B6） **代谢产物** - 可替宁（主要） - 可在血液中存留48小时 **排泄途径** - 尿液（10-20%牙龈，取决于pH） - 30%（吸入） - 10-30%（鼻内）",
+      "summary": "**代谢器官** - 肝脏（主要） - 代谢酶：细胞色素P450（CYP2A6、CYP2B6） **代谢产物** - 可替宁（主要） - 可在血液中存留48小时 **排泄途径** - 尿液（10-20%牙龈，取决于pH） - 30%（吸入） - 10-30%（鼻内）",
+      "data_type": "poison",
+      "keywords": [
+        "代谢与排泄"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.232896",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798095",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.232900",
+      "updated_at": "2026-04-20T13:15:45.232900"
+    },
+    {
+      "id": "2f053060a6ca06287f966728bd0c28ba",
+      "title": "对中枢神经系统",
+      "content": "**多巴胺系统** - 脑中奖励中心神经元分泌多巴胺增加 - 产生幸福感和放松感 - 最后可能会因吸食而有成瘾现象 **受体结合特点** - 与烟碱型乙酰胆碱受体结合强度比乙酰胆碱更好 - 半减期长达2小时（乙酰胆碱仅1分钟） - 吸烟者神经细胞上的受体数量比一般人多",
+      "summary": "**多巴胺系统** - 脑中奖励中心神经元分泌多巴胺增加 - 产生幸福感和放松感 - 最后可能会因吸食而有成瘾现象 **受体结合特点** - 与烟碱型乙酰胆碱受体结合强度比乙酰胆碱更好 - 半减期长达2小时（乙酰胆碱仅1分钟） - 吸烟者神经细胞上的受体数量比一般人多",
+      "data_type": "poison",
+      "keywords": [
+        "对中枢神经系统"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233209",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798099",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233238",
+      "updated_at": "2026-04-20T13:15:45.233239"
+    },
+    {
+      "id": "53a384c84840cbfe24bdb0d36deecc75",
+      "title": "副肾髓质作用",
+      "content": "**生理反应** - 血液中肾上腺素含量增加 - 心跳加快 - 血压升高 - 呼吸加快 - 高血糖情形",
+      "summary": "**生理反应** - 血液中肾上腺素含量增加 - 心跳加快 - 血压升高 - 呼吸加快 - 高血糖情形",
+      "data_type": "poison",
+      "keywords": [
+        "副肾髓质作用"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233329",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798102",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233334",
+      "updated_at": "2026-04-20T13:15:45.233334"
+    },
+    {
+      "id": "0fa6446e6c79a7ce18ad4e5e06cd7d8a",
+      "title": "对循环系统",
+      "content": "**血管影响** - 四肢末梢血管收缩 - 对整个动脉有非常强大的影响 - 使血管收缩，心脏将血液打进动脉的难度变高 **凝血影响** - 提高罹患血栓的风险 - 血浆纤维蛋白量升高 - 凝血因子13L高 **生殖系统** - 对生殖腺（睾丸与卵巢）及性荷尔蒙机能造成衰弱倾向 - 影响阴茎海绵体充血与勃起",
+      "summary": "**血管影响** - 四肢末梢血管收缩 - 对整个动脉有非常强大的影响 - 使血管收缩，心脏将血液打进动脉的难度变高 **凝血影响** - 提高罹患血栓的风险 - 血浆纤维蛋白量升高 - 凝血因子13升高 **生殖系统** - 对生殖腺（睾丸与卵巢）及性荷尔蒙机能造成衰弱倾向 - 影响阴茎海绵体充血与勃起",
+      "data_type": "poison",
+      "keywords": [
+        "对循环系统"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233355",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798105",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233359",
+      "updated_at": "2026-04-20T13:15:45.233359"
+    },
+    {
+      "id": "650cc31ba6adf3b0632c1d1628474be4",
+      "title": "青少年影响",
+      "content": "- 暴露于尼古丁环境的幼鼠 - 多巴胺系统发育受阻 - 成年后有忧郁倾向 - 增加青少年药物滥用风险",
+      "summary": "- 暴露于尼古丁环境的幼鼠 - 多巴胺系统发育受阻 - 成年后有忧郁倾向 - 增加青少年药物滥用风险",
+      "data_type": "poison",
+      "keywords": [
+        "青少年影响"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233419",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798109",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233423",
+      "updated_at": "2026-04-20T13:15:45.233423"
+    },
+    {
+      "id": "756ce5214631c13e4270f3512807269c",
+      "title": "尼古丁替代疗法",
+      "content": "**治疗目的** - 治疗尼古丁依赖 - 减少因吸菸造成的健康问题 **给药型式** - 口嚼式 - 贴片 - 含片 - 香菸替代品 - 鼻腔喷霧剂",
+      "summary": "**治疗目的** - 治疗尼古丁依赖 - 减少因吸菸造成的健康问题 **给药型式** - 口嚼式 - 贴片 - 含片 - 香菸替代品 - 鼻腔喷霧剂",
+      "data_type": "poison",
+      "keywords": [
+        "尼古丁替代疗法"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233450",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798112",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233454",
+      "updated_at": "2026-04-20T13:15:45.233454"
+    },
+    {
+      "id": "1675949bce20d612628b7f5990b334ff",
+      "title": "\"吸烟者悖论\"",
+      "content": "少数情形中，吸菸被用作少数疾病的治疗方式： - 冠状动脉再形成术后，吸烟者血管再暢通性治疗频率较低 - 一定吸烟量的人，较少罹患溃疡性大肠炎 - 可能干扰卡波西氏肉瘤生成 - 与BRCA基因乳癌女性罹患相关 - 可能影响子癲癇症和哮喘",
+      "summary": "少数情形中，吸菸被用作少数疾病的治疗方式： - 冠状动脉再形成术后，吸烟者血管再暢通性治疗频率较低 - 一定吸烟量的人，较少罹患溃疡性大肠炎 - 可能干扰卡波西氏肉瘤生成 - 与BRCA基因乳癌女性罹患相关 - 可能影响子癲癇症和哮喘",
+      "data_type": "poison",
+      "keywords": [
+        "吸烟者悖论"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233480",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798116",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233484",
+      "updated_at": "2026-04-20T13:15:45.233485"
+    },
+    {
+      "id": "cc87b6607910af7b2a1f74cb9edc70c9",
+      "title": "博卡尔梅公爵案（1850年）",
+      "content": "- Hippolyte Visart de Bocarmé利用尼古丁毒杀姐夫古斯塔夫·弗格尼 - 让·赛尔维·斯塔斯协助侦破 - 早期毒理学经典案例",
+      "summary": "- Hippolyte Visart de Bocarmé利用尼古丁毒杀姐夫古斯塔夫·弗格尼 - 让·赛尔维·斯塔斯协助侦破 - 早期毒理学经典案例",
+      "data_type": "poison",
+      "keywords": [
+        "博卡尔梅公爵案"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233509",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798119",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233513",
+      "updated_at": "2026-04-20T13:15:45.233513"
+    },
+    {
+      "id": "32d282e8d45674b09ad829a11123d6ac",
+      "title": "法律規範状态",
+      "content": "- 澳大利亚：未列管、合法 - 加拿大：未列管、合法 - 中国：甲类非处方药或处方药 - 欧洲：未列管、合法 - 英国：未列管、合法 - 美国：未列管、合法 - 联合国：未列管、合法",
+      "summary": "- 澳大利亚：未列管、合法 - 加拿大：未列管、合法 - 中国：甲类非处方药或处方药 - 欧洲：未列管、合法 - 英国：未列管、合法 - 美国：未列管、合法 - 联合国：未列管、合法",
+      "data_type": "poison",
+      "keywords": [
+        "法律規範状态"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\烟碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.233844",
+        "file_size": 7286,
+        "page_num": null,
+        "checksum": "ce7ae7404c3d9ad793515ac7df504b21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798123",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.233852",
+      "updated_at": "2026-04-20T13:15:45.233853"
+    },
+    {
+      "id": "bad06e19942bf8ef81e8916deb7b7d03",
+      "title": "按生物制剂",
+      "content": "1. **细菌类**： - 炭疽杆菌 - 鼠疫杆菌 - 布鲁氏菌 2. **病毒类**： - 天花病毒 - 埃博拉病毒 - 汉坦病毒 3. **立克次体**： - 斑疹伤寒 4. **毒素类**： - 肉毒杆菌毒素 - 蓖麻毒素 5. **真菌类**： - 球孢子菌",
+      "summary": "1. **细菌类**： - 炭疽杆菌 - 鼠疫杆菌 - 布鲁氏菌 2. **病毒类**： - 天花病毒 - 埃博拉病毒 - 汉坦病毒 3. **立克次体**： - 斑疹伤寒 4. **毒素类**： - 肉毒杆菌毒素 - 蓖麻毒素 5. **真菌类**： - 球孢子菌",
+      "data_type": "poison",
+      "keywords": [
+        "按生物制剂"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\生物武器.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.235779",
+        "file_size": 3350,
+        "page_num": null,
+        "checksum": "e0617f862a405525dab3172509ba8d34"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798127",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.235783",
+      "updated_at": "2026-04-20T13:15:45.235784"
+    },
+    {
+      "id": "619fc6eee7e49018daa9065e9aab6e02",
+      "title": "微生物毒素",
+      "content": "1. **细菌毒素**： - 肉毒杆菌毒素 - 白喉毒素 - 破伤风毒素 2. **真菌毒素**： - 黄曲霉毒素 - 赭曲霉毒素 3. **藻类毒素**： - 微囊藻毒素 - 短裸甲藻毒素",
+      "summary": "1. **细菌毒素**： - 肉毒杆菌毒素 - 白喉毒素 - 破伤风毒素 2. **真菌毒素**： - 黄曲霉毒素 - 赭曲霉毒素 3. **藻类毒素**： - 微囊藻毒素 - 短裸甲藻毒素",
+      "data_type": "poison",
+      "keywords": [
+        "微生物毒素"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\生物毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.237678",
+        "file_size": 3328,
+        "page_num": null,
+        "checksum": "7d4070c21a9e23dc3e68418658ee1b44"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798130",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.237681",
+      "updated_at": "2026-04-20T13:15:45.237682"
+    },
+    {
+      "id": "1be602cafdf706e3e129e66f9a188f2e",
+      "title": "实验室检查",
+      "content": "1. **甲醇测定**： - 血甲醇 - 尿甲醇 - 浓度测定 2. **甲酸测定**： - 血甲酸 - 尿甲酸 - 浓度升高 3. **动脉血气**： - pH降低 - HCO3-降低 - 代谢性酸中毒 4. **眼科检查**： - 视力 - 视野 - 视网膜",
+      "summary": "1. **甲醇测定**： - 血甲醇 - 尿甲醇 - 浓度测定 2. **甲酸测定**： - 血甲酸 - 尿甲酸 - 浓度升高 3. **动脉血气**： - pH降低 - HCO3-降低 - 代谢性酸中毒 4. **眼科检查**： - 视力 - 视野 - 视网膜",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\甲醇中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.239626",
+        "file_size": 4126,
+        "page_num": null,
+        "checksum": "b934206c3b6174598c82ef09ecbf7399"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798133",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.239630",
+      "updated_at": "2026-04-20T13:15:45.239630"
+    },
+    {
+      "id": "b317051c9cf5beb7b83d819f10c365a1",
+      "title": "实验室检查",
+      "content": "1. **血常规**： - 白细胞减少 - 血小板减少 - 贫血 2. **肺功能**： - 肺活量降低 - 弥散功能降低 3. **甲醛检测**： - 血甲醛 - 尿甲醛 - 环境检测",
+      "summary": "1. **血常规**： - 白细胞减少 - 血小板减少 - 贫血 2. **肺功能**： - 肺活量降低 - 弥散功能降低 3. **甲醛检测**： - 血甲醛 - 尿甲醛 - 环境检测",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\甲醛中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.241702",
+        "file_size": 3722,
+        "page_num": null,
+        "checksum": "b65f5a6730288c1d4b06638f19112398"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798137",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.241706",
+      "updated_at": "2026-04-20T13:15:45.241706"
+    },
+    {
+      "id": "c78f643a35cb801431a416990864dc69",
+      "title": "职业病鉴定",
+      "content": "1. **诊断标准**： - 职业接触史 - 临床表现 - 实验室证据 2. **伤残评定**： - 呼吸系统损害 - 皮肤损害 - 肿瘤风险",
+      "summary": "1. **诊断标准**： - 职业接触史 - 临床表现 - 实验室证据 2. **伤残评定**： - 呼吸系统损害 - 皮肤损害 - 肿瘤风险",
+      "data_type": "poison",
+      "keywords": [
+        "职业病鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\甲醛中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.241831",
+        "file_size": 3722,
+        "page_num": null,
+        "checksum": "b65f5a6730288c1d4b06638f19112398"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798140",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.241834",
+      "updated_at": "2026-04-20T13:15:45.241834"
+    },
+    {
+      "id": "814fc1004d6a1a6a8586a0cbc04d4697",
+      "title": "化学合成史",
+      "content": "**分子结构研究** - 早期研究人员称为\"就其分子大小而言，它是已知的最复杂的有机物质\"（罗伯特·鲁宾逊爵士） **全合成成就** - **1954年**：伍德沃德研究小组首次报导番木鳖碱的全合成 - 1954年报告非常简短（3页） - **1963年**：发表42页详细报告 - 被认为是有机合成领域的经典 **后续发展** - 因分子复杂性对合成有机战略和战术提出挑战 - 多年来一直受到广泛关注 - 自首次成功以来，已有十几个课题组独立完成定向合成和立體调控制备",
+      "summary": "**分子结构研究** - 早期研究人员称为\"就其分子大小而言，它是已知的最复杂的有机物质\"（罗伯特·鲁宾逊爵士） **全合成成就** - **1954年**：伍德沃德研究小组首次报导番木鳖碱的全合成 - 1954年报告非常简短（3页） - **1963年**：发表42页详细报告 - 被认为是有机合成领域的经典 **后续发展** - 因分子复杂性对合成有机战略和战术提出挑战 - 多年来一直受到广泛关...",
+      "data_type": "poison",
+      "keywords": [
+        "化学合成史"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\番木鳖碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.245826",
+        "file_size": 5016,
+        "page_num": null,
+        "checksum": "502158885161a7fa4aa6b68f60833cd4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798144",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.245838",
+      "updated_at": "2026-04-20T13:15:45.245838"
+    },
+    {
+      "id": "1b630610b3caa9fe58bca704343726f7",
+      "title": "甘氨酸受体拮抗",
+      "content": "- 甘氨酸是抑制性神经递质 - 番木鳖碱阻断甘氨酸作用 - 导致神经系统过度兴奋 - 引发持续性强直性痉挛",
+      "summary": "- 甘氨酸是抑制性神经递质 - 番木鳖碱阻断甘氨酸作用 - 导致神经系统过度兴奋 - 引发持续性强直性痉挛",
+      "data_type": "poison",
+      "keywords": [
+        "甘氨酸受体拮抗"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\番木鳖碱.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.245934",
+        "file_size": 5016,
+        "page_num": null,
+        "checksum": "502158885161a7fa4aa6b68f60833cd4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798147",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.245938",
+      "updated_at": "2026-04-20T13:15:45.245938"
+    },
+    {
+      "id": "aa70e26cec3f532989f270fd4acf4d3d",
+      "title": "早期症状（1-3天）",
+      "content": "1. **消化道症状**： - 口咽灼痛 - 恶心呕吐 - 腹痛腹泻 2. **呼吸道症状**： - 咳嗽 - 呼吸困难",
+      "summary": "1. **消化道症状**： - 口咽灼痛 - 恶心呕吐 - 腹痛腹泻 2. **呼吸道症状**： - 咳嗽 - 呼吸困难",
+      "data_type": "poison",
+      "keywords": [
+        "早期症状"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\百草枯中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.248019",
+        "file_size": 3184,
+        "page_num": null,
+        "checksum": "66f512a5f2e8281ec1ff80c699063585"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798151",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.248025",
+      "updated_at": "2026-04-20T13:15:45.248025"
+    },
+    {
+      "id": "5ee4b4f9f26c43f67cfa39b08be730ac",
+      "title": "进展期（3-14天）",
+      "content": "1. **肺损害**： - 呼吸困难加重 - 低氧血症 - 呼吸衰竭 2. **多器官功能衰竭**： - 肝肾功能衰竭 - 循环衰竭",
+      "summary": "1. **肺损害**： - 呼吸困难加重 - 低氧血症 - 呼吸衰竭 2. **多器官功能衰竭**： - 肝肾功能衰竭 - 循环衰竭",
+      "data_type": "poison",
+      "keywords": [
+        "进展期"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\百草枯中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.248042",
+        "file_size": 3184,
+        "page_num": null,
+        "checksum": "66f512a5f2e8281ec1ff80c699063585"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798154",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.248048",
+      "updated_at": "2026-04-20T13:15:45.248048"
+    },
+    {
+      "id": "78cd22f4d5ba358a7ae29980b8611414",
+      "title": "与非金属反应",
+      "content": "- 与硫反应：2 As + 3 S → As₂S₃ - 与氯气反应：2 As + 3 Cl₂ → 2 AsCl₃ - 与氟反应：2 As + 5 F₂ → 2 AsF₅",
+      "summary": "- 与硫反应：2 As + 3 S → As₂S₃ - 与氯气反应：2 As + 3 Cl₂ → 2 AsCl₃ - 与氟反应：2 As + 5 F₂ → 2 AsF₅",
+      "data_type": "poison",
+      "keywords": [
+        "与非金属反应"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\砷.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.249936",
+        "file_size": 4121,
+        "page_num": null,
+        "checksum": "c6059c777413aeeb857f2c09c6054f5a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798158",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.249940",
+      "updated_at": "2026-04-20T13:15:45.249940"
+    },
+    {
+      "id": "3742544332e7a4195849e3d953471962",
+      "title": "半导体工业",
+      "content": "- 砷化镓（GaAs） - 砷化铟（InAs） - 砷化铝（AlAs） - 用于制造芯片、LED、太阳能电池",
+      "summary": "- 砷化镓（GaAs） - 砷化铟（InAs） - 砷化铝（AlAs） - 用于制造芯片、LED、太阳能电池",
+      "data_type": "poison",
+      "keywords": [
+        "半导体工业"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\砷.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.250114",
+        "file_size": 4121,
+        "page_num": null,
+        "checksum": "c6059c777413aeeb857f2c09c6054f5a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798161",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.250118",
+      "updated_at": "2026-04-20T13:15:45.250119"
+    },
+    {
+      "id": "d0d461a506fafb303f43326f9933c719",
+      "title": "急性砷中毒",
+      "content": "若於短時間產生砷中毒現象，其症狀可能包含： - 頭痛、暈眩、嘔吐 - 腹痛、腦病變 - 帶血液的水狀腹瀉",
+      "summary": "若於短時間產生砷中毒現象，其症狀可能包含： - 頭痛、暈眩、嘔吐 - 腹痛、腦病變 - 帶血液的水狀腹瀉",
+      "data_type": "poison",
+      "keywords": [
+        "急性砷中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\砷中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.251696",
+        "file_size": 1697,
+        "page_num": null,
+        "checksum": "6ec2c55b86916984234df3579790f617"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798164",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.251699",
+      "updated_at": "2026-04-20T13:15:45.251700"
+    },
+    {
+      "id": "cd56784fd80e6da82b9b09824f77c0b5",
+      "title": "长期砷中毒",
+      "content": "長期接觸會導致： - 皮膚增厚 - 足部角化症 - 黑色素沉澱 - 腹痛、腹瀉 - 心血管疾病 - 周邊神經病變 - 癌症",
+      "summary": "長期接觸會導致： - 皮膚增厚 - 足部角化症 - 黑色素沉澱 - 腹痛、腹瀉 - 心血管疾病 - 周邊神經病變 - 癌症",
+      "data_type": "poison",
+      "keywords": [
+        "长期砷中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\砷中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.251717",
+        "file_size": 1697,
+        "page_num": null,
+        "checksum": "6ec2c55b86916984234df3579790f617"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798168",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.251720",
+      "updated_at": "2026-04-20T13:15:45.251721"
+    },
+    {
+      "id": "9477d68dc578fa98b91fde68ea7b8d5d",
+      "title": "食入性中毒",
+      "content": "1. **消化道症状**： - 恶心、呕吐 - 腹痛、腹泻 2. **神经系统症状**： - 视力模糊 - 眼睑下垂 - 吞咽困难 - 呼吸肌麻痹",
+      "summary": "1. **消化道症状**： - 恶心、呕吐 - 腹痛、腹泻 2. **神经系统症状**： - 视力模糊 - 眼睑下垂 - 吞咽困难 - 呼吸肌麻痹",
+      "data_type": "poison",
+      "keywords": [
+        "食入性中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\肉毒杆菌毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.254772",
+        "file_size": 2289,
+        "page_num": null,
+        "checksum": "e7d88534d43899ac35a144d489602505"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798171",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.254775",
+      "updated_at": "2026-04-20T13:15:45.254775"
+    },
+    {
+      "id": "96348201683081fcc00bd2941469f896",
+      "title": "苯二氮卓类",
+      "content": "1. **常见药物**： - 地西泮（安定） - 阿普唑仑 - 氯硝西泮 2. **中毒症状**： - 嗜睡 - 意识障碍 - 呼吸抑制 - 低血压 3. **致死性**： - 相对较低 - 多为合并用药",
+      "summary": "1. **常见药物**： - 地西泮（安定） - 阿普唑仑 - 氯硝西泮 2. **中毒症状**： - 嗜睡 - 意识障碍 - 呼吸抑制 - 低血压 3. **致死性**： - 相对较低 - 多为合并用药",
+      "data_type": "poison",
+      "keywords": [
+        "苯二氮卓类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\药物中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.256608",
+        "file_size": 3567,
+        "page_num": null,
+        "checksum": "ca8046eca41cc861e35a414dca6dd2b6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798175",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.256612",
+      "updated_at": "2026-04-20T13:15:45.256612"
+    },
+    {
+      "id": "d1c53a8d42c6f1fdb5751b70b2d786eb",
+      "title": "三环类抗抑郁药",
+      "content": "1. **常见药物**： - 阿米替林 - 多塞平 - 丙咪嗪 2. **中毒症状**： - 抗胆碱能症状 - 心律失常 - 抽搐 - 昏迷 3. **心脏毒性**： - 严重并发症 - 可致命",
+      "summary": "1. **常见药物**： - 阿米替林 - 多塞平 - 丙咪嗪 2. **中毒症状**： - 抗胆碱能症状 - 心律失常 - 抽搐 - 昏迷 3. **心脏毒性**： - 严重并发症 - 可致命",
+      "data_type": "poison",
+      "keywords": [
+        "三环类抗抑郁药"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\药物中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.256655",
+        "file_size": 3567,
+        "page_num": null,
+        "checksum": "ca8046eca41cc861e35a414dca6dd2b6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798178",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.256658",
+      "updated_at": "2026-04-20T13:15:45.256659"
+    },
+    {
+      "id": "a8b37204e9a155d93e5eaf5ab4d64db0",
+      "title": "抗精神病药类",
+      "content": "1. **常见药物**： - 氯丙嗪 - 氟哌啶醇 - 奥氮平 2. **中毒症状**： - 意识障碍 - 锥体外系症状 - 心律失常",
+      "summary": "1. **常见药物**： - 氯丙嗪 - 氟哌啶醇 - 奥氮平 2. **中毒症状**： - 意识障碍 - 锥体外系症状 - 心律失常",
+      "data_type": "poison",
+      "keywords": [
+        "抗精神病药类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\药物中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.256674",
+        "file_size": 3567,
+        "page_num": null,
+        "checksum": "ca8046eca41cc861e35a414dca6dd2b6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798182",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.256678",
+      "updated_at": "2026-04-20T13:15:45.256678"
+    },
+    {
+      "id": "fc5887a4ad4b8b08653feb6b6a952664",
+      "title": "药理作用放大",
+      "content": "1. **剂量依赖性**： - 超量使用 - 毒性反应 2. **受体过度激活/抑制**： - 生理功能紊乱",
+      "summary": "1. **剂量依赖性**： - 超量使用 - 毒性反应 2. **受体过度激活/抑制**： - 生理功能紊乱",
+      "data_type": "poison",
+      "keywords": [
+        "药理作用放大"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\药物中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.256718",
+        "file_size": 3567,
+        "page_num": null,
+        "checksum": "ca8046eca41cc861e35a414dca6dd2b6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798185",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.256723",
+      "updated_at": "2026-04-20T13:15:45.256723"
+    },
+    {
+      "id": "d44bde0de0c8e39eb9eef5f6ad37e742",
+      "title": "死亡性质判断",
+      "content": "1. **自杀中毒**： - 常见手段 - 空瓶 - 遗书 2. **意外中毒**： - 误服 - 剂量错误 - 药物相互作用 3. **他杀中毒**： - 投毒 - 胁迫服药",
+      "summary": "1. **自杀中毒**： - 常见手段 - 空瓶 - 遗书 2. **意外中毒**： - 误服 - 剂量错误 - 药物相互作用 3. **他杀中毒**： - 投毒 - 胁迫服药",
+      "data_type": "poison",
+      "keywords": [
+        "死亡性质判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\药物中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.256782",
+        "file_size": 3567,
+        "page_num": null,
+        "checksum": "ca8046eca41cc861e35a414dca6dd2b6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798188",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.256785",
+      "updated_at": "2026-04-20T13:15:45.256785"
+    },
+    {
+      "id": "2eba756dd54e97da0279f2b1067e6fe8",
+      "title": "环肽类毒素",
+      "content": "1. **特征**： - 耐热 - 烹调不能破坏 2. **作用**： - 肝损害 - 肾损害",
+      "summary": "1. **特征**： - 耐热 - 烹调不能破坏 2. **作用**： - 肝损害 - 肾损害",
+      "data_type": "poison",
+      "keywords": [
+        "环肽类毒素"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蘑菇中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.259931",
+        "file_size": 3385,
+        "page_num": null,
+        "checksum": "a179d8f367a43c4a803b3b84fd542437"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798192",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.259937",
+      "updated_at": "2026-04-20T13:15:45.259937"
+    },
+    {
+      "id": "9fcbf7f1890833e43e037ebdfa2e903a",
+      "title": "幻觉性毒素",
+      "content": "1. **裸盖菇素**： - 致幻作用 - 精神症状 2. **光盖伞素**： - 类似作用",
+      "summary": "1. **裸盖菇素**： - 致幻作用 - 精神症状 2. **光盖伞素**： - 类似作用",
+      "data_type": "poison",
+      "keywords": [
+        "幻觉性毒素"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蘑菇中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.259975",
+        "file_size": 3385,
+        "page_num": null,
+        "checksum": "a179d8f367a43c4a803b3b84fd542437"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798195",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.259979",
+      "updated_at": "2026-04-20T13:15:45.259979"
+    },
+    {
+      "id": "15c7781188ef2881274cfadf9f2cb0b3",
+      "title": "神经精神型",
+      "content": "1. **症状**： - 幻觉 - 谵妄 - 兴奋或抑制 2. **恢复**： - 一般较好 - 支持治疗",
+      "summary": "1. **症状**： - 幻觉 - 谵妄 - 兴奋或抑制 2. **恢复**： - 一般较好 - 支持治疗",
+      "data_type": "poison",
+      "keywords": [
+        "神经精神型"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蘑菇中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.260033",
+        "file_size": 3385,
+        "page_num": null,
+        "checksum": "a179d8f367a43c4a803b3b84fd542437"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798200",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.260037",
+      "updated_at": "2026-04-20T13:15:45.260037"
+    },
+    {
+      "id": "dba9195fd706c12b44634b5f5b1d1d64",
+      "title": "肝肾损害型",
+      "content": "1. **最严重**： - 鹅膏肽类 - 死亡率高 2. **临床分期**： - 潜伏期 - 胃肠期 - 假愈期 - 肝肾损害期 3. **治疗困难**： - 无特效解毒剂 - 支持治疗为主",
+      "summary": "1. **最严重**： - 鹅膏肽类 - 死亡率高 2. **临床分期**： - 潜伏期 - 胃肠期 - 假愈期 - 肝肾损害期 3. **治疗困难**： - 无特效解毒剂 - 支持治疗为主",
+      "data_type": "poison",
+      "keywords": [
+        "肝肾损害型"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蘑菇中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.260076",
+        "file_size": 3385,
+        "page_num": null,
+        "checksum": "a179d8f367a43c4a803b3b84fd542437"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798205",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.260079",
+      "updated_at": "2026-04-20T13:15:45.260079"
+    },
+    {
+      "id": "a3d044c67537128e46bfa034f40b0d44",
+      "title": "神经中毒机制",
+      "content": "1. **阻断神经传导**： - 乙酰胆碱受体阻断 - 神经肌肉接头阻滞 2. **影响神经递质**： - 抑制释放 - 影响传递",
+      "summary": "1. **阻断神经传导**： - 乙酰胆碱受体阻断 - 神经肌肉接头阻滞 2. **影响神经递质**： - 抑制释放 - 影响传递",
+      "data_type": "poison",
+      "keywords": [
+        "神经中毒机制"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蛇毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.261754",
+        "file_size": 2946,
+        "page_num": null,
+        "checksum": "913301eefc77534b31ba1a2b4a9156a3"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798208",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.261758",
+      "updated_at": "2026-04-20T13:15:45.261758"
+    },
+    {
+      "id": "14ba6b5840b5d18a58d0540f55ca82e5",
+      "title": "血液中毒机制",
+      "content": "1. **影响凝血**： - 抗凝作用 - 溶血作用 - 血管损伤 2. **出血倾向**： - 凝血障碍 - 血小板减少",
+      "summary": "1. **影响凝血**： - 抗凝作用 - 溶血作用 - 血管损伤 2. **出血倾向**： - 凝血障碍 - 血小板减少",
+      "data_type": "poison",
+      "keywords": [
+        "血液中毒机制"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蛇毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.261775",
+        "file_size": 2946,
+        "page_num": null,
+        "checksum": "913301eefc77534b31ba1a2b4a9156a3"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798211",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.261778",
+      "updated_at": "2026-04-20T13:15:45.261779"
+    },
+    {
+      "id": "89275f38b808208e868598e7ddfe4b3e",
+      "title": "神经毒素机制",
+      "content": "1. **突触前作用**： - 促进乙酰胆碱释放 - 神经肌肉接头过度兴奋 - 随后抑制 2. **离子通道**： - 影响钠通道 - 影响钙通道",
+      "summary": "1. **突触前作用**： - 促进乙酰胆碱释放 - 神经肌肉接头过度兴奋 - 随后抑制 2. **离子通道**： - 影响钠通道 - 影响钙通道",
+      "data_type": "poison",
+      "keywords": [
+        "神经毒素机制"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蜘蛛毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.263871",
+        "file_size": 2922,
+        "page_num": null,
+        "checksum": "f1da00f647ef56de09a171d03a8398cd"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798215",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.263877",
+      "updated_at": "2026-04-20T13:15:45.263877"
+    },
+    {
+      "id": "42f8b702f08b205a127211298632c13e",
+      "title": "黑寡妇蜘蛛",
+      "content": "1. **局部症状**： - 轻微疼痛 - 两个牙痕 2. **全身症状**： - 肌肉痉挛 - 腹部疼痛 - 高血压 - 焦虑不安 3. **危险症状**： - 呼吸困难 - 心律失常 - 罕见死亡",
+      "summary": "1. **局部症状**： - 轻微疼痛 - 两个牙痕 2. **全身症状**： - 肌肉痉挛 - 腹部疼痛 - 高血压 - 焦虑不安 3. **危险症状**： - 呼吸困难 - 心律失常 - 罕见死亡",
+      "data_type": "poison",
+      "keywords": [
+        "黑寡妇蜘蛛"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蜘蛛毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.263915",
+        "file_size": 2922,
+        "page_num": null,
+        "checksum": "f1da00f647ef56de09a171d03a8398cd"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798218",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.263919",
+      "updated_at": "2026-04-20T13:15:45.263919"
+    },
+    {
+      "id": "efccd4c664a83b7c5451a3ad5c0e7a0f",
+      "title": "棕隐士蜘蛛",
+      "content": "1. **局部症状**： - 疼痛 - 红肿 - 水疱 2. **进行性坏死**： - 皮肤坏死 - 溃疡形成 - 瘢痕形成 3. **全身症状**： - 发热 - 关节痛 - 罕见死亡",
+      "summary": "1. **局部症状**： - 疼痛 - 红肿 - 水疱 2. **进行性坏死**： - 皮肤坏死 - 溃疡形成 - 瘢痕形成 3. **全身症状**： - 发热 - 关节痛 - 罕见死亡",
+      "data_type": "poison",
+      "keywords": [
+        "棕隐士蜘蛛"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\蜘蛛毒素.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.263936",
+        "file_size": 2922,
+        "page_num": null,
+        "checksum": "f1da00f647ef56de09a171d03a8398cd"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798221",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.263940",
+      "updated_at": "2026-04-20T13:15:45.263940"
+    },
+    {
+      "id": "037f889f257d9af8b4119cdc8399605f",
+      "title": "中枢神经系统抑制",
+      "content": "1. **GABA受体激活**： - 抑制性增强 - 神经传导抑制 2. **谷氨酸受体抑制**： - 兴奋性降低 - 整体抑制",
+      "summary": "1. **GABA受体激活**： - 抑制性增强 - 神经传导抑制 2. **谷氨酸受体抑制**： - 兴奋性降低 - 整体抑制",
+      "data_type": "poison",
+      "keywords": [
+        "中枢神经系统抑制"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\酒精中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.266272",
+        "file_size": 2857,
+        "page_num": null,
+        "checksum": "8070104c3a01661f33bd289a60d84ae2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798225",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.266276",
+      "updated_at": "2026-04-20T13:15:45.266277"
+    },
+    {
+      "id": "4b134951dd46ddd35fcab514ba7e8fd7",
+      "title": "死亡性质判断",
+      "content": "1. **意外中毒**： - 饮酒过量 - 误食 2. **自杀中毒**： - 饮酒自杀 - 合并其他方式 3. **他杀中毒**： - 强迫灌酒 - 酒精投毒",
+      "summary": "1. **意外中毒**： - 饮酒过量 - 误食 2. **自杀中毒**： - 饮酒自杀 - 合并其他方式 3. **他杀中毒**： - 强迫灌酒 - 酒精投毒",
+      "data_type": "poison",
+      "keywords": [
+        "死亡性质判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\酒精中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.266521",
+        "file_size": 2857,
+        "page_num": null,
+        "checksum": "8070104c3a01661f33bd289a60d84ae2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798228",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.266526",
+      "updated_at": "2026-04-20T13:15:45.266527"
+    },
+    {
+      "id": "ca8977b7e993adfe165399b82de0d6ab",
+      "title": "中重度中毒",
+      "content": "1. **维持呼吸**： - 气道管理 - 呼吸支持 2. **维持循环**： - 补液 - 升压药 3. **对症治疗**： - 纠正低血糖 - 电解质平衡 4. **血液透析**： - 严重中毒 - 加速清除",
+      "summary": "1. **维持呼吸**： - 气道管理 - 呼吸支持 2. **维持循环**： - 补液 - 升压药 3. **对症治疗**： - 纠正低血糖 - 电解质平衡 4. **血液透析**： - 严重中毒 - 加速清除",
+      "data_type": "poison",
+      "keywords": [
+        "中重度中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\酒精中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.266611",
+        "file_size": 2857,
+        "page_num": null,
+        "checksum": "8070104c3a01661f33bd289a60d84ae2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798231",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.266615",
+      "updated_at": "2026-04-20T13:15:45.266615"
+    },
+    {
+      "id": "dfe513fa4554c6ed37c2087a346d0a6b",
+      "title": "死亡性质判断",
+      "content": "1. **职业中毒**： - 工作环境 - 防护不当 2. **环境污染**： - 居住环境 - 食物污染 3. **投毒案件**： - 投毒 - 罕见",
+      "summary": "1. **职业中毒**： - 工作环境 - 防护不当 2. **环境污染**： - 居住环境 - 食物污染 3. **投毒案件**： - 投毒 - 罕见",
+      "data_type": "poison",
+      "keywords": [
+        "死亡性质判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\重金属中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.268822",
+        "file_size": 3178,
+        "page_num": null,
+        "checksum": "9d0d3acb9fb39738b5d65447acf568de"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798235",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.268826",
+      "updated_at": "2026-04-20T13:15:45.268826"
+    },
+    {
+      "id": "686293d7a0f11fe26dd057d29334f5a4",
+      "title": "放射性毒性",
+      "content": "1. **辐射损伤**： - DNA损伤 - 细胞死亡 - 癌症风险 2. **内照射**： - 持续照射 - 累积效应",
+      "summary": "1. **辐射损伤**： - DNA损伤 - 细胞死亡 - 癌症风险 2. **内照射**： - 持续照射 - 累积效应",
+      "data_type": "poison",
+      "keywords": [
+        "放射性毒性"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铀中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.270458",
+        "file_size": 3794,
+        "page_num": null,
+        "checksum": "534210b51cdefd09596cfefc2dd7a552"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798238",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.270461",
+      "updated_at": "2026-04-20T13:15:45.270461"
+    },
+    {
+      "id": "df2d37299c285738d9bfed2a79b1618d",
+      "title": "实验室检查",
+      "content": "1. **铀检测**： - 尿铀 - 粪铀 - 血铀 2. **功能检查**： - 肾功能 - 肝功能 - 血常规 3. **放射检测**： - 辐射剂量 - 体表污染",
+      "summary": "1. **铀检测**： - 尿铀 - 粪铀 - 血铀 2. **功能检查**： - 肾功能 - 肝功能 - 血常规 3. **放射检测**： - 辐射剂量 - 体表污染",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铀中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.270539",
+        "file_size": 3794,
+        "page_num": null,
+        "checksum": "534210b51cdefd09596cfefc2dd7a552"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798242",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.270542",
+      "updated_at": "2026-04-20T13:15:45.270542"
+    },
+    {
+      "id": "f67a8e5cba2f1baa5ad06df64b3759e8",
+      "title": "职业病鉴定",
+      "content": "1. **诊断标准**： - 职业接触史 - 放射病诊断 - 铀中毒诊断 2. **伤残评定**： - 放射病程度 - 器官损害 - 伤残等级",
+      "summary": "1. **诊断标准**： - 职业接触史 - 放射病诊断 - 铀中毒诊断 2. **伤残评定**： - 放射病程度 - 器官损害 - 伤残等级",
+      "data_type": "poison",
+      "keywords": [
+        "职业病鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铀中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.270638",
+        "file_size": 3794,
+        "page_num": null,
+        "checksum": "534210b51cdefd09596cfefc2dd7a552"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798245",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.270641",
+      "updated_at": "2026-04-20T13:15:45.270641"
+    },
+    {
+      "id": "21dabb8878de3d7339f5fdd448a8bb5e",
+      "title": "儿童铅中毒",
+      "content": "1. **危害更大**： - 吸收率高 - 排泄慢 - 神经敏感 2. **智力损害**： - 智力下降 - 学习困难 - 行为问题",
+      "summary": "1. **危害更大**： - 吸收率高 - 排泄慢 - 神经敏感 2. **智力损害**： - 智力下降 - 学习困难 - 行为问题",
+      "data_type": "poison",
+      "keywords": [
+        "儿童铅中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铅中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.272226",
+        "file_size": 4195,
+        "page_num": null,
+        "checksum": "602938a621d166d0ecfad5efd80cc481"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798249",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.272229",
+      "updated_at": "2026-04-20T13:15:45.272230"
+    },
+    {
+      "id": "c31d994cf951f05c4f5e19577ab33f99",
+      "title": "实验室检查",
+      "content": "1. **铅测定**： - 血铅 - 尿铅 - 发铅 2. **血常规**： - 贫血 - 点彩红细胞 - 碱性颗粒 3. **功能检查**： - 肾功能 - 神经传导 - 智力测试",
+      "summary": "1. **铅测定**： - 血铅 - 尿铅 - 发铅 2. **血常规**： - 贫血 - 点彩红细胞 - 碱性颗粒 3. **功能检查**： - 肾功能 - 神经传导 - 智力测试",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铅中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.272282",
+        "file_size": 4195,
+        "page_num": null,
+        "checksum": "602938a621d166d0ecfad5efd80cc481"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798252",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.272285",
+      "updated_at": "2026-04-20T13:15:45.272286"
+    },
+    {
+      "id": "a35e6d74a44b403929e6bbb3b47f78b5",
+      "title": "实验室检查",
+      "content": "1. **铊检测**： - 血铊 - 尿铊 - 发铊 2. **特征检查**： - 腹痛 - 脱发 - 米氏线",
+      "summary": "1. **铊检测**： - 血铊 - 尿铊 - 发铊 2. **特征检查**： - 腹痛 - 脱发 - 米氏线",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铊中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.273830",
+        "file_size": 2308,
+        "page_num": null,
+        "checksum": "baca6d10b6efaffc6c743c3b8893613a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798255",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.273833",
+      "updated_at": "2026-04-20T13:15:45.273833"
+    },
+    {
+      "id": "5bbb31b63b441000882c143b5f81fc37",
+      "title": "实验室检查",
+      "content": "1. **血铜**：血清铜升高 2. **尿铜**：24小时尿铜增加 3. **肝功能**：转氨酶升高 4. **铜蓝蛋白**：Wilson病降低",
+      "summary": "1. **血铜**：血清铜升高 2. **尿铜**：24小时尿铜增加 3. **肝功能**：转氨酶升高 4. **铜蓝蛋白**：Wilson病降低",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铜中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.275532",
+        "file_size": 3701,
+        "page_num": null,
+        "checksum": "4b20325707a76ae556deee26efc92e1b"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798259",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.275535",
+      "updated_at": "2026-04-20T13:15:45.275535"
+    },
+    {
+      "id": "8e251e78f0282224cb06d9e5ac501d45",
+      "title": "实验室检查",
+      "content": "1. **铬测定**： - 尿铬 - 血铬 - 发铬 2. **功能检查**： - 肺功能 - 肝功能 - 肾功能 3. **影像学**： - 胸部X线 - 鼻窦CT",
+      "summary": "1. **铬测定**： - 尿铬 - 血铬 - 发铬 2. **功能检查**： - 肺功能 - 肝功能 - 肾功能 3. **影像学**： - 胸部X线 - 鼻窦CT",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铬中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.277308",
+        "file_size": 4004,
+        "page_num": null,
+        "checksum": "eb002aa794cbf920c9f2ac1e22da0459"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798262",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.277312",
+      "updated_at": "2026-04-20T13:15:45.277312"
+    },
+    {
+      "id": "c78f643a35cb801431a416990864dc69",
+      "title": "职业病鉴定",
+      "content": "1. **诊断标准**： - 职业接触史 - 临床表现 - 实验室证据 2. **伤残评定**： - 呼吸系统损害 - 皮肤损害 - 鼻中隔穿孔",
+      "summary": "1. **诊断标准**： - 职业接触史 - 临床表现 - 实验室证据 2. **伤残评定**： - 呼吸系统损害 - 皮肤损害 - 鼻中隔穿孔",
+      "data_type": "poison",
+      "keywords": [
+        "职业病鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\铬中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.277409",
+        "file_size": 4004,
+        "page_num": null,
+        "checksum": "eb002aa794cbf920c9f2ac1e22da0459"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798266",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.277413",
+      "updated_at": "2026-04-20T13:15:45.277413"
+    },
+    {
+      "id": "3a301701cd503045ad14ad2e2f96f5b6",
+      "title": "实验室检查",
+      "content": "1. **锌测定**： - 血锌升高 - 尿锌升高 2. **相关检查**： - 血铜降低（锌铜拮抗） - 血常规异常 - 肝肾功能",
+      "summary": "1. **锌测定**： - 血锌升高 - 尿锌升高 2. **相关检查**： - 血铜降低（锌铜拮抗） - 血常规异常 - 肝肾功能",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\锌中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.279688",
+        "file_size": 4147,
+        "page_num": null,
+        "checksum": "4cd6066f2090a2b9fbc65c9797f707a0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798269",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.279692",
+      "updated_at": "2026-04-20T13:15:45.279692"
+    },
+    {
+      "id": "44acc78a6c52995581fdd98140b259ac",
+      "title": "实验室检查",
+      "content": "1. **镉测定**： - 血镉升高 - 尿镉升高 - 发镉升高 2. **肾功能**： - 尿蛋白 - β2微球蛋白 - 肌酐清除率 3. **骨密度**： - X线检查 - 骨密度测定",
+      "summary": "1. **镉测定**： - 血镉升高 - 尿镉升高 - 发镉升高 2. **肾功能**： - 尿蛋白 - β2微球蛋白 - 肌酐清除率 3. **骨密度**： - X线检查 - 骨密度测定",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\镉中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.281547",
+        "file_size": 4588,
+        "page_num": null,
+        "checksum": "51bd7b818407772201abb9ea54bd3f52"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798272",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.281551",
+      "updated_at": "2026-04-20T13:15:45.281551"
+    },
+    {
+      "id": "fe6a1bc36c6c187ebbbe3f50d5c17c60",
+      "title": "职业病鉴定",
+      "content": "1. **诊断标准**： - 明确接触史 - 特定临床表现 - 实验室证据 2. **伤残评定**： - 肾功能损害程度 - 骨骼损害程度 - 肺功能损害程度",
+      "summary": "1. **诊断标准**： - 明确接触史 - 特定临床表现 - 实验室证据 2. **伤残评定**： - 肾功能损害程度 - 骨骼损害程度 - 肺功能损害程度",
+      "data_type": "poison",
+      "keywords": [
+        "职业病鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\镉中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.281672",
+        "file_size": 4588,
+        "page_num": null,
+        "checksum": "51bd7b818407772201abb9ea54bd3f52"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798276",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.281676",
+      "updated_at": "2026-04-20T13:15:45.281676"
+    },
+    {
+      "id": "473fbc2c1edf9cbff490466254d09c08",
+      "title": "痛痛病事件",
+      "content": "- **地点**：日本富山县神通川流域 - **时间**：1910s-1970s - **原因**：矿山废水污染 - **症状**：骨痛、骨折、全身疼痛 - **影响**：世界著名的公害病",
+      "summary": "- **地点**：日本富山县神通川流域 - **时间**：1910s-1970s - **原因**：矿山废水污染 - **症状**：骨痛、骨折、全身疼痛 - **影响**：世界著名的公害病",
+      "data_type": "poison",
+      "keywords": [
+        "痛痛病事件"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\镉中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.281691",
+        "file_size": 4588,
+        "page_num": null,
+        "checksum": "51bd7b818407772201abb9ea54bd3f52"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798279",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.281695",
+      "updated_at": "2026-04-20T13:15:45.281695"
+    },
+    {
+      "id": "05e096f772607728d5d8ff9e67663421",
+      "title": "实验室检查",
+      "content": "1. **镍测定**： - 血镍 - 尿镍 - 发镍 2. **过敏检测**： - 斑贴试验 - 特异性IgE 3. **影像学检查**： - 胸部X线 - 肺功能检查",
+      "summary": "1. **镍测定**： - 血镍 - 尿镍 - 发镍 2. **过敏检测**： - 斑贴试验 - 特异性IgE 3. **影像学检查**： - 胸部X线 - 肺功能检查",
+      "data_type": "poison",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\镍中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.283293",
+        "file_size": 4335,
+        "page_num": null,
+        "checksum": "3e7d63753f9b9cdf8ecc33360e9543b3"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798282",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.283296",
+      "updated_at": "2026-04-20T13:15:45.283296"
+    },
+    {
+      "id": "a5f60bac0c513bef25cec8d884c125e1",
+      "title": "职业病诊断",
+      "content": "1. **诊断依据**： - 职业接触史 - 临床表现 - 实验室证据 2. **鉴别诊断**： - 其他呼吸道疾病 - 其他皮肤病 - 其他原因癌症",
+      "summary": "1. **诊断依据**： - 职业接触史 - 临床表现 - 实验室证据 2. **鉴别诊断**： - 其他呼吸道疾病 - 其他皮肤病 - 其他原因癌症",
+      "data_type": "poison",
+      "keywords": [
+        "职业病诊断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\镍中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.283414",
+        "file_size": 4335,
+        "page_num": null,
+        "checksum": "3e7d63753f9b9cdf8ecc33360e9543b3"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798286",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.283417",
+      "updated_at": "2026-04-20T13:15:45.283417"
+    },
+    {
+      "id": "c830ec02d569668338e82992a6fe541d",
+      "title": "损伤程度评定",
+      "content": "1. **呼吸系统**： - 肺功能损害 - 肺纤维化程度 2. **皮肤系统**： - 过敏程度 - 影响功能程度 3. **恶性肿瘤**： - 癌症类型 - 转移情况",
+      "summary": "1. **呼吸系统**： - 肺功能损害 - 肺纤维化程度 2. **皮肤系统**： - 过敏程度 - 影响功能程度 3. **恶性肿瘤**： - 癌症类型 - 转移情况",
+      "data_type": "poison",
+      "keywords": [
+        "损伤程度评定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\镍中毒.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.283432",
+        "file_size": 4335,
+        "page_num": null,
+        "checksum": "3e7d63753f9b9cdf8ecc33360e9543b3"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798289",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.283435",
+      "updated_at": "2026-04-20T13:15:45.283436"
+    },
+    {
+      "id": "6e86f5f89099e2987b9c8dab8bee920e",
+      "title": "心血管系统",
+      "content": "- **心率加快**：阻断迷走神经对心脏的抑制作用 - **血管与血压**：治疗剂量几乎不影响动脉血压",
+      "summary": "- **心率加快**：阻断迷走神经对心脏的抑制作用 - **血管与血压**：治疗剂量几乎不影响动脉血压",
+      "data_type": "poison",
+      "keywords": [
+        "心血管系统"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\阿托品.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.284998",
+        "file_size": 2768,
+        "page_num": null,
+        "checksum": "3caae84a04bd05f4530b4819850e7658"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798293",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.285001",
+      "updated_at": "2026-04-20T13:15:45.285001"
+    },
+    {
+      "id": "2342fe92c94ae072199583b7ae6ab8db",
+      "title": "解救有机磷中毒",
+      "content": "注射大剂量阿托品是解救有机磷中毒的重要措施： - 需反复足量使用 - 使之出现瞳孔放大、面部潮红等体征 - 必须合用胆碱酯酶复活剂",
+      "summary": "注射大剂量阿托品是解救有机磷中毒的重要措施： - 需反复足量使用 - 使之出现瞳孔放大、面部潮红等体征 - 必须合用胆碱酯酶复活剂",
+      "data_type": "poison",
+      "keywords": [
+        "解救有机磷中毒"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\阿托品.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.285026",
+        "file_size": 2768,
+        "page_num": null,
+        "checksum": "3caae84a04bd05f4530b4819850e7658"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798296",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.285030",
+      "updated_at": "2026-04-20T13:15:45.285030"
+    },
+    {
+      "id": "2df496108303c19206749c5f4811b48e",
+      "title": "按化学结构",
+      "content": "1. **有机磷类**： - 草甘膦 - 草胺磷 - 相对低毒 2. **百草枯类**： - 百草枯 - 敌草快 - 剧毒 3. **苯氧羧酸类**： - 2,4-D - MCPA - 中等毒性",
+      "summary": "1. **有机磷类**： - 草甘膦 - 草胺磷 - 相对低毒 2. **百草枯类**： - 百草枯 - 敌草快 - 剧毒 3. **苯氧羧酸类**： - 2,4-D - MCPA - 中等毒性",
+      "data_type": "poison",
+      "keywords": [
+        "按化学结构"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\除草剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.286574",
+        "file_size": 4398,
+        "page_num": null,
+        "checksum": "ba6b8c73a9b54ef79eca2b84b2a0518a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798299",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.286580",
+      "updated_at": "2026-04-20T13:15:45.286580"
+    },
+    {
+      "id": "d90186acbd4dab49f9061ded0ae95525",
+      "title": "按作用方式",
+      "content": "1. **触杀型**： - 接触部位死亡 - 快速见效 - 相对安全 2. **内吸型**： - 植物体内传导 - 全株死亡 - 毒性较高",
+      "summary": "1. **触杀型**： - 接触部位死亡 - 快速见效 - 相对安全 2. **内吸型**： - 植物体内传导 - 全株死亡 - 毒性较高",
+      "data_type": "poison",
+      "keywords": [
+        "按作用方式"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\除草剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.286601",
+        "file_size": 4398,
+        "page_num": null,
+        "checksum": "ba6b8c73a9b54ef79eca2b84b2a0518a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798303",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.286605",
+      "updated_at": "2026-04-20T13:15:45.286605"
+    },
+    {
+      "id": "2e52ea0ce36f7f3ae51abfd755f3cbe2",
+      "title": "2,4-D",
+      "content": "1. **特性**： - 中等毒性 - 激素类除草剂 - 选择性强 2. **中毒症状**： - 消化道症状 - 神经症状 - 肌肉无力",
+      "summary": "1. **特性**： - 中等毒性 - 激素类除草剂 - 选择性强 2. **中毒症状**： - 消化道症状 - 神经症状 - 肌肉无力",
+      "data_type": "poison",
+      "keywords": [],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\除草剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.286670",
+        "file_size": 4398,
+        "page_num": null,
+        "checksum": "ba6b8c73a9b54ef79eca2b84b2a0518a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798306",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.286673",
+      "updated_at": "2026-04-20T13:15:45.286673"
+    },
+    {
+      "id": "c8a1b5b537cdf0c4d02d7dad1a93f644",
+      "title": "实验室检查",
+      "content": "1. **毒物检测**： - 血液检测 - 尿液检测 - 胃内容物 2. **功能检查**： - 肝功能 - 肾功能 - 肺功能 - 胸部CT",
+      "summary": "1. **毒物检测**： - 血液检测 - 尿液检测 - 胃内容物 2. **功能检查**： - 肝功能 - 肾功能 - 肺功能 - 胸部CT",
+      "data_type": "poison",
+      "keywords": [
+        "毒物",
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\毒物百科\\除草剂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.286827",
+        "file_size": 4398,
+        "page_num": null,
+        "checksum": "ba6b8c73a9b54ef79eca2b84b2a0518a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798309",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.286831",
+      "updated_at": "2026-04-20T13:15:45.286832"
+    }
+  ]
+}

@@ -14,9 +14,10 @@ class Settings(BaseSettings):
 
     # AI模型配置
     zhipu_api_key: str
-    zhipu_model: str = "glm-4"
+    zhipu_api_base: Optional[str] = None  # 留空使用默认值
+    zhipu_model: str = "glm-4.7"
     zhipu_temperature: float = 0.7
-    zhipu_timeout: int = 60
+    zhipu_timeout: int = 300
 
     # 数据库配置
     mongo_connection_string: str
@@ -49,6 +50,12 @@ class Settings(BaseSettings):
     # 性能配置
     max_concurrent_requests: int = 10
     request_timeout: int = 300
+
+    # 速率限制配置
+    rate_limit_interval: float = 10.0
+    rate_limit_max_retries: int = 5
+    rate_limit_base_wait_time: float = 30.0
+    rate_limit_lock_file: Optional[str] = None
 
     # 世界观配置
     worldview_core_elements: str = "时间轮回、执念、探寻真相"
@@ -117,12 +124,18 @@ class AISettings:
     @staticmethod
     def get_model_config() -> dict:
         """获取AI模型配置"""
-        return {
+        config = {
             "model": settings.zhipu_model,
             "temperature": settings.zhipu_temperature,
             "api_key": settings.zhipu_api_key,
             "timeout": settings.zhipu_timeout
         }
+        if settings.zhipu_api_base:
+            api_base = settings.zhipu_api_base
+            if not api_base.endswith("/chat/completions"):
+                api_base = api_base.rstrip("/") + "/chat/completions"
+            config["zhipuai_api_base"] = api_base
+        return config
 
     @staticmethod
     def validate_config() -> bool:
@@ -142,6 +155,43 @@ class LoggingSettings:
             "format": settings.log_format,
             "handlers": ["console"]
         }
+
+
+class RateLimitSettings:
+    """速率限制配置
+    
+    注意：当前实现使用进程内锁，仅适用于单进程部署。
+    在多进程部署时，每个进程有独立的速率限制状态，可能导致总体请求速率超过预期。
+    
+    多进程部署建议：
+    1. 使用外部 API 网关（如 Kong, Nginx）进行速率限制
+    2. 配置 rate_limit_lock_file 使用文件锁实现跨进程同步
+    3. 使用 Redis 等分布式存储实现共享状态
+    """
+
+    @staticmethod
+    def get_interval() -> float:
+        """获取请求间隔时间（秒）"""
+        return settings.rate_limit_interval
+
+    @staticmethod
+    def get_max_retries() -> int:
+        """获取最大重试次数"""
+        return settings.rate_limit_max_retries
+
+    @staticmethod
+    def get_base_wait_time() -> float:
+        """获取基础等待时间（秒）"""
+        return settings.rate_limit_base_wait_time
+
+    @staticmethod
+    def get_lock_file() -> Optional[str]:
+        """获取跨进程锁文件路径
+        
+        如果配置了此路径，将使用文件锁实现跨进程速率限制。
+        注意：文件锁在 Windows 和 Unix 系统上的行为可能不同。
+        """
+        return settings.rate_limit_lock_file
 
 
 # 剧本创作配置类

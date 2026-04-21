@@ -84,9 +84,9 @@ export const projectAPI = {
   },
 
   // 获取所有项目列表
-  listProjects: async () => {
+  listProjects: async (params = {}) => {
     try {
-      const response = await api.get('/projects');
+      const response = await api.get('/projects', { params });
       return response;
     } catch (error) {
       console.error('获取项目列表失败:', error);
@@ -106,6 +106,62 @@ export const projectAPI = {
       throw error;
     }
   },
+
+  // 重新生成指定阶段
+  regenerateStage: async (projectId, stage) => {
+    try {
+      const response = await api.post(`/projects/${projectId}/regenerate`, { stage });
+      return response;
+    } catch (error) {
+      console.error('重新生成阶段失败:', error);
+      throw error;
+    }
+  },
+
+  // 获取项目状态
+  getProjectStatus: async (projectId) => {
+    try {
+      const response = await api.get(`/projects/${projectId}/status`);
+      return response;
+    } catch (error) {
+      console.error('获取项目状态失败:', error);
+      throw error;
+    }
+  },
+
+  // 获取项目预览
+  getProjectPreview: async (projectId, stage = null) => {
+    try {
+      const params = stage ? { stage } : {};
+      const response = await api.get(`/projects/${projectId}/preview`, { params });
+      return response;
+    } catch (error) {
+      console.error('获取项目预览失败:', error);
+      throw error;
+    }
+  },
+
+  // 删除项目
+  deleteProject: async (projectId) => {
+    try {
+      const response = await api.delete(`/projects/${projectId}`);
+      return response;
+    } catch (error) {
+      console.error('删除项目失败:', error);
+      throw error;
+    }
+  },
+
+  // 获取可用的AI代理
+  getAvailableAgents: async () => {
+    try {
+      const response = await api.get('/projects/agents/available');
+      return response;
+    } catch (error) {
+      console.error('获取代理列表失败:', error);
+      throw error;
+    }
+  }
 };
 
 export default api;

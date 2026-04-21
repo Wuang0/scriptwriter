@@ -1,0 +1,3841 @@
+{
+  "generated_at": "2026-04-20T13:15:45.807045",
+  "total_count": 136,
+  "records": [
+    {
+      "id": "c4dde1f5bbbf57227e6436a7be3a5be2",
+      "title": "DNA特性",
+      "content": "1. **个体特异性**： - 每个人DNA独特（同卵双胞胎除外） - 遗传标记多态性高 - 终身不变 2. **遗传稳定性**： - 体细胞DNA相同 - 终身保持稳定 - 不受环境影响 3. **遗传规律**： - 一半来自父亲 - 一半来自母亲 - 遵循孟德尔遗传定律",
+      "summary": "1. **个体特异性**： - 每个人DNA独特（同卵双胞胎除外） - 遗传标记多态性高 - 终身不变 2. **遗传稳定性**： - 体细胞DNA相同 - 终身保持稳定 - 不受环境影响 3. **遗传规律**： - 一半来自父亲 - 一半来自母亲 - 遵循孟德尔遗传定律",
+      "data_type": "forensic",
+      "keywords": [
+        "特性"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\ DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.293777",
+        "file_size": 3273,
+        "page_num": null,
+        "checksum": "1eea1b58ef9c6f161f9bff06fe56f6d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798313",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.293781",
+      "updated_at": "2026-04-20T13:15:45.293782"
+    },
+    {
+      "id": "cebf255f20b2b57f56a16f95c8a896b8",
+      "title": "STR分析",
+      "content": "1. **短串联重复序列**： - 高度多态性 - 易于检测 - 标准化程度高 2. **检测流程**： - DNA提取 - PCR扩增 - 毛细管电泳 - 数据分析",
+      "summary": "1. **短串联重复序列**： - 高度多态性 - 易于检测 - 标准化程度高 2. **检测流程**： - DNA提取 - PCR扩增 - 毛细管电泳 - 数据分析",
+      "data_type": "forensic",
+      "keywords": [
+        "分析"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\ DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.293804",
+        "file_size": 3273,
+        "page_num": null,
+        "checksum": "1eea1b58ef9c6f161f9bff06fe56f6d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798316",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.293810",
+      "updated_at": "2026-04-20T13:15:45.293811"
+    },
+    {
+      "id": "48ff07bb69025776bc3320fb1f770443",
+      "title": "SNP分析",
+      "content": "1. **单核苷酸多态性**： - 分布广泛 - 突变率低 - 适合 degraded DNA 2. **应用场景**： - 亲权鉴定 - 个体识别 - 族群分析",
+      "summary": "1. **单核苷酸多态性**： - 分布广泛 - 突变率低 - 适合 degraded DNA 2. **应用场景**： - 亲权鉴定 - 个体识别 - 族群分析",
+      "data_type": "forensic",
+      "keywords": [
+        "分析"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\ DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.293828",
+        "file_size": 3273,
+        "page_num": null,
+        "checksum": "1eea1b58ef9c6f161f9bff06fe56f6d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798320",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.293831",
+      "updated_at": "2026-04-20T13:15:45.293831"
+    },
+    {
+      "id": "602d0d66b42e22a19a6adc1e4ee72522",
+      "title": "线粒体DNA",
+      "content": "1. **母系遗传**： - 母系遗传 - 不发生重组 - 拷贝数高 2. **特殊用途**： - 毛发鉴定 - 骨骼鉴定 - 缺失样本鉴定",
+      "summary": "1. **母系遗传**： - 母系遗传 - 不发生重组 - 拷贝数高 2. **特殊用途**： - 毛发鉴定 - 骨骼鉴定 - 缺失样本鉴定",
+      "data_type": "forensic",
+      "keywords": [
+        "线粒体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\ DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.293848",
+        "file_size": 3273,
+        "page_num": null,
+        "checksum": "1eea1b58ef9c6f161f9bff06fe56f6d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798323",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.293852",
+      "updated_at": "2026-04-20T13:15:45.293852"
+    },
+    {
+      "id": "9285185f4673712479ba5ef81d1ddbf0",
+      "title": "DNA数据库",
+      "content": "1. **罪犯DNA数据库**： - 前科人员 - 犯罪现场DNA - 比对查询 2. **失踪人员数据库**： - 失踪人员亲属 - 未知尸体",
+      "summary": "1. **罪犯DNA数据库**： - 前科人员 - 犯罪现场DNA - 比对查询 2. **失踪人员数据库**： - 失踪人员亲属 - 未知尸体",
+      "data_type": "forensic",
+      "keywords": [
+        "数据库",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\ DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.293963",
+        "file_size": 3273,
+        "page_num": null,
+        "checksum": "1eea1b58ef9c6f161f9bff06fe56f6d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798326",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.293966",
+      "updated_at": "2026-04-20T13:15:45.293967"
+    },
+    {
+      "id": "9db60afce558cf87ee95637f69e65724",
+      "title": "采样合法性",
+      "content": "1. **犯罪嫌疑人**： - 强制采样 - 法律授权 2. **普通公民**： - 自愿原则 - 知情同意",
+      "summary": "1. **犯罪嫌疑人**： - 强制采样 - 法律授权 2. **普通公民**： - 自愿原则 - 知情同意",
+      "data_type": "forensic",
+      "keywords": [
+        "采样合法性",
+        "嫌疑人"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\ DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.294025",
+        "file_size": 3273,
+        "page_num": null,
+        "checksum": "1eea1b58ef9c6f161f9bff06fe56f6d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798330",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.294029",
+      "updated_at": "2026-04-20T13:15:45.294029"
+    },
+    {
+      "id": "b28852d956d22a74f6e92906816531a4",
+      "title": "DNA鑑定",
+      "content": "DNA鑑定（DNA profiling）是利用个体间DNA序列差异进行身份识别的法医学技术，也称为DNA指纹技术。",
+      "summary": "DNA鑑定（DNA profiling）是利用个体间DNA序列差异进行身份识别的法医学技术，也称为DNA指纹技术。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "鑑定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.295625",
+        "file_size": 3284,
+        "page_num": null,
+        "checksum": "2270a4f9e2656df23d0a7602fac3a3ef"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798333",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.295632",
+      "updated_at": "2026-04-20T13:15:45.295632"
+    },
+    {
+      "id": "c45755001845141c7991ec8a15da22d0",
+      "title": "常见检材类型",
+      "content": "**血液** - 全血 - 血迹 - 血斑 **体液** - 精液 - 唾液 - 汗液 - 尿液 **组织** - 毛发（带毛囊） - 皮肤碎片 - 指甲 - 骨骼 - 牙齿 **其他** - 烟蒂 - 杯口痕迹 - 牙刷 - 衣物纤维",
+      "summary": "**血液** - 全血 - 血迹 - 血斑 **体液** - 精液 - 唾液 - 汗液 - 尿液 **组织** - 毛发（带毛囊） - 皮肤碎片 - 指甲 - 骨骼 - 牙齿 **其他** - 烟蒂 - 杯口痕迹 - 牙刷 - 衣物纤维",
+      "data_type": "forensic",
+      "keywords": [
+        "常见检材类型"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.295685",
+        "file_size": 3284,
+        "page_num": null,
+        "checksum": "2270a4f9e2656df23d0a7602fac3a3ef"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798337",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.295691",
+      "updated_at": "2026-04-20T13:15:45.295691"
+    },
+    {
+      "id": "2d9dcaca8f4ca206ca97d6449838f35d",
+      "title": "STR分型",
+      "content": "短串联重复序列分析，是目前最常用的技术： - 结合PCR和电泳 - 分析多个基因座 - 高度多态性 - 适合检材降解",
+      "summary": "短串联重复序列分析，是目前最常用的技术： - 结合PCR和电泳 - 分析多个基因座 - 高度多态性 - 适合检材降解",
+      "data_type": "forensic",
+      "keywords": [
+        "分型"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\DNA鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.295714",
+        "file_size": 3284,
+        "page_num": null,
+        "checksum": "2270a4f9e2656df23d0a7602fac3a3ef"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798340",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.295718",
+      "updated_at": "2026-04-20T13:15:45.295718"
+    },
+    {
+      "id": "194be20ed838f8f49e8e39f1fe88727b",
+      "title": "临床法医学",
+      "content": "临床法医学（Clinical Forensic Medicine）是法医学的一个分支，主要研究活体的法医学鉴定问题。",
+      "summary": "临床法医学（Clinical Forensic Medicine）是法医学的一个分支，主要研究活体的法医学鉴定问题。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "临床法医学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\临床法医学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.299251",
+        "file_size": 2368,
+        "page_num": null,
+        "checksum": "09762d3943e4e417c9b15f356205e2a1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798344",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.299257",
+      "updated_at": "2026-04-20T13:15:45.299257"
+    },
+    {
+      "id": "61144625664bb4818342d449e524bca3",
+      "title": "精神状态鉴定",
+      "content": "1. **民事行为能力** 2. **刑事责任能力** 3. **诉讼能力** 4. **受处罚能力**",
+      "summary": "1. **民事行为能力** 2. **刑事责任能力** 3. **诉讼能力** 4. **受处罚能力**",
+      "data_type": "forensic",
+      "keywords": [
+        "精神状态鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\临床法医学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.299350",
+        "file_size": 2368,
+        "page_num": null,
+        "checksum": "09762d3943e4e417c9b15f356205e2a1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798347",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.299353",
+      "updated_at": "2026-04-20T13:15:45.299354"
+    },
+    {
+      "id": "f469b3f4ec24a551c058c28e56a841ff",
+      "title": "按车辆类型",
+      "content": "1. 机动车损伤：汽车损伤、摩托车损伤 2. 非机动车损伤：自行车损伤、电动车损伤 3. 行人损伤：被车辆撞击",
+      "summary": "1. 机动车损伤：汽车损伤、摩托车损伤 2. 非机动车损伤：自行车损伤、电动车损伤 3. 行人损伤：被车辆撞击",
+      "data_type": "forensic",
+      "keywords": [
+        "按车辆类型"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\交通损伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.301011",
+        "file_size": 1412,
+        "page_num": null,
+        "checksum": "dee44bfc7550692c562a5e1906c1a58f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798350",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.301015",
+      "updated_at": "2026-04-20T13:15:45.301015"
+    },
+    {
+      "id": "4913d5591641316061b78a33f44178e4",
+      "title": "按损伤机制",
+      "content": "1. 撞击伤：直接撞击、减速伤 2. 碾压伤：轮胎碾压、严重损伤 3. 抛射伤：被抛出、二次撞击 4. 拖擦伤：地面拖擦、广泛损伤",
+      "summary": "1. 撞击伤：直接撞击、减速伤 2. 碾压伤：轮胎碾压、严重损伤 3. 抛射伤：被抛出、二次撞击 4. 拖擦伤：地面拖擦、广泛损伤",
+      "data_type": "forensic",
+      "keywords": [
+        "按损伤机制"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\交通损伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.301032",
+        "file_size": 1412,
+        "page_num": null,
+        "checksum": "dee44bfc7550692c562a5e1906c1a58f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798354",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.301036",
+      "updated_at": "2026-04-20T13:15:45.301036"
+    },
+    {
+      "id": "0f74d3c16ee7c761543e70343fdc5700",
+      "title": "法医学鉴定",
+      "content": "1. 损伤性质：生前伤/死后伤、损伤程度 2. 事故类型：肇事逃逸、责任认定 3. 损伤与死亡关系：死亡原因分析、责任判定",
+      "summary": "1. 损伤性质：生前伤/死后伤、损伤程度 2. 事故类型：肇事逃逸、责任认定 3. 损伤与死亡关系：死因分析、责任判定",
+      "data_type": "forensic",
+      "keywords": [
+        "法医学鉴定",
+        "法医"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\交通损伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.301064",
+        "file_size": 1412,
+        "page_num": null,
+        "checksum": "dee44bfc7550692c562a5e1906c1a58f"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798357",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.301070",
+      "updated_at": "2026-04-20T13:15:45.301070"
+    },
+    {
+      "id": "229bd15a74de09796bf1625d02d21e24",
+      "title": "创伤时间推断",
+      "content": "1. **肉眼观察**： - 颜色变化 - 形态改变 - 分泌物 2. **组织学检查**： - 炎症细胞浸润 - 组织修复过程 - 修复时间判断",
+      "summary": "1. **肉眼观察**： - 颜色变化 - 形态改变 - 分泌物 2. **组织学检查**： - 炎症细胞浸润 - 组织修复过程 - 修复时间判断",
+      "data_type": "forensic",
+      "keywords": [
+        "创伤时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\创伤学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.304434",
+        "file_size": 2087,
+        "page_num": null,
+        "checksum": "b5576c88daf15f83a17a3b527ec61cbe"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798360",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.304438",
+      "updated_at": "2026-04-20T13:15:45.304438"
+    },
+    {
+      "id": "bdd657858da35cc5fdb216129a698cf8",
+      "title": "三级医疗事故",
+      "content": "1. **三级甲等**：轻微残疾 2. **三级乙等**：明显功能障碍 3. **三级丙等**：功能障碍",
+      "summary": "1. **三级甲等**：轻微残疾 2. **三级乙等**：明显功能障碍 3. **三级丙等**：功能障碍",
+      "data_type": "forensic",
+      "keywords": [
+        "三级医疗事故"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\医疗事故.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.306259",
+        "file_size": 1945,
+        "page_num": null,
+        "checksum": "d9d4cbb4451c0de3e4bc650de3d28f4d"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798364",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.306263",
+      "updated_at": "2026-04-20T13:15:45.306264"
+    },
+    {
+      "id": "251aabdb17ea0505dc43f4232734cd25",
+      "title": "医疗并发症",
+      "content": "1. **不可避免**： - 已告知 - 符合规范 - 不可避免 2. **可避免**： - 操作不当 - 判断失误 - 准备不足",
+      "summary": "1. **不可避免**： - 已告知 - 符合规范 - 不可避免 2. **可避免**： - 操作不当 - 判断失误 - 准备不足",
+      "data_type": "forensic",
+      "keywords": [
+        "医疗并发症"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\医疗损害.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.308027",
+        "file_size": 3735,
+        "page_num": null,
+        "checksum": "505bf661035dde87eb01f9634799fa21"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798367",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.308031",
+      "updated_at": "2026-04-20T13:15:45.308031"
+    },
+    {
+      "id": "1149fdf9994d79b1a6f9d1243cec371f",
+      "title": "非医疗过失",
+      "content": "1. **并发症**： - 医学并发症 - 不可避免的 - 已告知 2. **医疗意外**： - 不可预见 - 难以避免 - 已尽注意义务 3. **患者因素**： - 不配合 - 隐瞒病史 - 违反医嘱",
+      "summary": "1. **并发症**： - 医学并发症 - 不可避免的 - 已告知 2. **医疗意外**： - 不可预见 - 难以避免 - 已尽注意义务 3. **患者因素**： - 不配合 - 隐瞒病史 - 违反医嘱",
+      "data_type": "forensic",
+      "keywords": [
+        "非医疗过失"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\医疗纠纷.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.310177",
+        "file_size": 3926,
+        "page_num": null,
+        "checksum": "c5f21f71a127ef478e6d8d27a9f408b0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798371",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.310182",
+      "updated_at": "2026-04-20T13:15:45.310183"
+    },
+    {
+      "id": "fef34c33ff197439c566eeae2ed26bd9",
+      "title": "司法精神医学",
+      "content": "司法精神醫學（Forensic psychiatry）是精神醫學的一個分支，和犯罪學關係密切。該學科將法律與精神醫學聯繫在一起。",
+      "summary": "司法精神醫學（Forensic psychiatry）是精神醫學的一個分支，和犯罪學關係密切。該學科將法律與精神醫學聯繫在一起。",
+      "data_type": "forensic",
+      "keywords": [
+        "司法精神医学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\司法精神医学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.314197",
+        "file_size": 1789,
+        "page_num": null,
+        "checksum": "d6a82f99dae072810dc3f19c7d67de1e"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798374",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.314201",
+      "updated_at": "2026-04-20T13:15:45.314202"
+    },
+    {
+      "id": "c29239bdbb8697396939b0d3e023f3ce",
+      "title": "说话人识别",
+      "content": "1. **语音比对**： - 样本比对 - 特征分析 2. **身份确认**： - 嫌疑人识别 - 身份验证 3. **录音真实性**： - 真伪鉴别 - 编辑检测",
+      "summary": "1. **语音比对**： - 样本比对 - 特征分析 2. **身份确认**： - 嫌疑人识别 - 身份验证 3. **录音真实性**： - 真伪鉴别 - 编辑检测",
+      "data_type": "forensic",
+      "keywords": [
+        "说话人识别",
+        "嫌疑人"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\声音鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.317401",
+        "file_size": 2944,
+        "page_num": null,
+        "checksum": "310268cce326684f528db37570a45471"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798377",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.317405",
+      "updated_at": "2026-04-20T13:15:45.317405"
+    },
+    {
+      "id": "0dd2be329efcb3aef2b27028f89b0a3a",
+      "title": "语音内容分析",
+      "content": "1. **语音识别**： - 自动识别 - 转录文本 2. **语言分析**： - 方言识别 - 语言特点 3. **背景分析**： - 环境噪音 - 时间地点",
+      "summary": "1. **语音识别**： - 自动识别 - 转录文本 2. **语言分析**： - 方言识别 - 语言特点 3. **背景分析**： - 环境噪音 - 时间地点",
+      "data_type": "forensic",
+      "keywords": [
+        "语音内容分析"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\声音鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.317423",
+        "file_size": 2944,
+        "page_num": null,
+        "checksum": "310268cce326684f528db37570a45471"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798381",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.317428",
+      "updated_at": "2026-04-20T13:15:45.317428"
+    },
+    {
+      "id": "05effa15e6b7c3a6c6353e55372cc1ea",
+      "title": "中国古代发展",
+      "content": "中国古代負責檢驗屍體的人員係為仵作。宋慈為中國歷史上最著名的仵作，於南宋時期（1247年）寫成了世界上最早的法醫學專著《洗冤集錄》。 清末的楊乃武與小白菜一案的关键點在於初审时仵作的疏忽大意，將骨頭發霉視為中毒死亡事件。",
+      "summary": "中国古代負責檢驗屍體的人員係為仵作。宋慈為中國歷史上最著名的仵作，於南宋時期（1247年）寫成了世界上最早的法醫學專著《洗冤集錄》。 清末的楊乃武與小白菜一案的关键點在於初审时仵作的疏忽大意，將骨頭發霉視為中毒死亡事件。",
+      "data_type": "forensic",
+      "keywords": [
+        "中国古代发展"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸体检验.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.320656",
+        "file_size": 1448,
+        "page_num": null,
+        "checksum": "678e6b31f06a7248424002f6c8ef4591"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798384",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.320660",
+      "updated_at": "2026-04-20T13:15:45.320660"
+    },
+    {
+      "id": "33cee39474e9f045f15296cea1f61bde",
+      "title": "死亡时间推断",
+      "content": "1. **早期**： - 尸冷 - 尸斑 - 尸僵 2. **晚期**： - 腐败程度 - 软骨肋骨连接 - 蛋白质分解",
+      "summary": "1. **早期**： - 尸冷 - 尸斑 - 尸僵 2. **晚期**： - 腐败程度 - 软骨肋骨连接 - 蛋白质分解",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸体现象.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.322562",
+        "file_size": 4520,
+        "page_num": null,
+        "checksum": "0af2827cdb1e1dbed022137ea5963c65"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798387",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.322566",
+      "updated_at": "2026-04-20T13:15:45.322566"
+    },
+    {
+      "id": "30fcd527c9321d96ef016b4ca17db34d",
+      "title": "腐败程度判断",
+      "content": "1. **推断时间**： - 腐败程度 - 环境因素 - 时间估算 2. **识别影响**： - 腐败改变面貌 - 增加识别难度",
+      "summary": "1. **推断时间**： - 腐败程度 - 环境因素 - 时间估算 2. **识别影响**： - 腐败改变面貌 - 增加识别难度",
+      "data_type": "forensic",
+      "keywords": [
+        "腐败程度判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸体腐烂.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.324146",
+        "file_size": 1970,
+        "page_num": null,
+        "checksum": "7675e7fa9b74466b97a009d556012322"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798391",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.324150",
+      "updated_at": "2026-04-20T13:15:45.324150"
+    },
+    {
+      "id": "357367e85eb3ae744becc2ea34306f36",
+      "title": "死亡时间推断",
+      "content": "1. **腐败程度**： - 绿斑出现时间 - 血管网形成 - 巨人观时间 2. **综合判断**： - 结合其他现象 - 环境因素 - 个体差异",
+      "summary": "1. **腐败程度**： - 绿斑出现时间 - 血管网形成 - 巨人观时间 2. **综合判断**： - 结合其他现象 - 环境因素 - 个体差异",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸体腐败.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.326003",
+        "file_size": 3649,
+        "page_num": null,
+        "checksum": "54524c1af1d94e81e219611dc5302fea"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798394",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.326006",
+      "updated_at": "2026-04-20T13:15:45.326006"
+    },
+    {
+      "id": "2e8e6ce2528be27d4aae763a5f46d37b",
+      "title": "腐败vs损伤",
+      "content": "1. **腐败斑**： - 绿色斑块 - 边界不清 - 腐烂气味 2. **皮下出血**： - 暗红色 - 挤压不褪色 - 无腐败气味",
+      "summary": "1. **腐败斑**： - 绿色斑块 - 边界不清 - 腐烂气味 2. **皮下出血**： - 暗红色 - 挤压不褪色 - 无腐败气味",
+      "data_type": "forensic",
+      "keywords": [
+        "腐败",
+        "损伤"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸体腐败.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.326062",
+        "file_size": 3649,
+        "page_num": null,
+        "checksum": "54524c1af1d94e81e219611dc5302fea"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798398",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.326066",
+      "updated_at": "2026-04-20T13:15:45.326066"
+    },
+    {
+      "id": "7e9f1bd4465d04341b7f0811f936d72a",
+      "title": "人类的尸僵",
+      "content": "人类的尸僵现象一般在死亡后**3-4小时**内出现，**24-48小时**后自然缓解。 多数从颌关节的咬肌扩展到颈部、上肢和下肢，造成口不能开、颈不能弯、四肢不能屈。",
+      "summary": "人类的尸僵现象一般在死亡后**3-4小时**内出现，**24-48小时**后自然缓解。 多数从颌关节的咬肌扩展到颈部、上肢和下肢，造成口不能开、颈不能弯、四肢不能屈。",
+      "data_type": "forensic",
+      "keywords": [
+        "人类的尸僵"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸僵.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.327469",
+        "file_size": 1872,
+        "page_num": null,
+        "checksum": "f699041e3cc1c6be9ccf64d3ff883a62"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798401",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.327473",
+      "updated_at": "2026-04-20T13:15:45.327473"
+    },
+    {
+      "id": "8474e494bd2f9f2efead90c2b887052a",
+      "title": "法医学意义",
+      "content": "死後僵硬現象可以幫助警察從被害者身上取得死後時間，以助破案。熱會加快死後僵硬，因而還必須調查現場氣溫。在法医学上可以用来判定死亡、死亡时间和尸体是否被移动。",
+      "summary": "死後僵硬現象可以幫助警察從被害者身上取得死後時間，以助破案。熱會加快死後僵硬，因而還必須調查現場氣溫。在法医学上可以用来判定死亡、死亡时间和尸体是否被移动。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医学意义",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸僵.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.327486",
+        "file_size": 1872,
+        "page_num": null,
+        "checksum": "f699041e3cc1c6be9ccf64d3ff883a62"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798404",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.327489",
+      "updated_at": "2026-04-20T13:15:45.327490"
+    },
+    {
+      "id": "052a4d98429c5cbaeaa7262212d595bb",
+      "title": "法医学意义",
+      "content": "**推测死亡时间**：根据尸斑的出现时间和固定程度推断死亡时间。 **判断尸体是否被移动**：如果尸斑位置与尸体姿势不符，说明尸体被移动过。 **推测死亡原因**：不同死亡原因的尸斑颜色不同： - 氰化物中毒：櫻桃紅色 - 一氧化碳中毒：鮮紅色 - 凍死：粉紅色",
+      "summary": "**推测死亡时间**：根据尸斑的出现时间和固定程度推断死亡时间。 **判断尸体是否被移动**：如果尸斑位置与尸体姿势不符，说明尸体被移动过。 **推测死因**：不同死因的尸斑颜色不同： - 氰化物中毒：櫻桃紅色 - 一氧化碳中毒：鮮紅色 - 凍死：粉紅色",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医学意义",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸斑.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.328731",
+        "file_size": 1379,
+        "page_num": null,
+        "checksum": "41699b78dfdf884c2d2c42b3537d33c3"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798408",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.328736",
+      "updated_at": "2026-04-20T13:15:45.328736"
+    },
+    {
+      "id": "b6ad38a855308cd10608cd23a5d382ee",
+      "title": "死亡时间推断",
+      "content": "1. **形成时间**： - 数周开始 - 数月完成 - 环境影响 2. **程度评估**： - 范围大小 - 深度 - 完整性",
+      "summary": "1. **形成时间**： - 数周开始 - 数月完成 - 环境影响 2. **程度评估**： - 范围大小 - 深度 - 完整性",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸蜡.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.330205",
+        "file_size": 3727,
+        "page_num": null,
+        "checksum": "b2cffdb8b60a9536c3babdc2c0675261"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798411",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.330209",
+      "updated_at": "2026-04-20T13:15:45.330209"
+    },
+    {
+      "id": "603604453d7859721cd059511cd812ee",
+      "title": "与其他现象区别",
+      "content": "1. **vs腐败**： - 尸蜡保存 - 腐败分解 2. **vs干尸**： - 潮湿环境 - 干燥环境 3. **vs尸蜡化**： - 脂肪皂化 - 组织脱水",
+      "summary": "1. **vs腐败**： - 尸蜡保存 - 腐败分解 2. **vs干尸**： - 潮湿环境 - 干燥环境 3. **vs尸蜡化**： - 脂肪皂化 - 组织脱水",
+      "data_type": "forensic",
+      "keywords": [
+        "与其他现象区别"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸蜡.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.330279",
+        "file_size": 3727,
+        "page_num": null,
+        "checksum": "b2cffdb8b60a9536c3babdc2c0675261"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798414",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.330282",
+      "updated_at": "2026-04-20T13:15:45.330282"
+    },
+    {
+      "id": "60933956d71fc71415ab9ae6e831cfc4",
+      "title": "实验室检查",
+      "content": "1. **组织学**： - 显微结构 - 组织变化 2. **化学分析**： - 脂肪酸分析 - 成分鉴定",
+      "summary": "1. **组织学**： - 显微结构 - 组织变化 2. **化学分析**： - 脂肪酸分析 - 成分鉴定",
+      "data_type": "forensic",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\尸蜡.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.330351",
+        "file_size": 3727,
+        "page_num": null,
+        "checksum": "b2cffdb8b60a9536c3babdc2c0675261"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798418",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.330354",
+      "updated_at": "2026-04-20T13:15:45.330355"
+    },
+    {
+      "id": "99a8cf8613e2b97bc175d96b01524c36",
+      "title": "死亡时间推断",
+      "content": "1. **干燥程度**： - 皮肤状态 - 组织收缩 - 保存程度 2. **环境因素**： - 干燥条件 - 温度湿度 - 时间估算",
+      "summary": "1. **干燥程度**： - 皮肤状态 - 组织收缩 - 保存程度 2. **环境因素**： - 干燥条件 - 温度湿度 - 时间估算",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\干尸.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.331900",
+        "file_size": 3869,
+        "page_num": null,
+        "checksum": "57ae68e5c99fbb715aa1be83bd932e8c"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798421",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.331904",
+      "updated_at": "2026-04-20T13:15:45.331904"
+    },
+    {
+      "id": "7f3a787a9989303cd771eebba701f06a",
+      "title": "法医学应用",
+      "content": "在法医学领域，**法医弹道学**（forensic ballistics）研究在犯罪现场采集到的弹头样本和伤口形态来鉴定罪犯所使用的枪弹种类、作案方式和行凶地点，以协助执法机构破案。",
+      "summary": "在法医学领域，**法医弹道学**（forensic ballistics）研究在犯罪现场采集到的弹头样本和伤口形态来鉴定罪犯所使用的枪弹种类、作案方式和行凶地点，以协助执法机构破案。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医学应用"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\弹道学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.333569",
+        "file_size": 1625,
+        "page_num": null,
+        "checksum": "139e5a14b32640674d948a18be7bdb8b"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798425",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.333574",
+      "updated_at": "2026-04-20T13:15:45.333574"
+    },
+    {
+      "id": "9d80ddf39a459e35e2a856bc3d0e1276",
+      "title": "按致伤物分类",
+      "content": "1. **钝器伤**： - 挫伤 - 骨折 - 内脏损伤 2. **锐器伤**： - 切创 - 刺创 - 砍创 3. **火器伤**： - 枪弹伤 - 爆炸伤 - 霰弹伤",
+      "summary": "1. **钝器伤**： - 挫伤 - 骨折 - 内脏损伤 2. **锐器伤**： - 切创 - 刺创 - 砍创 3. **火器伤**： - 枪弹伤 - 爆炸伤 - 霰弹伤",
+      "data_type": "forensic",
+      "keywords": [
+        "按致伤物分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337543",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798428",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337548",
+      "updated_at": "2026-04-20T13:15:45.337548"
+    },
+    {
+      "id": "4898c2b428db8a63e5463ccfca87d101",
+      "title": "按作用方式分类",
+      "content": "1. **打击伤**： - 直接打击 - 间接打击 - 反作用力 2. **挤压伤**： - 静态挤压 - 动态挤压 - 持续挤压 3. **牵拉伤**： - 关节脱位 - 肌肉撕裂 - 神经损伤",
+      "summary": "1. **打击伤**： - 直接打击 - 间接打击 - 反作用力 2. **挤压伤**： - 静态挤压 - 动态挤压 - 持续挤压 3. **牵拉伤**： - 关节脱位 - 肌肉撕裂 - 神经损伤",
+      "data_type": "forensic",
+      "keywords": [
+        "按作用方式分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337564",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798432",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337568",
+      "updated_at": "2026-04-20T13:15:45.337568"
+    },
+    {
+      "id": "e3decc2d30f2a44169352e51962394b7",
+      "title": "致伤物推断",
+      "content": "1. **形态分析**： - 伤痕形态 - 边缘特征 - 深度方向 2. **组织反应**： - 挫伤带 - 组织收缩 - 出血特征",
+      "summary": "1. **形态分析**： - 伤痕形态 - 边缘特征 - 深度方向 2. **组织反应**： - 挫伤带 - 组织收缩 - 出血特征",
+      "data_type": "forensic",
+      "keywords": [
+        "致伤物推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337622",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798435",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337625",
+      "updated_at": "2026-04-20T13:15:45.337625"
+    },
+    {
+      "id": "82eb4b18858058dcf84c3572e1874d30",
+      "title": "作用方式判断",
+      "content": "1. **方向判断**： - 伤痕走向 - 组织撕裂 - 血液飞溅 2. **力度判断**： - 损伤程度 - 骨折情况 - 器官损伤",
+      "summary": "1. **方向判断**： - 伤痕走向 - 组织撕裂 - 血液飞溅 2. **力度判断**： - 损伤程度 - 骨折情况 - 器官损伤",
+      "data_type": "forensic",
+      "keywords": [
+        "作用方式判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337639",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798438",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337642",
+      "updated_at": "2026-04-20T13:15:45.337642"
+    },
+    {
+      "id": "44a901b9f8e887885a7274a1e56a5a0a",
+      "title": "死亡方式判断",
+      "content": "1. **自杀特征**： - 位置集中 - 试切创 - 方向一致 2. **他杀特征**： - 分布广泛 - 防御伤 - 多方向 3. **意外特征**： - 符合物理规律 - 损伤模式 - 现场吻合",
+      "summary": "1. **自杀特征**： - 位置集中 - 试切创 - 方向一致 2. **他杀特征**： - 分布广泛 - 防御伤 - 多方向 3. **意外特征**： - 符合物理规律 - 损伤模式 - 现场吻合",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡方式判断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337659",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798442",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337663",
+      "updated_at": "2026-04-20T13:15:45.337663"
+    },
+    {
+      "id": "16bc0aaa1af90e0f457583a98a91db7a",
+      "title": "形态学分析",
+      "content": "1. **宏观检查**： - 伤痕形态 - 大小测量 - 位置记录 2. **显微镜检查**： - 组织学变化 - 细胞损伤 - 炎症反应",
+      "summary": "1. **宏观检查**： - 伤痕形态 - 大小测量 - 位置记录 2. **显微镜检查**： - 组织学变化 - 细胞损伤 - 炎症反应",
+      "data_type": "forensic",
+      "keywords": [
+        "形态学分析"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337679",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798445",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337683",
+      "updated_at": "2026-04-20T13:15:45.337683"
+    },
+    {
+      "id": "2919ba62b00bf8999624db4f57ea0fcf",
+      "title": "实验室检查",
+      "content": "1. **生物力学**： - 力的测算 - 能量分析 - 模拟实验 2. **影像学**： - X线检查 - CT扫描 - 三维重建",
+      "summary": "1. **生物力学**： - 力的测算 - 能量分析 - 模拟实验 2. **影像学**： - X线检查 - CT扫描 - 三维重建",
+      "data_type": "forensic",
+      "keywords": [
+        "实验室检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337698",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798448",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337701",
+      "updated_at": "2026-04-20T13:15:45.337701"
+    },
+    {
+      "id": "af98bd38458437efa914f9eb761f5845",
+      "title": "生前伤vs死后伤",
+      "content": "1. **生前伤特征**： - 生活反应 - 出血明显 - 炎症反应 2. **死后伤特征**： - 无生活反应 - 出血少 - 无炎症",
+      "summary": "1. **生前伤特征**： - 生活反应 - 出血明显 - 炎症反应 2. **死后伤特征**： - 无生活反应 - 出血少 - 无炎症",
+      "data_type": "forensic",
+      "keywords": [
+        "生前伤",
+        "死后伤"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337717",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798452",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337722",
+      "updated_at": "2026-04-20T13:15:45.337722"
+    },
+    {
+      "id": "34b56ac1d59caf8a3690a62583af9121",
+      "title": "原发伤vs继发伤",
+      "content": "1. **原发伤**： - 直接外力造成 - 严重致命 2. **继发伤**： - 后果损伤 - 并发症 - 医源性",
+      "summary": "1. **原发伤**： - 直接外力造成 - 严重致命 2. **继发伤**： - 后果损伤 - 并发症 - 医源性",
+      "data_type": "forensic",
+      "keywords": [
+        "继发伤",
+        "原发伤"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337737",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798455",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337741",
+      "updated_at": "2026-04-20T13:15:45.337742"
+    },
+    {
+      "id": "94bc0a805696930b5a33d2fe03c03b50",
+      "title": "致命伤vs非致命伤",
+      "content": "1. **致命伤**： - 重要器官 - 大血管 - 神经中枢 2. **非致命伤**： - 非重要部位 - 轻度损伤 - 可恢复",
+      "summary": "1. **致命伤**： - 重要器官 - 大血管 - 神经中枢 2. **非致命伤**： - 非重要部位 - 轻度损伤 - 可恢复",
+      "data_type": "forensic",
+      "keywords": [
+        "非致命伤",
+        "致命伤"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\成伤机制.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.337756",
+        "file_size": 4439,
+        "page_num": null,
+        "checksum": "11a88daeab75c49d65a0b78188d9dda2"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798459",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.337760",
+      "updated_at": "2026-04-20T13:15:45.337760"
+    },
+    {
+      "id": "46e52d03593b98830572406500b1bfe1",
+      "title": "亨利氏指紋分類法",
+      "content": "- **斗形紋**：紋型線、雙箕形紋、囊形紋、雜形紋 - **箕形紋**：正箕形紋、反箕形紋 - **弧形紋**：弧形紋、帳形紋",
+      "summary": "- **斗形紋**：紋型線、雙箕形紋、囊形紋、雜形紋 - **箕形紋**：正箕形紋、反箕形紋 - **弧形紋**：弧形紋、帳形紋",
+      "data_type": "forensic",
+      "keywords": [
+        "亨利氏指紋分類法"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\指纹.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.339183",
+        "file_size": 1920,
+        "page_num": null,
+        "checksum": "b767d2834d8d4e68a116d4871d1878d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798462",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.339186",
+      "updated_at": "2026-04-20T13:15:45.339186"
+    },
+    {
+      "id": "8f81f90107f1736310647baedebcf9c2",
+      "title": "法医学应用",
+      "content": "- **身分辨識**：災區受難者、迷路者的身份辨識 - **犯罪偵查**：嫌疑者與犯罪現場指紋比對、刑案現場重建 - **代替印章**：結婚證書、遺書等文件上的指紋有一定的法定效力",
+      "summary": "- **身分辨識**：災區受難者、迷路者的身份辨識 - **犯罪偵查**：嫌疑者與犯罪現場指紋比對、刑案現場重建 - **代替印章**：結婚證書、遺書等文件上的指紋有一定的法定效力",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医学应用"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\指纹.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.339201",
+        "file_size": 1920,
+        "page_num": null,
+        "checksum": "b767d2834d8d4e68a116d4871d1878d4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798465",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.339207",
+      "updated_at": "2026-04-20T13:15:45.339207"
+    },
+    {
+      "id": "ed2bd713970ef238ac4a963ed541b37f",
+      "title": "性侵犯鉴定",
+      "content": "1. **性虐待**： - 猥亵 - 性侵犯 - 性剥削 2. **检查**： - 外阴检查 - 精液检测 - DNA检测",
+      "summary": "1. **性虐待**： - 猥亵 - 性侵犯 - 性剥削 2. **检查**： - 外阴检查 - 精液检测 - DNA检测",
+      "data_type": "forensic",
+      "keywords": [
+        "性侵犯鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\未成年人保护.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.340707",
+        "file_size": 2019,
+        "page_num": null,
+        "checksum": "26ad709b95703fa0dbfb647567167a60"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798469",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.340711",
+      "updated_at": "2026-04-20T13:15:45.340712"
+    },
+    {
+      "id": "8df45900f4a4f6a81fe2269e39dd7c3a",
+      "title": "按致伤物性质",
+      "content": "1. **钝器伤**： - 挫伤 - 挫裂伤 - 骨折 2. **锐器伤**： - 切创 - 刺创 - 砍创 3. **火器伤**： - 枪弹伤 - 爆炸伤",
+      "summary": "1. **钝器伤**： - 挫伤 - 挫裂伤 - 骨折 2. **锐器伤**： - 切创 - 刺创 - 砍创 3. **火器伤**： - 枪弹伤 - 爆炸伤",
+      "data_type": "forensic",
+      "keywords": [
+        "按致伤物性质"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\机械性损伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.342327",
+        "file_size": 2186,
+        "page_num": null,
+        "checksum": "2784d897dea92fccc9e918e972065543"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798472",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.342332",
+      "updated_at": "2026-04-20T13:15:45.342332"
+    },
+    {
+      "id": "3b807e082c38f13714ec47bd66cb80d8",
+      "title": "按损伤形态",
+      "content": "1. **表皮剥脱** 2. **皮下出血** 3. **挫伤** 4. **裂伤** 5. **骨折** 6. **内脏损伤\"",
+      "summary": "1. **表皮剥脱** 2. **皮下出血** 3. **挫伤** 4. **裂伤** 5. **骨折** 6. **内脏损伤\"",
+      "data_type": "forensic",
+      "keywords": [
+        "按损伤形态"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\机械性损伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.342351",
+        "file_size": 2186,
+        "page_num": null,
+        "checksum": "2784d897dea92fccc9e918e972065543"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798476",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.342354",
+      "updated_at": "2026-04-20T13:15:45.342355"
+    },
+    {
+      "id": "d3dd6ef9c89c356fd83a73a7018b05a2",
+      "title": "损伤程度鉴定",
+      "content": "1. **轻微伤**： - 局部软组织损伤 - 轻度功能障碍 2. **轻伤**： - 明显组织损伤 - 功能障碍 3. **重伤**： - 严重组织破坏 - 严重功能障碍 - 危及生命",
+      "summary": "1. **轻微伤**： - 局部软组织损伤 - 轻度功能障碍 2. **轻伤**： - 明显组织损伤 - 功能障碍 3. **重伤**： - 严重组织破坏 - 严重功能障碍 - 危及生命",
+      "data_type": "forensic",
+      "keywords": [
+        "损伤程度鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\机械性损伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.342373",
+        "file_size": 2186,
+        "page_num": null,
+        "checksum": "2784d897dea92fccc9e918e972065543"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798479",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.342376",
+      "updated_at": "2026-04-20T13:15:45.342377"
+    },
+    {
+      "id": "601b0605ffb0878cda9234cd911333cf",
+      "title": "堵塞呼吸道",
+      "content": "1. **捂死**： - 手或物品捂住口鼻 - 阻止呼吸 2. **闷死**： - 胸部受压 - 呼吸运动受限 3. **异物堵塞**： - 异物吸入 - 呼吸道梗阻",
+      "summary": "1. **捂死**： - 手或物品捂住口鼻 - 阻止呼吸 2. **闷死**： - 胸部受压 - 呼吸运动受限 3. **异物堵塞**： - 异物吸入 - 呼吸道梗阻",
+      "data_type": "forensic",
+      "keywords": [
+        "堵塞呼吸道"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\机械性窒息.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.343819",
+        "file_size": 2884,
+        "page_num": null,
+        "checksum": "d28835a60f8615ca60f59d20acafc226"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798494",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.343822",
+      "updated_at": "2026-04-20T13:15:45.343823"
+    },
+    {
+      "id": "a479b8787c54823ebb5e06b68dcc8f40",
+      "title": "阻碍呼吸运动",
+      "content": "1. **挤压死**： - 胸部受压 - 无法呼吸 2. **体位性窒息**： - 特殊体位 - 呼吸受限",
+      "summary": "1. **挤压死**： - 胸部受压 - 无法呼吸 2. **体位性窒息**： - 特殊体位 - 呼吸受限",
+      "data_type": "forensic",
+      "keywords": [
+        "阻碍呼吸运动"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\机械性窒息.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.343838",
+        "file_size": 2884,
+        "page_num": null,
+        "checksum": "d28835a60f8615ca60f59d20acafc226"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798498",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.343841",
+      "updated_at": "2026-04-20T13:15:45.343842"
+    },
+    {
+      "id": "0cdabc9c214b08a9f95fa98d3a2abfaf",
+      "title": "眼玻璃体钾离子",
+      "content": "1. **原理**： - 死后钾离子浓度升高 - 相对稳定 2. **公式**： - 死亡时间 = [K+] - 5.26 / 0.17 3. **价值**： - 早期较准确 - 不受环境影响",
+      "summary": "1. **原理**： - 死后钾离子浓度升高 - 相对稳定 2. **公式**： - 死亡时间 = [K+] - 5.26 / 0.17 3. **价值**： - 早期较准确 - 不受环境影响",
+      "data_type": "forensic",
+      "keywords": [
+        "眼玻璃体钾离子"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\死亡时间推断.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.345485",
+        "file_size": 3288,
+        "page_num": null,
+        "checksum": "87abfafe8fb546aaa67de67763962805"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798501",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.345488",
+      "updated_at": "2026-04-20T13:15:45.345488"
+    },
+    {
+      "id": "7f465640b8388810c2e7c76805a29be2",
+      "title": "脑脊液酶学",
+      "content": "1. **酶活性变化**： - 乳酸脱氢酶 - 谷草转氨酶 2. **推断价值**： - 辅助方法 - 需结合其他",
+      "summary": "1. **酶活性变化**： - 乳酸脱氢酶 - 谷草转氨酶 2. **推断价值**： - 辅助方法 - 需结合其他",
+      "data_type": "forensic",
+      "keywords": [
+        "脑脊液酶学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\死亡时间推断.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.345503",
+        "file_size": 3288,
+        "page_num": null,
+        "checksum": "87abfafe8fb546aaa67de67763962805"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798505",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.345506",
+      "updated_at": "2026-04-20T13:15:45.345506"
+    },
+    {
+      "id": "5edffb9fa217f7b0b7160526599004f6",
+      "title": "死亡时间推断",
+      "content": "1. **尸温测量**： - 直肠温度 - 肝脏温度 - 肝脏温度 2. **尸斑观察**： - 颜色深浅 - 指压反应 - 分布范围 3. **尸僵检查**： - 形成程度 - 缓解情况 - 受累部位",
+      "summary": "1. **尸温测量**： - 直肠温度 - 肝脏温度 - 肝脏温度 2. **尸斑观察**： - 颜色深浅 - 指压反应 - 分布范围 3. **尸僵检查**： - 形成程度 - 缓解情况 - 受累部位",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\死后变化.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.347133",
+        "file_size": 2166,
+        "page_num": null,
+        "checksum": "e65361843b9ee02dd8c9d3552830aa78"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798508",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.347137",
+      "updated_at": "2026-04-20T13:15:45.347137"
+    },
+    {
+      "id": "aae06de3d94380bc126f416a694a3266",
+      "title": "死亡方式判断",
+      "content": "1. **体位变化**： - 尸体位置 - 是否被移动 - 体位痕迹 2. **损伤痕迹**： - 保护痕迹 - 对抗痕迹 - 制作痕迹",
+      "summary": "1. **体位变化**： - 尸体位置 - 是否被移动 - 体位痕迹 2. **损伤痕迹**： - 保护痕迹 - 对抗痕迹 - 制作痕迹",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡方式判断",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\死后变化.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.347152",
+        "file_size": 2166,
+        "page_num": null,
+        "checksum": "e65361843b9ee02dd8c9d3552830aa78"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798512",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.347155",
+      "updated_at": "2026-04-20T13:15:45.347155"
+    },
+    {
+      "id": "7d2f93016926c0051cc463b0a44d1e4b",
+      "title": "个体特征推断",
+      "content": "1. **性别判定**： - 骨盆形态 - 颅骨特征 - 其他骨骼 2. **年龄推断**： - 骨骺融合 - 牙齿磨耗 - 骨质改变 3. **身高推断**： - 长骨测量 - 回归公式 - 误差范围 4. **种族判定**： - 颅骨特征 - 形态测量 - 统计分析",
+      "summary": "1. **性别判定**： - 骨盆形态 - 颅骨特征 - 其他骨骼 2. **年龄推断**： - 骨骺融合 - 牙齿磨耗 - 骨质改变 3. **身高推断**： - 长骨测量 - 回归公式 - 误差范围 4. **种族判定**： - 颅骨特征 - 形态测量 - 统计分析",
+      "data_type": "forensic",
+      "keywords": [
+        "个体特征推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医人类学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.350073",
+        "file_size": 3426,
+        "page_num": null,
+        "checksum": "5cbc37056e4c8449792b72e406f6c742"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798518",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.350077",
+      "updated_at": "2026-04-20T13:15:45.350077"
+    },
+    {
+      "id": "bc5f7d73ed3baa9ada30f24edb2e846b",
+      "title": "大规模事件",
+      "content": "1. **空难**： - 骨骼残骸 - 个体识别 2. **自然灾害**： - 地震、洪水 - 骨骼识别 3. **恐怖袭击**： - 爆炸案件 - 骨骼鉴定",
+      "summary": "1. **空难**： - 骨骼残骸 - 个体识别 2. **自然灾害**： - 地震、洪水 - 骨骼识别 3. **恐怖袭击**： - 爆炸案件 - 骨骼鉴定",
+      "data_type": "forensic",
+      "keywords": [
+        "大规模事件"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医人类学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.350167",
+        "file_size": 3426,
+        "page_num": null,
+        "checksum": "5cbc37056e4c8449792b72e406f6c742"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798522",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.350172",
+      "updated_at": "2026-04-20T13:15:45.350172"
+    },
+    {
+      "id": "cad3c28fd6cd8ac0eb3ec33667f2f55f",
+      "title": "形态学方法",
+      "content": "1. **肉眼观察**： - 形态特征 - 大小测量 2. **测量分析**： - 线性测量 - 角度测量 3. **比较分析**： - 标准比对 - 统计分析",
+      "summary": "1. **肉眼观察**： - 形态特征 - 大小测量 2. **测量分析**： - 线性测量 - 角度测量 3. **比较分析**： - 标准比对 - 统计分析",
+      "data_type": "forensic",
+      "keywords": [
+        "形态学方法"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医人类学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.350210",
+        "file_size": 3426,
+        "page_num": null,
+        "checksum": "5cbc37056e4c8449792b72e406f6c742"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798525",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.350214",
+      "updated_at": "2026-04-20T13:15:45.350214"
+    },
+    {
+      "id": "35f6d44df95a7a3e2f6d0004518133ed",
+      "title": "影像学方法",
+      "content": "1. **X光检查**： - 内部结构 - 骨骼成熟 2. **CT扫描**： - 三维重建 - 精确测量 3. **MRI**： - 软组织 - 髓腔结构",
+      "summary": "1. **X光检查**： - 内部结构 - 骨骼成熟 2. **CT扫描**： - 三维重建 - 精确测量 3. **MRI**： - 软组织 - 髓腔结构",
+      "data_type": "forensic",
+      "keywords": [
+        "影像学方法"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医人类学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.350229",
+        "file_size": 3426,
+        "page_num": null,
+        "checksum": "5cbc37056e4c8449792b72e406f6c742"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798529",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.350232",
+      "updated_at": "2026-04-20T13:15:45.350232"
+    },
+    {
+      "id": "9100c21de8d9efe489017d754dc724db",
+      "title": "分子生物学方法",
+      "content": "1. **DNA分析**： - 线粒体DNA - 核DNA 2. **同位素分析**： - 地理来源 - 饮食结构",
+      "summary": "1. **DNA分析**： - 线粒体DNA - 核DNA 2. **同位素分析**： - 地理来源 - 饮食结构",
+      "data_type": "forensic",
+      "keywords": [
+        "分子生物学方法"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医人类学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.350246",
+        "file_size": 3426,
+        "page_num": null,
+        "checksum": "5cbc37056e4c8449792b72e406f6c742"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798532",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.350250",
+      "updated_at": "2026-04-20T13:15:45.350250"
+    },
+    {
+      "id": "39d6e48140fc3c0f001ad02d7ba36447",
+      "title": "血清学方法",
+      "content": "1. **凝集反应**： - 直接凝集 - 间接凝集 - 凝集抑制 2. **沉淀反应**： - 环状沉淀 - 双向扩散 - 免疫电泳 3. **标记技术**： - 荧光标记 - 酶标记 - 放射标记",
+      "summary": "1. **凝集反应**： - 直接凝集 - 间接凝集 - 凝集抑制 2. **沉淀反应**： - 环状沉淀 - 双向扩散 - 免疫电泳 3. **标记技术**： - 荧光标记 - 酶标记 - 放射标记",
+      "data_type": "forensic",
+      "keywords": [
+        "血清学方法"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医免疫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.351855",
+        "file_size": 3802,
+        "page_num": null,
+        "checksum": "ef98d7e7c40fd56a5de39a2894fab0f1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798536",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.351859",
+      "updated_at": "2026-04-20T13:15:45.351859"
+    },
+    {
+      "id": "5057d454b403d83633c00e0d459190c5",
+      "title": "唾液斑鉴定",
+      "content": "1. **淀粉酶**： - 活性检测 - 定量分析 - 证据支持 2. **分泌型**： - ABH抗原 - 分泌能力 - 个体识别",
+      "summary": "1. **淀粉酶**： - 活性检测 - 定量分析 - 证据支持 2. **分泌型**： - ABH抗原 - 分泌能力 - 个体识别",
+      "data_type": "forensic",
+      "keywords": [
+        "唾液斑鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医免疫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.351937",
+        "file_size": 3802,
+        "page_num": null,
+        "checksum": "ef98d7e7c40fd56a5de39a2894fab0f1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798539",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.351940",
+      "updated_at": "2026-04-20T13:15:45.351940"
+    },
+    {
+      "id": "5b4699cc2f99c8a7150332b2d9368573",
+      "title": "免疫PCR",
+      "content": "1. **原理**： - 免疫反应+PCR - 极高灵敏度 - 定量检测 2. **应用**： - 微量物证 - 陈旧检材 - 复杂样本",
+      "summary": "1. **原理**： - 免疫反应+PCR - 极高灵敏度 - 定量检测 2. **应用**： - 微量物证 - 陈旧检材 - 复杂样本",
+      "data_type": "forensic",
+      "keywords": [
+        "免疫"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医免疫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.351958",
+        "file_size": 3802,
+        "page_num": null,
+        "checksum": "ef98d7e7c40fd56a5de39a2894fab0f1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798543",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.351961",
+      "updated_at": "2026-04-20T13:15:45.351962"
+    },
+    {
+      "id": "7019f94455c8b6134e6fcdf9c58f3525",
+      "title": "蛋白质组学",
+      "content": "1. **质谱技术**： - 蛋白质鉴定 - 生物标记 - 个体识别 2. **应用前景**： - 体液鉴定 - 组织来源 - 时间推断",
+      "summary": "1. **质谱技术**： - 蛋白质鉴定 - 生物标记 - 个体识别 2. **应用前景**： - 体液鉴定 - 组织来源 - 时间推断",
+      "data_type": "forensic",
+      "keywords": [
+        "蛋白质组学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医免疫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.351976",
+        "file_size": 3802,
+        "page_num": null,
+        "checksum": "ef98d7e7c40fd56a5de39a2894fab0f1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798546",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.351980",
+      "updated_at": "2026-04-20T13:15:45.351980"
+    },
+    {
+      "id": "0a097023cb1b4447d945ac3660c03b80",
+      "title": "实验室标准",
+      "content": "1. **操作规范**： - 标准流程 - 质控样本 - 结果验证 2. **设备维护**： - 定期校准 - 性能验证 - 故障排除",
+      "summary": "1. **操作规范**： - 标准流程 - 质控样本 - 结果验证 2. **设备维护**： - 定期校准 - 性能验证 - 故障排除",
+      "data_type": "forensic",
+      "keywords": [
+        "实验室标准"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医免疫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.351998",
+        "file_size": 3802,
+        "page_num": null,
+        "checksum": "ef98d7e7c40fd56a5de39a2894fab0f1"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798549",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.352003",
+      "updated_at": "2026-04-20T13:15:45.352003"
+    },
+    {
+      "id": "b79c35629784b53e4b5ceeb87f435a20",
+      "title": "法医口腔学",
+      "content": "法医口腔学（Forensic dentistry, forensic odontology）为一种合适处理、检测、评估口腔学（牙科）证据，以对司法审讯中提供评价的学科。",
+      "summary": "法医口腔学（Forensic dentistry, forensic odontology）为一种合适处理、检测、评估口腔学（牙科）证据，以对司法审讯中提供评价的学科。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医口腔学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医口腔学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.354742",
+        "file_size": 1455,
+        "page_num": null,
+        "checksum": "0dfc729e3e6391162bf926a08493e4ff"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798553",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.354747",
+      "updated_at": "2026-04-20T13:15:45.354747"
+    },
+    {
+      "id": "d85ce07f2142138b43b5d23a575e677b",
+      "title": "六大主要方向",
+      "content": "1. **人类残骸的鉴定工作** 2. **重大灾难后的鉴定工作** 3. **咬痕的评估工作** 4. **虐待案件的评估工作** 5. **涉及医疗事故的民事案件** 6. **年龄测试**",
+      "summary": "1. **人类残骸的鉴定工作** 2. **重大灾难后的鉴定工作** 3. **咬痕的评估工作** 4. **虐待案件的评估工作** 5. **涉及医疗事故的民事案件** 6. **年龄测试**",
+      "data_type": "forensic",
+      "keywords": [
+        "六大主要方向"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医口腔学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.354823",
+        "file_size": 1455,
+        "page_num": null,
+        "checksum": "0dfc729e3e6391162bf926a08493e4ff"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798556",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.354826",
+      "updated_at": "2026-04-20T13:15:45.354827"
+    },
+    {
+      "id": "e031060429e0afee8a912f562322fa69",
+      "title": "性侵犯鉴定",
+      "content": "1. **外阴检查**： - 损伤情况 - 异物检查 2. **阴道检查**： - 损伤情况 - 精液检测 - DNA检测 3. **处女膜鉴定**： - 处女膜形态 - 破裂情况 - 陈旧性判断",
+      "summary": "1. **外阴检查**： - 损伤情况 - 异物检查 2. **阴道检查**： - 损伤情况 - 精液检测 - DNA检测 3. **处女膜鉴定**： - 处女膜形态 - 破裂情况 - 陈旧性判断",
+      "data_type": "forensic",
+      "keywords": [
+        "性侵犯鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医妇产科.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.356587",
+        "file_size": 4372,
+        "page_num": null,
+        "checksum": "f05ead5fb797a9417671a7b5ef8ad80a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798560",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.356591",
+      "updated_at": "2026-04-20T13:15:45.356591"
+    },
+    {
+      "id": "efb5b53dd96b3ecfd517da026a34bf14",
+      "title": "性骚扰鉴定",
+      "content": "1. **身体检查**： - 接触部位 - 损伤情况 2. **物证采集**： - 纤维 - 唾液 - DNA",
+      "summary": "1. **身体检查**： - 接触部位 - 损伤情况 2. **物证采集**： - 纤维 - 唾液 - DNA",
+      "data_type": "forensic",
+      "keywords": [
+        "性骚扰鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医妇产科.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.356605",
+        "file_size": 4372,
+        "page_num": null,
+        "checksum": "f05ead5fb797a9417671a7b5ef8ad80a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798563",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.356609",
+      "updated_at": "2026-04-20T13:15:45.356609"
+    },
+    {
+      "id": "4c4ebc5836251e97cde1e7d0ae821d17",
+      "title": "DNA鉴定",
+      "content": "1. **STR分析**： - 多位点检测 - 父权指数 - 父权概率 2. **Y染色体**： - 父系鉴定 - 同一父系",
+      "summary": "1. **STR分析**： - 多位点检测 - 父权指数 - 父权概率 2. **Y染色体**： - 父系鉴定 - 同一父系",
+      "data_type": "forensic",
+      "keywords": [
+        "鉴定"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医妇产科.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.356645",
+        "file_size": 4372,
+        "page_num": null,
+        "checksum": "f05ead5fb797a9417671a7b5ef8ad80a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798567",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.356649",
+      "updated_at": "2026-04-20T13:15:45.356649"
+    },
+    {
+      "id": "e472a98c6f97bcfdc11b0a40c2d1fc97",
+      "title": "手术并发症",
+      "content": "1. **人流并发症**： - 子宫穿孔 - 感染 - 出血 2. **引产并发症**： - 产道损伤 - 感染 - 出血",
+      "summary": "1. **人流并发症**： - 子宫穿孔 - 感染 - 出血 2. **引产并发症**： - 产道损伤 - 感染 - 出血",
+      "data_type": "forensic",
+      "keywords": [
+        "手术并发症"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医妇产科.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.356735",
+        "file_size": 4372,
+        "page_num": null,
+        "checksum": "f05ead5fb797a9417671a7b5ef8ad80a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798570",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.356738",
+      "updated_at": "2026-04-20T13:15:45.356738"
+    },
+    {
+      "id": "a9813fed1807da4ce46e2ffc4b6ba1c8",
+      "title": "法医学分科",
+      "content": "常见的法医学分科包括： - **法医病理学**：研究死亡原因、死亡方式和犯罪手法等 - **临床法医学**：研究活体损伤鉴定 - **法医毒理学**：研究与法律有关的中毒问题 - **法医精神病学**：研究精神状态与法律责任 - **法医物证学**：研究生物物证的个人识别",
+      "summary": "常见的法医学分科包括： - **法医病理学**：研究死因、死亡方式和犯罪手法等 - **临床法医学**：研究活体损伤鉴定 - **法医毒理学**：研究与法律有关的中毒问题 - **法医精神病学**：研究精神状态与法律责任 - **法医物证学**：研究生物物证的个人识别",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医学分科"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.358970",
+        "file_size": 2339,
+        "page_num": null,
+        "checksum": "da8a9f0e3e36258eea674761a8269487"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798574",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.358974",
+      "updated_at": "2026-04-20T13:15:45.358975"
+    },
+    {
+      "id": "c97f2c4cbe8c9646a073aa44e3432372",
+      "title": "多层螺旋CT",
+      "content": "1. **快速扫描**： - 时间缩短 - 运动伪影少 2. **三维重建**： - 立体成像 - 多角度观察",
+      "summary": "1. **快速扫描**： - 时间缩短 - 运动伪影少 2. **三维重建**： - 立体成像 - 多角度观察",
+      "data_type": "forensic",
+      "keywords": [
+        "多层螺旋"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医影像学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.360813",
+        "file_size": 3165,
+        "page_num": null,
+        "checksum": "19c9b17ebe80937d600e311045abb4fb"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798577",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.360818",
+      "updated_at": "2026-04-20T13:15:45.360818"
+    },
+    {
+      "id": "6ba26d853beea19d52601d4c32c887ea",
+      "title": "MRI新技术",
+      "content": "1. **功能MRI**： - 脑功能 - 活化检测 2. **弥散张量**： - 白质纤维 - 损伤诊断",
+      "summary": "1. **功能MRI**： - 脑功能 - 活化检测 2. **弥散张量**： - 白质纤维 - 损伤诊断",
+      "data_type": "forensic",
+      "keywords": [
+        "新技术"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医影像学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.360832",
+        "file_size": 3165,
+        "page_num": null,
+        "checksum": "19c9b17ebe80937d600e311045abb4fb"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798581",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.360837",
+      "updated_at": "2026-04-20T13:15:45.360837"
+    },
+    {
+      "id": "e04e5169468cda186a57ac5653f6b59f",
+      "title": "微生物特征",
+      "content": "1. **普遍存在**： - 环境 - 人体 - 物体表面 2. **物种特异性**： - 特定环境 - 特定宿主 - 特定时间 3. **可检测性**： - 培养方法 - 分子检测 - 快速鉴定",
+      "summary": "1. **普遍存在**： - 环境 - 人体 - 物体表面 2. **物种特异性**： - 特定环境 - 特定宿主 - 特定时间 3. **可检测性**： - 培养方法 - 分子检测 - 快速鉴定",
+      "data_type": "forensic",
+      "keywords": [
+        "微生物特征"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医微生物学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.362358",
+        "file_size": 4103,
+        "page_num": null,
+        "checksum": "c5c2e61f87138ce665060eca3a54fb4a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798584",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.362363",
+      "updated_at": "2026-04-20T13:15:45.362363"
+    },
+    {
+      "id": "70314d8d2d09fa6a8a1d064531e3d9a6",
+      "title": "死亡时间推断",
+      "content": "1. **腐败微生物**： - 细菌群落 - 演替规律 - 时间推断 2. **肠道菌群**： - 死后变化 - 分解过程 - 时间标记 3. **环境微生物**： - 土壤微生物 - 水体微生物 - 环境标记",
+      "summary": "1. **腐败微生物**： - 细菌群落 - 演替规律 - 时间推断 2. **肠道菌群**： - 死后变化 - 分解过程 - 时间标记 3. **环境微生物**： - 土壤微生物 - 水体微生物 - 环境标记",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医微生物学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.362388",
+        "file_size": 4103,
+        "page_num": null,
+        "checksum": "c5c2e61f87138ce665060eca3a54fb4a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798587",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.362393",
+      "updated_at": "2026-04-20T13:15:45.362393"
+    },
+    {
+      "id": "5db46b538dc3ce8ef5ce3e16f8b6dd6b",
+      "title": "宏基因组学",
+      "content": "1. **测序技术**： - 高通量测序 - 微生物组 - 全面分析 2. **生物信息**： - 数据分析 - 物种鉴定 - 功能预测",
+      "summary": "1. **测序技术**： - 高通量测序 - 微生物组 - 全面分析 2. **生物信息**： - 数据分析 - 物种鉴定 - 功能预测",
+      "data_type": "forensic",
+      "keywords": [
+        "宏基因组学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医微生物学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.362567",
+        "file_size": 4103,
+        "page_num": null,
+        "checksum": "c5c2e61f87138ce665060eca3a54fb4a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798591",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.362570",
+      "updated_at": "2026-04-20T13:15:45.362571"
+    },
+    {
+      "id": "6af9e64ca3596964133b8c54c3062561",
+      "title": "MRI检查",
+      "content": "1. **软组织**： - 最佳显示 - 组织对比 2. **血管成像**： - 血管损伤 - 血管异常",
+      "summary": "1. **软组织**： - 最佳显示 - 组织对比 2. **血管成像**： - 血管损伤 - 血管异常",
+      "data_type": "forensic",
+      "keywords": [
+        "检查"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医放射学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.364239",
+        "file_size": 2932,
+        "page_num": null,
+        "checksum": "9739bd2cbb302af8105aa6796659b038"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798594",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.364242",
+      "updated_at": "2026-04-20T13:15:45.364242"
+    },
+    {
+      "id": "9f2320914fc57da4c7b179f7f7b4e486",
+      "title": "放射影像档案",
+      "content": "1. **生前记录**： - 医疗影像 - 比对基础 2. **死后影像**： - 影像存档 - 后续分析",
+      "summary": "1. **生前记录**： - 医疗影像 - 比对基础 2. **死后影像**： - 影像存档 - 后续分析",
+      "data_type": "forensic",
+      "keywords": [
+        "放射影像档案"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医放射学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.364297",
+        "file_size": 2932,
+        "page_num": null,
+        "checksum": "9739bd2cbb302af8105aa6796659b038"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798598",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.364302",
+      "updated_at": "2026-04-20T13:15:45.364302"
+    },
+    {
+      "id": "ccd7621e6a2053adaf74cc46c7f0579d",
+      "title": "法医昆虫学",
+      "content": "法醫昆蟲學（Forensic entomology）為應用昆蟲及其他自然科學的理論與技術，研究並解決司法實踐中有關昆蟲問題的一門科學。",
+      "summary": "法醫昆蟲學（Forensic entomology）為應用昆蟲及其他自然科學的理論與技術，研究並解決司法實踐中有關昆蟲問題的一門科學。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医昆虫学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医昆虫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.365607",
+        "file_size": 1841,
+        "page_num": null,
+        "checksum": "04a91b433541eb5fc611977faadd8126"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798601",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.365612",
+      "updated_at": "2026-04-20T13:15:45.365612"
+    },
+    {
+      "id": "06b3a6198db6ccddefbcf3362c2e6f9a",
+      "title": "麗蠅（Calliphoridae）",
+      "content": "- **最先与屍體接觸的昆蟲** - 可以在1.6公里以外的地方聞到屍體的氣味 - 每次產卵超過100顆，一生約可產下2,000顆 - 由卵孵化成麗蠅幼蟲約需最多一天的時間",
+      "summary": "- **最先与屍體接觸的昆蟲** - 可以在1.6公里以外的地方聞到屍體的氣味 - 每次產卵超過100顆，一生約可產下2,000顆 - 由卵孵化成麗蠅幼蟲約需最多一天的時間",
+      "data_type": "forensic",
+      "keywords": [
+        "麗蠅"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医昆虫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.365653",
+        "file_size": 1841,
+        "page_num": null,
+        "checksum": "04a91b433541eb5fc611977faadd8126"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798604",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.365657",
+      "updated_at": "2026-04-20T13:15:45.365657"
+    },
+    {
+      "id": "f39f6e2c8af7e57cd8847e464ea26ad6",
+      "title": "黑水虻（Hermetia illucens）",
+      "content": "- 俗稱Black Soldier Fly - 生存力強 - 強項是搶奪蛆蟲的食物——腐肉，進而驅逐蠅蛆",
+      "summary": "- 俗稱Black Soldier Fly - 生存力強 - 強項是搶奪蛆蟲的食物——腐肉，進而驅逐蠅蛆",
+      "data_type": "forensic",
+      "keywords": [
+        "黑水虻"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医昆虫学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.365689",
+        "file_size": 1841,
+        "page_num": null,
+        "checksum": "04a91b433541eb5fc611977faadd8126"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798608",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.365693",
+      "updated_at": "2026-04-20T13:15:45.365693"
+    },
+    {
+      "id": "02131eaf1cba16b4a5ca0612a35f0849",
+      "title": "实验室分析",
+      "content": "1. **种类鉴定**： - 形态鉴定 - 分子鉴定 - 确认种类 2. **发育分析**： - 测量体长 - 判断龄期 - 计算时间",
+      "summary": "1. **种类鉴定**： - 形态鉴定 - 分子鉴定 - 确认种类 2. **发育分析**： - 测量体长 - 判断龄期 - 计算时间",
+      "data_type": "forensic",
+      "keywords": [
+        "实验室分析"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医昆虫学应用.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.367719",
+        "file_size": 4163,
+        "page_num": null,
+        "checksum": "aed00b6916e4594ff9cb39b5bf1f9ca0"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798611",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.367723",
+      "updated_at": "2026-04-20T13:15:45.367723"
+    },
+    {
+      "id": "6cf16fd772c959c3d93402617a05bd81",
+      "title": "法医毒理学",
+      "content": "法医毒理学（Forensic toxicology）是一门主要应用毒理学及有关学科的理论和技术，研究与法律有关的自杀、他杀和意外或灾害事故引起中毒的学科。",
+      "summary": "法医毒理学（Forensic toxicology）是一门主要应用毒理学及有关学科的理论和技术，研究与法律有关的自杀、他杀和意外或灾害事故引起中毒的学科。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "法医毒理学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医毒理学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.371047",
+        "file_size": 1586,
+        "page_num": null,
+        "checksum": "a89f268a5beb9f7e1f45f21bb690e4fc"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798615",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.371052",
+      "updated_at": "2026-04-20T13:15:45.371053"
+    },
+    {
+      "id": "da55df726765eaf6c057559171c3db3b",
+      "title": "常见毒物类别",
+      "content": "- 杀虫剂中毒（有机磷、除草剂等） - 药物中毒（安眠药、麻醉药等） - 酒精中毒 - 重金属中毒（铅、汞、砷等） - 有毒气体（一氧化碳、氰化物等） - 动植物毒素",
+      "summary": "- 农药中毒（有机磷、除草剂等） - 药物中毒（安眠药、麻醉药等） - 酒精中毒 - 重金属中毒（铅、汞、砷等） - 有毒气体（一氧化碳、氰化物等） - 动植物毒素",
+      "data_type": "forensic",
+      "keywords": [
+        "常见毒物类别",
+        "毒物"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医毒理学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.371114",
+        "file_size": 1586,
+        "page_num": null,
+        "checksum": "a89f268a5beb9f7e1f45f21bb690e4fc"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798618",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.371118",
+      "updated_at": "2026-04-20T13:15:45.371118"
+    },
+    {
+      "id": "a6be1ad66bbf06f95d408db46fbda2aa",
+      "title": "法医病理学",
+      "content": "法医病理学（forensic pathology）是病理学的一个分支，是一门运用病理学知识，对尸表、尸体进行检验，进而对死亡原因、死亡方式和犯罪手法等作出解释的学科。 验尸通常是最主要的法医病理学检验内容，并经常应用到法律和司法案件中。法医病理学家通常被要求对某一尸体或相关证据的状态进行分析并作出权威结论。",
+      "summary": "法医病理学（forensic pathology）是病理学的一个分支，是一门运用病理学知识，对尸表、尸体进行检验，进而对死因、死亡方式和犯罪手法等作出解释的学科。 验尸通常是最主要的法医病理学检验内容，并经常应用到法律和司法案件中。法医病理学家通常被要求对某一尸体或相关证据的状态进行分析并作出权威结论。",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "尸体",
+        "法医病理学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医病理学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.379679",
+        "file_size": 1530,
+        "page_num": null,
+        "checksum": "e5daec4512aac33d437b92c4374285be"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798621",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.379684",
+      "updated_at": "2026-04-20T13:15:45.379685"
+    },
+    {
+      "id": "04e748c30aaedbf73a26b3830213ea80",
+      "title": "主要工作内容",
+      "content": "**死亡时间推断**：通过尸体现象、体温变化、尸斑、尸僵等推断死亡时间。 **死亡原因鉴定**：确定导致死亡的根本原因，如疾病、损伤、中毒等。 **死亡方式判断**：区分自杀、他杀、意外死亡等。 **损伤形态分析**：通过伤口形态推断致伤物和致伤方式。",
+      "summary": "**死亡时间推断**：通过尸体现象、体温变化、尸斑、尸僵等推断死亡时间。 **死因鉴定**：确定导致死亡的根本原因，如疾病、损伤、中毒等。 **死亡方式判断**：区分自杀、他杀、意外死亡等。 **损伤形态分析**：通过伤口形态推断致伤物和致伤方式。",
+      "data_type": "forensic",
+      "keywords": [
+        "主要工作内容",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医病理学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.379704",
+        "file_size": 1530,
+        "page_num": null,
+        "checksum": "e5daec4512aac33d437b92c4374285be"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798625",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.379709",
+      "updated_at": "2026-04-20T13:15:45.379709"
+    },
+    {
+      "id": "1ca3044ee04f46e8acf3ace15e02301a",
+      "title": "视功能损害",
+      "content": "1. **视力损害**： - 视力下降 - 视野缺损 - 双眼视力 2. **功能障碍**： - 日常活动 - 工作能力 - 学习能力",
+      "summary": "1. **视力损害**： - 视力下降 - 视野缺损 - 双眼视力 2. **功能障碍**： - 日常活动 - 工作能力 - 学习能力",
+      "data_type": "forensic",
+      "keywords": [
+        "视功能损害"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医眼科.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.381341",
+        "file_size": 3489,
+        "page_num": null,
+        "checksum": "5c5b51f4c44a3b55011cbb677fade0ac"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798628",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.381344",
+      "updated_at": "2026-04-20T13:15:45.381344"
+    },
+    {
+      "id": "1000d96b0ab0dc38a7cd045651d384af",
+      "title": "视神经损伤",
+      "content": "1. **挫伤**： - 视神经挫伤 - 视力下降 - 视野缺损 2. **撕裂**： - 视神经撕裂 - 严重视力损害 - 往往不可逆",
+      "summary": "1. **挫伤**： - 视神经挫伤 - 视力下降 - 视野缺损 2. **撕裂**： - 视神经撕裂 - 严重视力损害 - 往往不可逆",
+      "data_type": "forensic",
+      "keywords": [
+        "视神经损伤"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医眼科.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.381495",
+        "file_size": 3489,
+        "page_num": null,
+        "checksum": "5c5b51f4c44a3b55011cbb677fade0ac"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798632",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.381498",
+      "updated_at": "2026-04-20T13:15:45.381498"
+    },
+    {
+      "id": "7e8120369bddc73c1a784eca8541ac39",
+      "title": "刑事责任能力",
+      "content": "1. **完全刑事责任能力**： - 能够辨认行为 - 能够控制行为 - 承担全部责任 2. **限制刑事责任能力**： - 尚未完全丧失辨认能力 - 尚未完全丧失控制能力 - 减轻责任 3. **无刑事责任能力**： - 不能辨认行为 - 不能控制行为 - 不承担责任",
+      "summary": "1. **完全刑事责任能力**： - 能够辨认行为 - 能够控制行为 - 承担全部责任 2. **限制刑事责任能力**： - 尚未完全丧失辨认能力 - 尚未完全丧失控制能力 - 减轻责任 3. **无刑事责任能力**： - 不能辨认行为 - 不能控制行为 - 不承担责任",
+      "data_type": "forensic",
+      "keywords": [
+        "刑事责任能力"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医精神病学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.383008",
+        "file_size": 3609,
+        "page_num": null,
+        "checksum": "faca3f93ef8e78b7364c23dd2698caae"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798635",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.383013",
+      "updated_at": "2026-04-20T13:15:45.383013"
+    },
+    {
+      "id": "78950581e05a7b4d516fa16a9b43ad18",
+      "title": "民事行为能力",
+      "content": "1. **完全民事行为能力**： - 能独立进行民事活动 - 成年且精神正常 2. **限制民事行为能力**： - 部分行为能力 - 需要监护人 3. **无民事行为能力**： - 无能力进行民事活动 - 需要监护人",
+      "summary": "1. **完全民事行为能力**： - 能独立进行民事活动 - 成年且精神正常 2. **限制民事行为能力**： - 部分行为能力 - 需要监护人 3. **无民事行为能力**： - 无能力进行民事活动 - 需要监护人",
+      "data_type": "forensic",
+      "keywords": [
+        "民事行为能力"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医精神病学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.383030",
+        "file_size": 3609,
+        "page_num": null,
+        "checksum": "faca3f93ef8e78b7364c23dd2698caae"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798638",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.383034",
+      "updated_at": "2026-04-20T13:15:45.383034"
+    },
+    {
+      "id": "6dc0b95708477ab133b64938d5a97e0e",
+      "title": "性自卫能力",
+      "content": "1. **性自卫能力**： - 理解性行为意义 - 能够表示同意或拒绝 2. **精神障碍**： - 重性精神障碍 - 智力障碍",
+      "summary": "1. **性自卫能力**： - 理解性行为意义 - 能够表示同意或拒绝 2. **精神障碍**： - 重性精神障碍 - 智力障碍",
+      "data_type": "forensic",
+      "keywords": [
+        "性自卫能力"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医精神病学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.383070",
+        "file_size": 3609,
+        "page_num": null,
+        "checksum": "faca3f93ef8e78b7364c23dd2698caae"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798642",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.383074",
+      "updated_at": "2026-04-20T13:15:45.383074"
+    },
+    {
+      "id": "1d0adc7eddca748eade9069922b00d00",
+      "title": "精神分裂症",
+      "content": "1. **症状**： - 幻觉 - 妄想 - 思维障碍 2. **责任能力**： - 发病期：无能力 - 间歇期：有能力 - 残留期：视情况",
+      "summary": "1. **症状**： - 幻觉 - 妄想 - 思维障碍 2. **责任能力**： - 发病期：无能力 - 间歇期：有能力 - 残留期：视情况",
+      "data_type": "forensic",
+      "keywords": [
+        "精神分裂症"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医精神病学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.383091",
+        "file_size": 3609,
+        "page_num": null,
+        "checksum": "faca3f93ef8e78b7364c23dd2698caae"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798645",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.383094",
+      "updated_at": "2026-04-20T13:15:45.383094"
+    },
+    {
+      "id": "a7f0f01532978c1d1568e39ee31dd6b6",
+      "title": "精神发育迟滞",
+      "content": "1. **智力低下**： - 轻度、中度、重度、极重度 2. **能力评估**： - IQ水平 - 社会适应能力",
+      "summary": "1. **智力低下**： - 轻度、中度、重度、极重度 2. **能力评估**： - IQ水平 - 社会适应能力",
+      "data_type": "forensic",
+      "keywords": [
+        "精神发育迟滞"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医精神病学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.383147",
+        "file_size": 3609,
+        "page_num": null,
+        "checksum": "faca3f93ef8e78b7364c23dd2698caae"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798648",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.383150",
+      "updated_at": "2026-04-20T13:15:45.383150"
+    },
+    {
+      "id": "52508f7b326f59ac0d77773de18290d4",
+      "title": "统计在法医学中的应用",
+      "content": "1. **概率分析**： - 事件概率 - 随机性分析 - 不确定性评估 2. **频率分析**： - 特征频率 - 分布规律 - 群体数据 3. **相关性分析**： - 特征关联 - 因果关系 - 风险评估",
+      "summary": "1. **概率分析**： - 事件概率 - 随机性分析 - 不确定性评估 2. **频率分析**： - 特征频率 - 分布规律 - 群体数据 3. **相关性分析**： - 特征关联 - 因果关系 - 风险评估",
+      "data_type": "forensic",
+      "keywords": [
+        "法医",
+        "统计在法医学中的应用"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医统计学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.384718",
+        "file_size": 3957,
+        "page_num": null,
+        "checksum": "80f73f6005bba31dfde08d9db235658c"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798652",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.384724",
+      "updated_at": "2026-04-20T13:15:45.384725"
+    },
+    {
+      "id": "36523e703daf42a81e1fc8e23e32a1e9",
+      "title": "群体遗传学",
+      "content": "1. **基因频率**： - 等位基因频率 - 基因型频率 - Hardy-Weinberg平衡 2. **群体差异**： - 地理差异 - 民族差异 - 亚群结构",
+      "summary": "1. **基因频率**： - 等位基因频率 - 基因型频率 - Hardy-Weinberg平衡 2. **群体差异**： - 地理差异 - 民族差异 - 亚群结构",
+      "data_type": "forensic",
+      "keywords": [
+        "群体遗传学"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医统计学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.384792",
+        "file_size": 3957,
+        "page_num": null,
+        "checksum": "80f73f6005bba31dfde08d9db235658c"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798655",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.384795",
+      "updated_at": "2026-04-20T13:15:45.384795"
+    },
+    {
+      "id": "7c30e4882211424c600ad05e56fe8e6b",
+      "title": "死亡时间推断",
+      "content": "1. **统计分析**： - 温度变化 - 尸体现象 - 回归分析 2. **区间估计**： - 置信区间 - 预测区间 - 不确定性",
+      "summary": "1. **统计分析**： - 温度变化 - 尸体现象 - 回归分析 2. **区间估计**： - 置信区间 - 预测区间 - 不确定性",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医统计学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.384812",
+        "file_size": 3957,
+        "page_num": null,
+        "checksum": "80f73f6005bba31dfde08d9db235658c"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798659",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.384815",
+      "updated_at": "2026-04-20T13:15:45.384816"
+    },
+    {
+      "id": "beed7d6cc3ed938f0704c199d497ceff",
+      "title": "描述性统计",
+      "content": "1. **集中趋势**： - 均数 - 中位数 - 众数 2. **离散程度**： - 标准差 - 方差 - 变异系数 3. **分布特征**： - 正态分布 - 偏度 - 峰度",
+      "summary": "1. **集中趋势**： - 均数 - 中位数 - 众数 2. **离散程度**： - 标准差 - 方差 - 变异系数 3. **分布特征**： - 正态分布 - 偏度 - 峰度",
+      "data_type": "forensic",
+      "keywords": [
+        "描述性统计"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医统计学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.384834",
+        "file_size": 3957,
+        "page_num": null,
+        "checksum": "80f73f6005bba31dfde08d9db235658c"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798662",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.384838",
+      "updated_at": "2026-04-20T13:15:45.384838"
+    },
+    {
+      "id": "6f0747077e51f7e9dbc89326523f3b56",
+      "title": "推断性统计",
+      "content": "1. **假设检验**： - 零假设 - 备择假设 - P值 2. **置信区间**： - 点估计 - 区间估计 - 置信水平 3. **相关分析**： - 相关系数 - 回归分析 - 因果推断",
+      "summary": "1. **假设检验**： - 零假设 - 备择假设 - P值 2. **置信区间**： - 点估计 - 区间估计 - 置信水平 3. **相关分析**： - 相关系数 - 回归分析 - 因果推断",
+      "data_type": "forensic",
+      "keywords": [
+        "推断性统计"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医统计学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.384867",
+        "file_size": 3957,
+        "page_num": null,
+        "checksum": "80f73f6005bba31dfde08d9db235658c"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798665",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.384872",
+      "updated_at": "2026-04-20T13:15:45.384872"
+    },
+    {
+      "id": "f680dc98150feacd3b8769d02f2992a7",
+      "title": "方法学评估",
+      "content": "1. **准确性**： - 灵敏度 - 特异度 - 准确度 2. **可靠性**： - 重复性 - 再现性 - 稳定性",
+      "summary": "1. **准确性**： - 灵敏度 - 特异度 - 准确度 2. **可靠性**： - 重复性 - 再现性 - 稳定性",
+      "data_type": "forensic",
+      "keywords": [
+        "方法学评估"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医统计学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.384955",
+        "file_size": 3957,
+        "page_num": null,
+        "checksum": "80f73f6005bba31dfde08d9db235658c"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798669",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.384959",
+      "updated_at": "2026-04-20T13:15:45.384959"
+    },
+    {
+      "id": "a138771b68c1276cd614e8cd6a2b0364",
+      "title": "血清学反应",
+      "content": "1. **抗原-抗体反应**： - 特异性结合 - 可见反应 - 检测目的 2. **免疫学检测**： - 血型鉴定 - 种属鉴定 - 个体识别",
+      "summary": "1. **抗原-抗体反应**： - 特异性结合 - 可见反应 - 检测目的 2. **免疫学检测**： - 血型鉴定 - 种属鉴定 - 个体识别",
+      "data_type": "forensic",
+      "keywords": [
+        "血清学反应"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医血清学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.388422",
+        "file_size": 3168,
+        "page_num": null,
+        "checksum": "a0f7f8c1d6d868f39f8fb12961be3394"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798672",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.388468",
+      "updated_at": "2026-04-20T13:15:45.388469"
+    },
+    {
+      "id": "0da8139dcac2fa16bbd3399fc47e8e5e",
+      "title": "实验室标准",
+      "content": "1. **试剂控制**： - 阳性对照 - 阴性对照 - 已知对照 2. **重复性**： - 重复检测 - 结果一致 - 可靠性",
+      "summary": "1. **试剂控制**： - 阳性对照 - 阴性对照 - 已知对照 2. **重复性**： - 重复检测 - 结果一致 - 可靠性",
+      "data_type": "forensic",
+      "keywords": [
+        "实验室标准"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医血清学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.388721",
+        "file_size": 3168,
+        "page_num": null,
+        "checksum": "a0f7f8c1d6d868f39f8fb12961be3394"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798675",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.388724",
+      "updated_at": "2026-04-20T13:15:45.388724"
+    },
+    {
+      "id": "4150e52ffc89e3cdfd5804aa5af976ad",
+      "title": "DNA特性",
+      "content": "1. **个体特异性**： - 每个人独特 - 同卵双胞胎除外 - 终生不变 2. **组织一致性**： - 所有细胞相同 - 血液、唾液、毛发 - 组织来源 3. **遗传性**： - 父母遗传 - 亲子鉴定基础",
+      "summary": "1. **个体特异性**： - 每个人独特 - 同卵双胞胎除外 - 终生不变 2. **组织一致性**： - 所有细胞相同 - 血液、唾液、毛发 - 组织来源 3. **遗传性**： - 父母遗传 - 亲子鉴定基础",
+      "data_type": "forensic",
+      "keywords": [
+        "特性"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医遗传学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.390267",
+        "file_size": 4039,
+        "page_num": null,
+        "checksum": "200a13165027ef9217c22e4f3bfe2f98"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798679",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.390273",
+      "updated_at": "2026-04-20T13:15:45.390273"
+    },
+    {
+      "id": "1411f8dd0e891de6e76f0123ae3bba94",
+      "title": "STR分析",
+      "content": "1. **定义**： - 短串联重复序列 - 高度多态性 - 核心技术 2. **检测位点**： - 常染色体STR - Y染色体STR - X染色体STR 3. **分析意义**： - 个人识别 - 亲子鉴定 - 亲缘鉴定",
+      "summary": "1. **定义**： - 短串联重复序列 - 高度多态性 - 核心技术 2. **检测位点**： - 常染色体STR - Y染色体STR - X染色体STR 3. **分析意义**： - 个人识别 - 亲子鉴定 - 亲缘鉴定",
+      "data_type": "forensic",
+      "keywords": [
+        "分析"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医遗传学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.390294",
+        "file_size": 4039,
+        "page_num": null,
+        "checksum": "200a13165027ef9217c22e4f3bfe2f98"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798682",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.390298",
+      "updated_at": "2026-04-20T13:15:45.390298"
+    },
+    {
+      "id": "936abecd1ae5a35f847b7db6bdf5b1e2",
+      "title": "Y-STR",
+      "content": "1. **特点**： - 父系遗传 - 男性特有 - 父子相同 2. **应用**： - 父系鉴定 - 同一父系 - 兄弟鉴定",
+      "summary": "1. **特点**： - 父系遗传 - 男性特有 - 父子相同 2. **应用**： - 父系鉴定 - 同一父系 - 兄弟鉴定",
+      "data_type": "forensic",
+      "keywords": [],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医遗传学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.390316",
+        "file_size": 4039,
+        "page_num": null,
+        "checksum": "200a13165027ef9217c22e4f3bfe2f98"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798685",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.390319",
+      "updated_at": "2026-04-20T13:15:45.390319"
+    },
+    {
+      "id": "28124f3957755a90efb095d7a99965b2",
+      "title": "mtDNA",
+      "content": "1. **特点**： - 母系遗传 - 拷贝数多 - 降解样本 2. **应用**： - 母系鉴定 - 降解检材 - 毛发无根",
+      "summary": "1. **特点**： - 母系遗传 - 拷贝数多 - 降解样本 2. **应用**： - 母系鉴定 - 降解检材 - 毛发无根",
+      "data_type": "forensic",
+      "keywords": [],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医遗传学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.390337",
+        "file_size": 4039,
+        "page_num": null,
+        "checksum": "200a13165027ef9217c22e4f3bfe2f98"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798689",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.390340",
+      "updated_at": "2026-04-20T13:15:45.390340"
+    },
+    {
+      "id": "d06d319e3adab65b5cf29163537dd1a7",
+      "title": "DNA数据库",
+      "content": "1. **罪犯数据库**： - 前科人员 - 犯罪现场 - 串并案件 2. **失踪人员**： - 家系样本 - 比对认定 3. **无名尸体**： - 认定身份 - 寻找家属",
+      "summary": "1. **罪犯数据库**： - 前科人员 - 犯罪现场 - 串并案件 2. **失踪人员**： - 家系样本 - 比对认定 3. **无名尸体**： - 认定身份 - 寻找家属",
+      "data_type": "forensic",
+      "keywords": [
+        "数据库",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医遗传学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.390527",
+        "file_size": 4039,
+        "page_num": null,
+        "checksum": "200a13165027ef9217c22e4f3bfe2f98"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798692",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.390532",
+      "updated_at": "2026-04-20T13:15:45.390532"
+    },
+    {
+      "id": "2bda0e6786a58b154ff03544259cb3bb",
+      "title": "实验室标准",
+      "content": "1. **操作规范**： - 标准流程 - 防止污染 - 结果可靠 2. **质控样本**： - 阳性对照 - 阴性对照 - 试剂空白",
+      "summary": "1. **操作规范**： - 标准流程 - 防止污染 - 结果可靠 2. **质控样本**： - 阳性对照 - 阴性对照 - 试剂空白",
+      "data_type": "forensic",
+      "keywords": [
+        "实验室标准"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\法医遗传学.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.390551",
+        "file_size": 4039,
+        "page_num": null,
+        "checksum": "200a13165027ef9217c22e4f3bfe2f98"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798695",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.390554",
+      "updated_at": "2026-04-20T13:15:45.390554"
+    },
+    {
+      "id": "e44ee7d621da805832699c8b77f6cb31",
+      "title": "入水时间推断",
+      "content": "1. **尸体现象**： - 尸斑 - 尸僵 - 腐败 2. **温度因素**： - 水温影响 - 气温影响 3. **生物现象**： - 浮游生物 - 昆虫活动",
+      "summary": "1. **尸体现象**： - 尸斑 - 尸僵 - 腐败 2. **温度因素**： - 水温影响 - 气温影响 3. **生物现象**： - 浮游生物 - 昆虫活动",
+      "data_type": "forensic",
+      "keywords": [
+        "入水时间推断",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\溺死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.394018",
+        "file_size": 2784,
+        "page_num": null,
+        "checksum": "e50fbf813cda4111beb74d63e5e5d151"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798699",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.394022",
+      "updated_at": "2026-04-20T13:15:45.394022"
+    },
+    {
+      "id": "92bb4bb5db5d206be9cfef73026d6151",
+      "title": "原发性死亡",
+      "content": "1. **休克**： - 疼痛性休克 - 神经源性休克 - 血容量减少 2. **窒息**： - 呼吸道烧伤 - 一氧化碳中毒 - 缺氧 3. **中毒**： - 一氧化碳 - 其他有毒气体",
+      "summary": "1. **休克**： - 疼痛性休克 - 神经源性休克 - 血容量减少 2. **窒息**： - 呼吸道烧伤 - 一氧化碳中毒 - 缺氧 3. **中毒**： - 一氧化碳 - 其他有毒气体",
+      "data_type": "forensic",
+      "keywords": [
+        "原发性死亡"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\烧死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.395524",
+        "file_size": 3084,
+        "page_num": null,
+        "checksum": "11c7eec328208845518b246c4d5193f4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798702",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.395530",
+      "updated_at": "2026-04-20T13:15:45.395530"
+    },
+    {
+      "id": "cb057f37e9da22f83232a0953ee7828c",
+      "title": "继发性死亡",
+      "content": "1. **感染**： - 创面感染 - 败血症 - 感染性休克 2. **多器官功能衰竭**： - 肾功能衰竭 - 呼吸功能衰竭 - 循环功能衰竭",
+      "summary": "1. **感染**： - 创面感染 - 败血症 - 感染性休克 2. **多器官功能衰竭**： - 肾功能衰竭 - 呼吸功能衰竭 - 循环功能衰竭",
+      "data_type": "forensic",
+      "keywords": [
+        "继发性死亡"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\烧死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.395548",
+        "file_size": 3084,
+        "page_num": null,
+        "checksum": "11c7eec328208845518b246c4d5193f4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798706",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.395552",
+      "updated_at": "2026-04-20T13:15:45.395552"
+    },
+    {
+      "id": "60b296fcbf0867fad335e2f36ad379b8",
+      "title": "生前烧死特征",
+      "content": "1. **呼吸道改变**： - 呼吸道烟灰 - 喉头水肿 - 气管炭化 2. **血液改变**： - 一氧化碳阳性 - 血红蛋白改变 3. **生活反应**： - 炎症反应 - 出血反应",
+      "summary": "1. **呼吸道改变**： - 呼吸道烟灰 - 喉头水肿 - 气管炭化 2. **血液改变**： - 一氧化碳阳性 - 血红蛋白改变 3. **生活反应**： - 炎症反应 - 出血反应",
+      "data_type": "forensic",
+      "keywords": [
+        "生前烧死特征"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\烧死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.395598",
+        "file_size": 3084,
+        "page_num": null,
+        "checksum": "11c7eec328208845518b246c4d5193f4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798709",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.395602",
+      "updated_at": "2026-04-20T13:15:45.395602"
+    },
+    {
+      "id": "14cba2c08c6456d49e30e08d1137ef01",
+      "title": "死后焚尸特征",
+      "content": "1. **无生活反应**： - 无炎症反应 - 血液无CO 2. **尸斑改变**： - 烧灼改变 - 固定状态 3. **保护姿势**： - 拳击姿态 - 肌肉收缩",
+      "summary": "1. **无生活反应**： - 无炎症反应 - 血液无CO 2. **尸斑改变**： - 烧灼改变 - 固定状态 3. **保护姿势**： - 拳击姿态 - 肌肉收缩",
+      "data_type": "forensic",
+      "keywords": [
+        "死后焚尸特征"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\烧死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.395622",
+        "file_size": 3084,
+        "page_num": null,
+        "checksum": "11c7eec328208845518b246c4d5193f4"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798713",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.395627",
+      "updated_at": "2026-04-20T13:15:45.395627"
+    },
+    {
+      "id": "60f07fb4feae90e2ac4644df29007838",
+      "title": "伤害程度影响因素",
+      "content": "触电的严重程度取决于以下因素： 1. **流过身体的电流大小** 2. **接触的持续时间长短** 3. **电流经过的部位或器官**",
+      "summary": "触电的严重程度取决于以下因素： 1. **流过身体的电流大小** 2. **接触的持续时间长短** 3. **电流经过的部位或器官**",
+      "data_type": "forensic",
+      "keywords": [
+        "伤害程度影响因素"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\电击伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.397190",
+        "file_size": 2669,
+        "page_num": null,
+        "checksum": "f6af483cca434ca9edb76830fc8fb8c6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798716",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.397194",
+      "updated_at": "2026-04-20T13:15:45.397194"
+    },
+    {
+      "id": "43426f98e38cf5d2390643da17d4f404",
+      "title": "不同电流强度的反应",
+      "content": "| 电流 | 反应 | |------|------| | 5mA | 有电击感觉，一般没有伤害 | | 10mA | 使肌肉发生纤维性抽搐，可能无法自行松脱电线 | | 100mA | 接触几秒，便足以致命 | | 1A | 身体组织因过热而严重烧伤 |",
+      "summary": "| 电流 | 反应 | |------|------| | 5mA | 有电击感觉，一般没有伤害 | | 10mA | 使肌肉发生纤维性抽搐，可能无法自行松脱电线 | | 100mA | 接触几秒，便足以致命 | | 1A | 身体组织因过热而严重烧伤 |",
+      "data_type": "forensic",
+      "keywords": [
+        "不同电流强度的反应"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\电击伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.397216",
+        "file_size": 2669,
+        "page_num": null,
+        "checksum": "f6af483cca434ca9edb76830fc8fb8c6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798719",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.397220",
+      "updated_at": "2026-04-20T13:15:45.397220"
+    },
+    {
+      "id": "41b96dd8b9da5bcfef0f575cc13638f4",
+      "title": "电压的影响",
+      "content": "- **100-250伏特交流电**：最容易致命 - 人体电阻使较低电压产生的电流可以持续通过 - 较高电压导致的肌肉收缩足以把触电者反弹出来 - 生活安全电压：不高于36伏特 - 绝对安全电压：不高于12伏特",
+      "summary": "- **100-250伏特交流电**：最容易致命 - 人体电阻使较低电压产生的电流可以持续通过 - 较高电压导致的肌肉收缩足以把触电者反弹出来 - 生活安全电压：不高于36伏特 - 绝对安全电压：不高于12伏特",
+      "data_type": "forensic",
+      "keywords": [
+        "电压的影响"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\电击伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.397237",
+        "file_size": 2669,
+        "page_num": null,
+        "checksum": "f6af483cca434ca9edb76830fc8fb8c6"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798723",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.397240",
+      "updated_at": "2026-04-20T13:15:45.397241"
+    },
+    {
+      "id": "e52276c1fb089ac685785b3ede098bf7",
+      "title": "按电压分类",
+      "content": "1. **低压电**： - 220V以下 - 常见民用电 - 可引起心室颤动 2. **高压电**： - 1000V以上 - 工业用电 - 严重烧伤 3. **超高压电**： - 数十万伏 - 输电线路 - 瞬间致命",
+      "summary": "1. **低压电**： - 220V以下 - 常见民用电 - 可引起心室颤动 2. **高压电**： - 1000V以上 - 工业用电 - 严重烧伤 3. **超高压电**： - 数十万伏 - 输电线路 - 瞬间致命",
+      "data_type": "forensic",
+      "keywords": [
+        "按电压分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\电击死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.398725",
+        "file_size": 2639,
+        "page_num": null,
+        "checksum": "c31790af357197a64089eb046e9e9d7a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798726",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.398730",
+      "updated_at": "2026-04-20T13:15:45.398731"
+    },
+    {
+      "id": "7fcf7a0bb3e9e748adcc024e393d70c6",
+      "title": "按电流性质",
+      "content": "1. **交流电**： - 心室颤动敏感 - 50-60Hz最危险 2. **直流电**： - 相对较安全 - 主要引起烧伤",
+      "summary": "1. **交流电**： - 心室颤动敏感 - 50-60Hz最危险 2. **直流电**： - 相对较安全 - 主要引起烧伤",
+      "data_type": "forensic",
+      "keywords": [
+        "按电流性质"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\电击死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.398747",
+        "file_size": 2639,
+        "page_num": null,
+        "checksum": "c31790af357197a64089eb046e9e9d7a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798730",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.398752",
+      "updated_at": "2026-04-20T13:15:45.398752"
+    },
+    {
+      "id": "2bdc17acf037d8f07e0eb86d2cb3776d",
+      "title": "电流斑特征",
+      "content": "1. **典型电流斑**： - 圆形或椭圆形 - 边缘清楚 - 中央凹陷 - 焦黄色 2. **组织学改变**： - 细胞极化 - 核固缩 - 金属沉积",
+      "summary": "1. **典型电流斑**： - 圆形或椭圆形 - 边缘清楚 - 中央凹陷 - 焦黄色 2. **组织学改变**： - 细胞极化 - 核固缩 - 金属沉积",
+      "data_type": "forensic",
+      "keywords": [
+        "电流斑特征"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\电击死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.398826",
+        "file_size": 2639,
+        "page_num": null,
+        "checksum": "c31790af357197a64089eb046e9e9d7a"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798733",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.398830",
+      "updated_at": "2026-04-20T13:15:45.398830"
+    },
+    {
+      "id": "f7a8cd961bd9cde94633fcb28fb63ad1",
+      "title": "不同环境下的白骨化时间",
+      "content": "| 环境 | 时间 | |------|------| | 热带气候 | 数周 | | 温带气候 | 三周到几年 | | 苔原地区 | 数年或永不发生 | | 泥炭沼泽 | 延缓或木乃伊化 | | 荒漠 | 延缓或木乃伊化 |",
+      "summary": "| 环境 | 时间 | |------|------| | 热带气候 | 数周 | | 温带气候 | 三周到几年 | | 苔原地区 | 数年或永不发生 | | 泥炭沼泽 | 延缓或木乃伊化 | | 荒漠 | 延缓或木乃伊化 |",
+      "data_type": "forensic",
+      "keywords": [
+        "不同环境下的白骨化时间"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\白骨化.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.400352",
+        "file_size": 2383,
+        "page_num": null,
+        "checksum": "ae4443b25df3b1567015ea69600594a8"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798736",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.400356",
+      "updated_at": "2026-04-20T13:15:45.400356"
+    },
+    {
+      "id": "611ca7988adb1b2ae6c33be7b3ae0771",
+      "title": "死亡时间推断",
+      "content": "白骨化的程度可用于确定死亡时间，特别是： - 骨骼的保存状态 - 骨骼的风化程度 - 软组织残留情况 - 昆虫活动痕迹",
+      "summary": "白骨化的程度可用于确定死亡时间，特别是： - 骨骼的保存状态 - 骨骼的风化程度 - 软组织残留情况 - 昆虫活动痕迹",
+      "data_type": "forensic",
+      "keywords": [
+        "死亡时间推断"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\白骨化.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.400420",
+        "file_size": 2383,
+        "page_num": null,
+        "checksum": "ae4443b25df3b1567015ea69600594a8"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798740",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.400424",
+      "updated_at": "2026-04-20T13:15:45.400425"
+    },
+    {
+      "id": "1d526ea164ba3634aba61f32cb24ec5e",
+      "title": "儿童虐待特征",
+      "content": "1. **损伤特点**： - 多发损伤 - 不同愈合期 - 特殊部位 2. **损伤类型**： - 挫伤 - 骨折 - 烫伤 3. **保护性损伤**： - 抓伤 - 防御伤 - 捆绑痕",
+      "summary": "1. **损伤特点**： - 多发损伤 - 不同愈合期 - 特殊部位 2. **损伤类型**： - 挫伤 - 骨折 - 烫伤 3. **保护性损伤**： - 抓伤 - 防御伤 - 捆绑痕",
+      "data_type": "forensic",
+      "keywords": [
+        "儿童虐待特征"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\虐待鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.403977",
+        "file_size": 4427,
+        "page_num": null,
+        "checksum": "18d6093c34bedef3fe48582c31708f32"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798743",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.403981",
+      "updated_at": "2026-04-20T13:15:45.403981"
+    },
+    {
+      "id": "73b696db47fd7e2be542c11474280267",
+      "title": "虐待综合征",
+      "content": "1. **摇晃婴儿综合征**： - 颅内出血 - 视网膜出血 - 骨折 2. **蒙太欧综合征**： - 颅内出血 - 视网膜出血 - 骨折 - 无外伤史",
+      "summary": "1. **摇晃婴儿综合征**： - 颅内出血 - 视网膜出血 - 骨折 2. **蒙太欧综合征**： - 颅内出血 - 视网膜出血 - 骨折 - 无外伤史",
+      "data_type": "forensic",
+      "keywords": [
+        "虐待综合征"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\虐待鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.404001",
+        "file_size": 4427,
+        "page_num": null,
+        "checksum": "18d6093c34bedef3fe48582c31708f32"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798746",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.404006",
+      "updated_at": "2026-04-20T13:15:45.404006"
+    },
+    {
+      "id": "5b56d3a130262b53ef43282e19256b19",
+      "title": "虐待性烫伤",
+      "content": "1. **特点**： - 特殊形状 - 边界清楚 - 不同深度 2. **部位**： - 手掌 - 臀部 - 会阴部 - 足底",
+      "summary": "1. **特点**： - 特殊形状 - 边界清楚 - 不同深度 2. **部位**： - 手掌 - 臀部 - 会阴部 - 足底",
+      "data_type": "forensic",
+      "keywords": [
+        "虐待性烫伤"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\虐待鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.404027",
+        "file_size": 4427,
+        "page_num": null,
+        "checksum": "18d6093c34bedef3fe48582c31708f32"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798750",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.404031",
+      "updated_at": "2026-04-20T13:15:45.404031"
+    },
+    {
+      "id": "ff34779867fa012d7eb96db1104b7f96",
+      "title": "虐待性骨折",
+      "content": "1. **特点**： - 多发骨折 - 不同愈合期 - 特殊部位 2. **部位**： - 长骨 - 肋骨 - 颅骨",
+      "summary": "1. **特点**： - 多发骨折 - 不同愈合期 - 特殊部位 2. **部位**： - 长骨 - 肋骨 - 颅骨",
+      "data_type": "forensic",
+      "keywords": [
+        "虐待性骨折"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\虐待鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.404047",
+        "file_size": 4427,
+        "page_num": null,
+        "checksum": "18d6093c34bedef3fe48582c31708f32"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798753",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.404052",
+      "updated_at": "2026-04-20T13:15:45.404052"
+    },
+    {
+      "id": "3fb764311fdb50d5099693c82e75bbb2",
+      "title": "被动性血迹",
+      "content": "1. **滴落血迹**： - 重力作用 - 垂直滴落 - 圆形血迹 2. **流淌血迹**： - 血液流动 - 重力作用 - 不规则形态 3. **血泊**： - 大量积血 - 水平表面 - 尸体位置",
+      "summary": "1. **滴落血迹**： - 重力作用 - 垂直滴落 - 圆形血迹 2. **流淌血迹**： - 血液流动 - 重力作用 - 不规则形态 3. **血泊**： - 大量积血 - 水平表面 - 尸体位置",
+      "data_type": "forensic",
+      "keywords": [
+        "被动性血迹",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\血迹形态分析.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.405827",
+        "file_size": 3664,
+        "page_num": null,
+        "checksum": "b0015f3e5623921047dffcb59e6126ca"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798756",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.405831",
+      "updated_at": "2026-04-20T13:15:45.405831"
+    },
+    {
+      "id": "41b39abc04048da4567786f0ea0c0c9c",
+      "title": "喷溅性血迹",
+      "content": "1. **喷射状血迹**： - 动脉喷射 - 锯齿状边缘 - 反映心跳 2. **撞击喷溅**： - 外力打击 - 放射状分布 - 可推断打击方向 3. **抛甩血迹**： - 抛甩物体 - 弧形分布 - 尾迹特征",
+      "summary": "1. **喷射状血迹**： - 动脉喷射 - 锯齿状边缘 - 反映心跳 2. **撞击喷溅**： - 外力打击 - 放射状分布 - 可推断打击方向 3. **抛甩血迹**： - 抛甩物体 - 弧形分布 - 尾迹特征",
+      "data_type": "forensic",
+      "keywords": [
+        "喷溅性血迹"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\血迹形态分析.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.405850",
+        "file_size": 3664,
+        "page_num": null,
+        "checksum": "b0015f3e5623921047dffcb59e6126ca"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798760",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.405853",
+      "updated_at": "2026-04-20T13:15:45.405853"
+    },
+    {
+      "id": "077d9c1de315c013ea12d1b7a57c4897",
+      "title": "接触性血迹",
+      "content": "1. **擦拭血迹**： - 表面擦拭 - 不规则形态 - 方向指示 2. **转移血迹**： - 物体接触 - 印记形态 - 物体形状 3. **涂抹血迹**： - 滑动接触 - 条状分布",
+      "summary": "1. **擦拭血迹**： - 表面擦拭 - 不规则形态 - 方向指示 2. **转移血迹**： - 物体接触 - 印记形态 - 物体形状 3. **涂抹血迹**： - 滑动接触 - 条状分布",
+      "data_type": "forensic",
+      "keywords": [
+        "接触性血迹"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\血迹形态分析.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.405872",
+        "file_size": 3664,
+        "page_num": null,
+        "checksum": "b0015f3e5623921047dffcb59e6126ca"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798763",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.405877",
+      "updated_at": "2026-04-20T13:15:45.405877"
+    },
+    {
+      "id": "897c700676fe12e90d851d9ce90e97fd",
+      "title": "犯罪现场重建",
+      "content": "1. **事件重建**： - 出血位置 - 打击次数 - 打击方向 2. **位置重建**： - 受害者位置 - 行凶者位置 - 相对关系 3. **过程重建**： - 事件顺序 - 移动轨迹 - 挣扎过程",
+      "summary": "1. **事件重建**： - 出血位置 - 打击次数 - 打击方向 2. **位置重建**： - 受害者位置 - 行凶者位置 - 相对关系 3. **过程重建**： - 事件顺序 - 移动轨迹 - 挣扎过程",
+      "data_type": "forensic",
+      "keywords": [
+        "犯罪现场重建"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\血迹形态分析.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.405960",
+        "file_size": 3664,
+        "page_num": null,
+        "checksum": "b0015f3e5623921047dffcb59e6126ca"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798767",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.405964",
+      "updated_at": "2026-04-20T13:15:45.405964"
+    },
+    {
+      "id": "fcc3c21e6cbcd8f3b1e9d4e27f27db45",
+      "title": "按形成方式分类",
+      "content": "1. **静态足迹**： - 站立形成 - 压痕明显 - 纹路清晰 2. **动态足迹**： - 行走形成 - 有蹬挖痕迹 - 反映步态特征",
+      "summary": "1. **静态足迹**： - 站立形成 - 压痕明显 - 纹路清晰 2. **动态足迹**： - 行走形成 - 有蹬挖痕迹 - 反映步态特征",
+      "data_type": "forensic",
+      "keywords": [
+        "按形成方式分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\足迹鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.407619",
+        "file_size": 2662,
+        "page_num": null,
+        "checksum": "7727a777d48b88862e745006371be611"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798770",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.407624",
+      "updated_at": "2026-04-20T13:15:45.407624"
+    },
+    {
+      "id": "0d98e8f575bd211dbe6129747b089853",
+      "title": "按载体分类",
+      "content": "1. **平面足迹**：地面、地板 2. **立体足迹**：沙地、泥地、雪地 3. **粉尘足迹**：薄层灰尘上的足迹",
+      "summary": "1. **平面足迹**：地面、地板 2. **立体足迹**：沙地、泥地、雪地 3. **粉尘足迹**：薄层灰尘上的足迹",
+      "data_type": "forensic",
+      "keywords": [
+        "按载体分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\足迹鉴定.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.407640",
+        "file_size": 2662,
+        "page_num": null,
+        "checksum": "7727a777d48b88862e745006371be611"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798774",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.407645",
+      "updated_at": "2026-04-20T13:15:45.407646"
+    },
+    {
+      "id": "deb9904ff1233d513d570d92d90add95",
+      "title": "按损伤形态分类",
+      "content": "1. **表皮剥脱** - 擦伤 - 抓伤 - 挫伤 2. **皮下出血** - 淤血 - 血肿 - 瘀点 3. **挫裂伤** - 组织挫灭 . 皮肤裂开 - 边缘不整齐 4. **骨折** - 颅骨骨折 - 肢体骨折 - 肋骨骨折",
+      "summary": "1. **表皮剥脱** - 擦伤 - 抓伤 - 挫伤 2. **皮下出血** - 淤血 - 血肿 - 瘀点 3. **挫裂伤** - 组织挫灭 . 皮肤裂开 - 边缘不整齐 4. **骨折** - 颅骨骨折 - 肢体骨折 - 肋骨骨折",
+      "data_type": "forensic",
+      "keywords": [
+        "按损伤形态分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\钝器伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.409295",
+        "file_size": 2276,
+        "page_num": null,
+        "checksum": "b51e095588b10f7653b1d8e434f2661e"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798777",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.409302",
+      "updated_at": "2026-04-20T13:15:45.409302"
+    },
+    {
+      "id": "d693f7941e39472ee84a3940a5a6bb86",
+      "title": "推断致伤物",
+      "content": "- 圆形钝器：圆形、弧形损伤 - 方形钝器：方形、条形损伤 - 徒手伤：特殊形态损伤 - 坠落伤：多处损伤、垂直方向",
+      "summary": "- 圆形钝器：圆形、弧形损伤 - 方形钝器：方形、条形损伤 - 徒手伤：特殊形态损伤 - 坠落伤：多处损伤、垂直方向",
+      "data_type": "forensic",
+      "keywords": [
+        "推断致伤物"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\钝器伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.409380",
+        "file_size": 2276,
+        "page_num": null,
+        "checksum": "b51e095588b10f7653b1d8e434f2661e"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798780",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.409383",
+      "updated_at": "2026-04-20T13:15:45.409383"
+    },
+    {
+      "id": "d473c1841c3d181a223f5bf38455c0c1",
+      "title": "按损伤形态分类",
+      "content": "1. **切创**： - 长度大于深度 - 创缘整齐 - 浅表损伤为主 2. **刺创**： - 深度大于长度 - 创口小、创道深 - 可伤及深部器官 3. **砍创**： - 既有切又有砍 - 可伴有骨折 - 损伤严重 4. **剪创**： - 特殊形态 - 可有多个创口 - 哆开状",
+      "summary": "1. **切创**： - 长度大于深度 - 创缘整齐 - 浅表损伤为主 2. **刺创**： - 深度大于长度 - 创口小、创道深 - 可伤及深部器官 3. **砍创**： - 既有切又有砍 - 可伴有骨折 - 损伤严重 4. **剪创**： - 特殊形态 - 可有多个创口 - 哆开状",
+      "data_type": "forensic",
+      "keywords": [
+        "按损伤形态分类"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\锐器伤.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.410979",
+        "file_size": 2488,
+        "page_num": null,
+        "checksum": "d7abd079020ea474da94723975c5ad14"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798784",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.410987",
+      "updated_at": "2026-04-20T13:15:45.410987"
+    },
+    {
+      "id": "f6a02f53632860827fb77a7e81f2d2e5",
+      "title": "坠落高度推断",
+      "content": "1. **损伤程度**： - 损伤严重度 - 骨折数量 - 内脏损伤 2. **尸体抛洒距离**： - 抛洒物距离 - 身体部位 3. **现场勘查**： - 坠落点高度 - 着地位置",
+      "summary": "1. **损伤程度**： - 损伤严重度 - 骨折数量 - 内脏损伤 2. **尸体抛洒距离**： - 抛洒物距离 - 身体部位 3. **现场勘查**： - 坠落点高度 - 着地位置",
+      "data_type": "forensic",
+      "keywords": [
+        "坠落高度推断",
+        "尸体"
+      ],
+      "tags": [],
+      "metadata": {
+        "source_file": "data\\raw\\wikipedia\\法医鉴定\\高坠死.md",
+        "file_type": "md",
+        "extracted_at": "2026-04-20T13:15:45.415228",
+        "file_size": 3215,
+        "page_num": null,
+        "checksum": "510924661ff008438b1ac3115ba6f7fc"
+      },
+      "quality_score": 1.0,
+      "quality_level": "excellent",
+      "embedding": null,
+      "extra_fields": {},
+      "status": "loaded",
+      "processed_at": "2026-04-20T13:15:45.798787",
+      "error_message": null,
+      "created_at": "2026-04-20T13:15:45.415232",
+      "updated_at": "2026-04-20T13:15:45.415232"
+    }
+  ]
+}

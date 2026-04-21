@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-04-20T12:53:18.977165",
+  "total_time": 0.9584283828735352,
+  "total_records": 394,
+  "data_type_distribution": {
+    "trick": 394
+  },
+  "quality_distribution": {
+    "excellent": 394
+  },
+  "average_quality_score": 1.0
+}
